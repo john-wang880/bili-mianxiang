@@ -1,0 +1,203 @@
+{
+  "topic": "林纳斯·托瓦兹",
+  "title": "一边嘴角往外拉，一边往上提：林纳斯·托瓦兹",
+  "cover_text": "林纳斯·托瓦兹",
+  "scenes": [
+    {
+      "section": "identity",
+      "image_prompt": "",
+      "lines": [
+        "林纳斯·托瓦兹，一九六九年至今。"
+      ]
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "他是Linux内核的最初作者。"
+      ],
+      "section": "intro",
+      "source_url": "https://lemelson.mit.edu/resources/linus-torvalds"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "从面相上来看，托瓦兹这一笑，画面左边的嘴角像是往外拉，右边的嘴角倒像是往上提。",
+        "左边的嘴角跟两颗门牙的上沿差不多齐平，右边的嘴角却高出了一截。",
+        "照片里，他的头也微微偏着。",
+        "两个嘴角连起来，是一条往右上方斜的线。",
+        "巧的是，两边的眼尾连起来，跟这条线几乎是平行的。"
+      ],
+      "section": "portrait",
+      "feature": "两边嘴角的高度和眼尾的倾斜方向",
+      "classic_source": "",
+      "book_basis": "",
+      "photo_detail": "左边的嘴角跟两颗门牙的上沿差不多齐平，右边的嘴角却高出了一截。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "《神相水镜集》讲五岳，把鼻子叫作中岳，把两边的颧部叫作东岳和西岳。",
+        "照片里，顺着鼻梁往下看，鼻尖上有个小亮点，差不多就在画面右边那个内眼角的正下方。",
+        "他的脸稍稍朝那边转了过去。",
+        "从鼻翼往画面左边看，一大片微微泛红的脸颊，一直延伸到耳朵边。",
+        "画面右边的脸颊露得少，嘴角旁边那道笑纹反倒比左边清楚。",
+        "纹路凹下去的地方颜色深，紧挨着它鼓起来的那一小块，又正好照着光。"
+      ],
+      "section": "portrait",
+      "feature": "鼻尖的位置与两边脸颊上深浅不同的笑纹",
+      "classic_source": "《神相水镜集》上册卷一·五岳、四渎及《五岳论》·扫描第17页",
+      "book_basis": "《神相水镜集》讲五岳，把鼻子叫作中岳，把两边的颧部叫作东岳和西岳。",
+      "photo_detail": "照片里，顺着鼻梁往下看，鼻尖上有个小亮点，差不多就在画面右边那个内眼角的正下方。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "《麻衣相法》的口形图里，四字口和仰月口的轮廓不一样，画的都是双唇合拢时的那条线。",
+        "照片里，托瓦兹笑得露出了一排上牙，两片嘴唇只在嘴角合拢，各留下一小截暗线。",
+        "左边这一截，几乎是从牙齿旁边横着伸出去的。",
+        "右边这一截斜着朝上，正好对着脸颊上那道深深的笑纹。",
+        "乍一看，嘴角和笑纹像是连成了一笔，这边的嘴角就显得翘得格外高。"
+      ],
+      "section": "portrait",
+      "feature": "嘴角的两小段暗线与脸颊笑纹的衔接",
+      "classic_source": "《麻衣相法》上册卷二·口形图·扫描第87页",
+      "book_basis": "《麻衣相法》的口形图里，四字口和仰月口的轮廓不一样，画的都是双唇合拢时的那条线。",
+      "photo_detail": "照片里，托瓦兹笑得露出了一排上牙，两片嘴唇只在嘴角合拢，各留下一小截暗线。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "《神相水镜集》里有篇《论唇》，把上唇叫作金覆，下唇叫作金载。",
+        "照片里，下唇正中有一小块亮光，就在两颗门牙底下。",
+        "从这儿往画面左边看，下唇慢慢往上弯，上唇却几乎是平的。",
+        "两片嘴唇越靠越近，中间的牙齿也一颗比一颗露得少。",
+        "到了最边上，白色就只剩小小的一点。",
+        "可往右看，眼看就到嘴角了，最外面那颗牙还露着挺长的一截。",
+        "这一边是上唇先翘了起来，下唇到了最后那一小截，才拐个急弯追上去。"
+      ],
+      "section": "portrait",
+      "feature": "上下唇弯曲的位置和两端牙齿露出的多少",
+      "classic_source": "《神相水镜集》上册卷一·《论唇》·扫描第55–56页",
+      "book_basis": "《神相水镜集》里有篇《论唇》，把上唇叫作金覆，下唇叫作金载。",
+      "photo_detail": "从这儿往画面左边看，下唇慢慢往上弯，上唇却几乎是平的。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "一九九一年，托瓦兹开始写Linux内核。",
+        "内核是操作系统的核心部分，不是整套操作系统。",
+        "那一年，他就把内核的源代码放到了网上，别人可以下载，也可以提出修改意见。"
+      ],
+      "section": "life",
+      "source_url": "https://lemelson.mit.edu/resources/linus-torvalds"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "早期，开发者互相发补丁、传压缩包，交换各自对内核代码的修改。"
+      ],
+      "section": "life",
+      "source_url": "https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git.html"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "二零零五年，内核团队用的那套版本管理工具不再免费了。",
+        "为了让大家能分头改代码，再把各自的改动合到一起，托瓦兹和社区里的开发者动手写出了Git。"
+      ],
+      "section": "life",
+      "source_url": "https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git.html"
+    }
+  ],
+  "visual_argument": {
+    "impression": "托瓦兹这一笑，画面左边的嘴角像是往外拉，右边的嘴角倒像是往上提。",
+    "contrast": "画面右边的脸颊露得少，嘴角旁边那道笑纹反倒比左边清楚。",
+    "closing": "这一边是上唇先翘了起来，下唇到了最后那一小截，才拐个急弯追上去。"
+  },
+  "desc": "林纳斯·托瓦兹，一九六九年至今。第26期｜一边嘴角往外拉，一边往上提，哪片嘴唇先拐弯？图文据上海文明书局印行本《神相水镜集》上册扫描第17、55–56页，《麻衣相法》上册扫描第87页。生平据麻省理工学院莱梅尔森项目（S1）及《Pro Git》（S2）。",
+  "tags": [
+    "林纳斯·托瓦兹",
+    "一日一面相",
+    "Linux内核",
+    "Git",
+    "开源软件",
+    "人物肖像",
+    "麻衣相法",
+    "神相水镜集"
+  ],
+  "portrait_prompt": "A painted head-and-shoulders portrait of Linus Torvalds as shown in the reference photograph, appearing to be in his forties. Broad oval face, full rounded cheeks, a soft rounded chin, a high forehead with faint horizontal lines, and a receding hairline. Short, fine, light brown hair with golden highlights and gray at the temples, parted to one side and brushed across the forehead. Fair skin, gently arched brown eyebrows tapering at the ends, blue-gray eyes narrowed slightly by a broad smile, and thin oval metal-rimmed glasses. A relatively straight nose with a rounded tip and a small highlight. Faint beard shadow without a full beard or mustache. His head is tilted slightly and turned toward the viewer's right. The smile reveals a row of upper teeth, with the mouth extending more horizontally on the viewer's left and curving sharply upward on the right. A pronounced smile crease on the narrower visible cheek. Plain black crew-neck T-shirt, no headwear. Warm soft lighting, dark reddish-brown background, natural skin texture, faithful facial proportions and expression.",
+  "fact_review": {
+    "status": "skipped",
+    "revised": false
+  },
+  "copy_rule": "portrait_classics_short_v5",
+  "research": {
+    "mode": "verified_web",
+    "name": "林纳斯·托瓦兹",
+    "display_name": "林纳斯·托瓦兹",
+    "ambiguous": false,
+    "as_of": "2026-12-12",
+    "identity_check": {
+      "qid": "Q34253",
+      "input": "林纳斯·托瓦兹"
+    },
+    "status": "living",
+    "birth_source": "https://www.wikidata.org/wiki/Q34253",
+    "status_source": "https://en.wikipedia.org/wiki/Linus_Torvalds",
+    "lifespan": "1969年—至今",
+    "sources": [
+      "https://lemelson.mit.edu/resources/linus-torvalds",
+      "https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git.html",
+      "https://en.wikipedia.org/wiki/Linus_Torvalds",
+      "https://www.wikidata.org/wiki/Q34253"
+    ],
+    "wiki": {
+      "qid": "Q34253",
+      "title": "Linus Torvalds",
+      "names": [
+        "Linus Torvalds",
+        "林纳斯·托瓦兹",
+        "林納斯·托瓦茲",
+        "李纳斯·托沃兹",
+        "林纳斯·贝内迪克特·托瓦兹",
+        "利努斯·托瓦尔兹",
+        "林纳斯·本纳第克特·托瓦兹",
+        "林納斯·本納第克特·托瓦茲",
+        "李納斯·托沃茲"
+      ],
+      "descriptions": [
+        "Finnish software engineer (born 1969)",
+        "芬蘭及美國軟件工程師和黑客"
+      ],
+      "name": "林纳斯·托瓦兹",
+      "birth": "1969",
+      "death": "",
+      "status": "living",
+      "url": "https://en.wikipedia.org/wiki/Linus_Torvalds",
+      "entity_url": "https://www.wikidata.org/wiki/Q34253"
+    },
+    "facts": [
+      {
+        "subject": "林纳斯·托瓦兹",
+        "claim": "一九九一年，托瓦兹开始写Linux内核。内核是操作系统的核心部分，不是整套操作系统。那一年，他就把内核的源代码放到了网上，别人可以下载，也可以提出修改意见。",
+        "url": "https://lemelson.mit.edu/resources/linus-torvalds"
+      },
+      {
+        "subject": "林纳斯·托瓦兹",
+        "claim": "早期，开发者互相发补丁、传压缩包，交换各自对内核代码的修改。",
+        "url": "https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git.html"
+      },
+      {
+        "subject": "林纳斯·托瓦兹",
+        "claim": "二零零五年，内核团队用的那套版本管理工具不再免费了。为了让大家能分头改代码，再把各自的改动合到一起，托瓦兹和社区里的开发者动手写出了Git。",
+        "url": "https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git.html"
+      }
+    ]
+  },
+  "portrait_asset": "selected-photo",
+  "portrait_source": {
+    "file": "portrait_source_09a9b3b8120feb94501d31e2552ef0f16c3840904fe3d947b6fe7c664788e2b6.jpg",
+    "sha256": "09a9b3b8120feb94501d31e2552ef0f16c3840904fe3d947b6fe7c664788e2b6",
+    "credit": "画像来源：维基共享资源 Lc3 2018 (263682303) (cropped).jpeg（Lf Asia (LC3 2018)，CC BY 3.0） https://commons.wikimedia.org/wiki/File:Lc3_2018_(263682303)_(cropped).jpeg https://creativecommons.org/licenses/by/3.0/"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "topic": "扬·勒昆",
+  "title": "扬·勒昆的眼镜把视线留在哪儿",
+  "cover_text": "扬·勒昆",
+  "scenes": [
+    {
+      "section": "identity",
+      "image_prompt": "",
+      "lines": [
+        "扬·勒昆，一九六零年至今。"
+      ]
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "他是图灵奖得主，研究怎样让计算机认出图像里的东西。"
+      ],
+      "section": "intro",
+      "source_url": "https://awards.acm.org/binaries/content/assets/press-releases/2019/march/turing-award-2018.pdf"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "从面相上来看，这张照片抓人的是一静一动：黑眼镜把视线拦住了半拍，下面那张微微张开的嘴，倒像马上就要有声音。",
+        "先看镜框的上沿。它很粗，到了两个镜片相接的地方，又添了一截黑色的桥。照片缩成手机上的小图，这一笔也不会消失。",
+        "《神相全编》的《十二宫诀》把命宫放在两眉之间、山根之上。拿这两个位置去找，眼镜中间正好挡住了鼻梁的起点。",
+        "镜框的黑边横在眉眼前，眉头本身反倒没那么好认。黑得最重的那一道，是镜架留下的。",
+        "瞧镜片里面，瞳孔还看得清；视线往上抬一点，就碰到那根又直又深的边。相书是借鼻梁找眉心，这里得把隔在中间的眼镜也看进去。"
+      ],
+      "section": "portrait",
+      "feature": "眉间与眼镜的上沿",
+      "classic_source": "《神相全编》卷一·《十二宫诀·一命宫》·扫描第67页",
+      "book_basis": "《神相全编》的《十二宫诀》把命宫放在两眉之间、山根之上。拿这两个位置去找，眼镜中间正好挡住了鼻梁的起点。",
+      "photo_detail": "镜框的黑边横在眉眼前，眉头本身反倒没那么好认。黑得最重的那一道，是镜架留下的。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "有意思的是，这副眼镜并没有把整张脸切成上下两块。目光顺着两片镜片之间往下落，鼻尖还有一点亮，旁边接着两颊受光的皮肤。",
+        "《神相水镜集》的五岳图，把鼻子标作中岳，颧部列在它的两边。图上用墨线画的位置，到了照片里，常常要靠一块光才能认出来。",
+        "鼻尖下方有一小段暗影，两边脸颊的亮色却连成了面。眼镜的边缘很硬，皮肤上的亮暗是慢慢变过去的。",
+        "最亮的地方在头发上，目光却还是先回到眼前这道黑框。",
+        "舞台灯把头顶的一绺头发照成金色，身后又是深蓝。那一绺虽亮，边缘却散；眼前的黑框颜色深，轮廓反倒齐整，一眼就能抓住。"
+      ],
+      "section": "portrait",
+      "feature": "鼻梁下的亮暗",
+      "classic_source": "《神相水镜集》上册卷一·五岳、四渎及《五岳论》·扫描第17页",
+      "book_basis": "《神相水镜集》的五岳图，把鼻子标作中岳，颧部列在它的两边。图上用墨线画的位置，到了照片里，常常要靠一块光才能认出来。",
+      "photo_detail": "鼻尖下方有一小段暗影，两边脸颊的亮色却连成了面。眼镜的边缘很硬，皮肤上的亮暗是慢慢变过去的。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "再回到嘴。眼镜的下边几乎是一条横线，嘴唇却在正中留了一道开口。上排牙齿只露出小小一截，牙齿下面是暗的。",
+        "《神相水镜集》的《论唇》用金覆指上唇，金载指下唇。两个老名字，把开口上边和下边各指了一次。",
+        "照片里的下唇受着光，比唇间的暗处亮得多，靠近嘴角，亮色又渐渐缩回去了。",
+        "要是把嘴这部分遮住，只看眼睛和镜框，这张照很像停住的一格。手挪开，嘴唇中间那点空隙一回来，画面里的话就像又接上了。",
+        "眼镜让人停下来看，嘴边这道没合拢的缝，又把这一刻往前推了一点。"
+      ],
+      "section": "portrait",
+      "feature": "说话时上下唇的位置",
+      "classic_source": "《神相水镜集》上册卷一·《论唇》·扫描第55–56页",
+      "book_basis": "《神相水镜集》的《论唇》用金覆指上唇，金载指下唇。两个老名字，把开口上边和下边各指了一次。",
+      "photo_detail": "照片里的下唇受着光，比唇间的暗处亮得多，靠近嘴角，亮色又渐渐缩回去了。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "一九九八年，勒昆和几位合作者发表了一篇关于文档识别的论文。其中一个很实际的难题是，支票上的数字由不同的人手写，",
+        "笔画粗细不同，同一个数字也可能落在格子里稍偏一点的位置。",
+        "他们介绍了卷积网络怎样从样本里学出有用的局部特征，再把这些特征合起来辨认数字。这项工作也用到了实际的支票阅读系统。"
+      ],
+      "section": "life",
+      "source_url": "https://cs.nyu.edu/~yann/2006f-G22-2565-001/diglib/lecun-98.pdf"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "二〇一九年三月，五十八岁的勒昆和杰弗里·辛顿、约书亚·本吉奥一起，被公布为二〇一八年度图灵奖得主。",
+        "授奖理由肯定了三人在深度神经网络的概念与工程上作出的突破。"
+      ],
+      "section": "life",
+      "source_url": "https://awards.acm.org/binaries/content/assets/press-releases/2019/march/turing-award-2018.pdf"
+    }
+  ],
+  "visual_argument": {
+    "impression": "这张照片抓人的是一静一动：黑眼镜把视线拦住了半拍，下面那张微微张开的嘴，倒像马上就要有声音。",
+    "contrast": "最亮的地方在头发上，目光却还是先回到眼前这道黑框。",
+    "closing": "眼镜让人停下来看，嘴边这道没合拢的缝，又把这一刻往前推了一点。"
+  },
+  "desc": "扬·勒昆，一九六零年至今。扬·勒昆的眼镜把视线留在哪儿。以古籍图文作肖像的视觉与文化比较。",
+  "tags": [
+    "扬·勒昆",
+    "人工智能",
+    "图灵奖",
+    "计算机视觉"
+  ],
+  "portrait_prompt": "",
+  "copy_rule": "portrait_classics_intro_v4",
+  "research": {
+    "name": "扬·勒昆",
+    "display_name": "扬·勒昆",
+    "lifespan": "1960年—至今",
+    "status": "living",
+    "as_of": "2026-12-08",
+    "birth_source": "https://www.heidelberg-laureate-forum.org/laureate/yann-lecun/",
+    "status_source": "https://www.wikidata.org/wiki/Q3571662",
+    "sources": [
+      "https://www.heidelberg-laureate-forum.org/laureate/yann-lecun/",
+      "https://awards.acm.org/binaries/content/assets/press-releases/2019/march/turing-award-2018.pdf",
+      "https://cs.nyu.edu/~yann/2006f-G22-2565-001/diglib/lecun-98.pdf",
+      "https://www.wikidata.org/wiki/Q3571662"
+    ],
+    "facts": [
+      {
+        "subject": "扬·勒昆",
+        "claim": "他是图灵奖得主，研究怎样让计算机认出图像里的东西。",
+        "url": "https://awards.acm.org/binaries/content/assets/press-releases/2019/march/turing-award-2018.pdf"
+      },
+      {
+        "subject": "扬·勒昆",
+        "claim": "一九九八年，勒昆和几位合作者发表了一篇关于文档识别的论文。其中一个很实际的难题是，支票上的数字由不同的人手写，笔画粗细不同，同一个数字也可能落在格子里稍偏一点的位置。 他们介绍了卷积网络怎样从样本里学出有用的局部特征，再把这些特征合起来辨认数字。这项工作也用到了实际的支票阅读系统。",
+        "url": "https://cs.nyu.edu/~yann/2006f-G22-2565-001/diglib/lecun-98.pdf"
+      },
+      {
+        "subject": "扬·勒昆",
+        "claim": "二〇一九年三月，五十八岁的勒昆和杰弗里·辛顿、约书亚·本吉奥一起，被公布为二〇一八年度图灵奖得主。授奖理由肯定了三人在深度神经网络的概念与工程上作出的突破。",
+        "url": "https://awards.acm.org/binaries/content/assets/press-releases/2019/march/turing-award-2018.pdf"
+      }
+    ],
+    "wiki": {
+      "qid": "Q3571662",
+      "names": [
+        "扬·勒昆",
+        "Yann LeCun"
+      ],
+      "url": "https://www.wikidata.org/wiki/Q3571662"
+    }
+  },
+  "portrait_asset": "selected-photo",
+  "portrait_source": {
+    "file": "portrait_source_d493dc823b69761eb91bb2f309f9f0713c2b524e824f333f6ea0065d9452965d.jpg",
+    "sha256": "d493dc823b69761eb91bb2f309f9f0713c2b524e824f333f6ea0065d9452965d",
+    "credit": "画像来源：维基共享资源 Yann_LeCun_-_2018_(cropped).jpg（Jérémy Barande / École polytechnique Université Paris-Saclay，CC BY-SA 2.0）。照片经裁剪、缩放。改编的照片及封面照片沿用 CC BY-SA 2.0。原图：https://commons.wikimedia.org/wiki/File:Yann_LeCun_-_2018_(cropped).jpg 许可：https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "fact_review": {
+    "status": "passed",
+    "method": "人工比对本期照片、上海文明书局影印页、人物身份和生平出处。"
+  }
+}

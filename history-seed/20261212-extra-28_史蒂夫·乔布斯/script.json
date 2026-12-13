@@ -1,0 +1,193 @@
+{
+  "topic": "史蒂夫·乔布斯",
+  "title": "乔布斯的脸，上头圆，下巴却有点方",
+  "cover_text": "史蒂夫·乔布斯",
+  "scenes": [
+    {
+      "section": "identity",
+      "image_prompt": "",
+      "lines": [
+        "史蒂夫·乔布斯，一九五五年至二零一一年。"
+      ]
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "他是苹果公司的联合创始人。"
+      ],
+      "section": "intro",
+      "source_url": "https://www.apple.com/stevejobs/"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "从面相上来看，乔布斯这张脸，上头又宽又圆，下巴窄了不少，倒有点方。",
+        "头顶是一整道圆弧，下巴两边各拐了个弯，中间有一小截几乎是平的。",
+        "《神相水镜集》讲三停，上停指额头，中停指鼻子，下停指下巴。",
+        "照片里，额头两侧的发际线退得很靠后，头顶的短发很稀，透过头发还能看见头皮。",
+        "到了画面左边，耳朵上方的头发就密多了。",
+        "这片灰发挨着额头的那一边，从鬓角往上，有挺长一段近乎是直的。",
+        "挨着深蓝色背景的那一边，先往外鼓出一点，再慢慢朝头顶弯过去。",
+        "绕到头顶，短发只剩薄薄一层，像给明亮的额头镶了一道深色的细边。"
+      ],
+      "section": "portrait",
+      "feature": "额头两侧的发际线与头顶的圆弧",
+      "classic_source": "《神相水镜集》上册卷一·《三停者》·扫描第40页",
+      "book_basis": "《神相水镜集》讲三停，上停指额头，中停指鼻子，下停指下巴。",
+      "photo_detail": "照片里，额头两侧的发际线退得很靠后，头顶的短发很稀，透过头发还能看见头皮。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "顺着这道弧线往下，两只耳朵比鬓角又往外探出一小截。",
+        "《神相水镜集》里还讲到五岳，鼻子是中岳，两边的颧部是东岳和西岳。",
+        "照片里，鼻尖偏向画面右边，从鼻翼到耳朵这段距离，左边明显比右边长。",
+        "左边的颧部，靠近镜片下沿的地方亮，越往耳朵那边去，颜色越暗。",
+        "到了耳垂底下，脸颊的边缘往里错开了一小截，接着才斜着往下走。",
+        "右边的光一直照到脸颊最外沿，耳垂跟脸颊几乎连成了一片。",
+        "画面左边露出来的脸颊更宽，往下到了下颌，倒是右边的轮廓更清楚。"
+      ],
+      "section": "portrait",
+      "feature": "两侧颧部的明暗和耳垂下方的轮廓转折",
+      "classic_source": "《神相水镜集》上册卷一·五岳、四渎及《五岳论》·扫描第17页",
+      "book_basis": "《神相水镜集》里还讲到五岳，鼻子是中岳，两边的颧部是东岳和西岳。",
+      "photo_detail": "左边的颧部，靠近镜片下沿的地方亮，越往耳朵那边去，颜色越暗。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "画面右边，灰白的胡茬紧挨着深蓝色的背景，连边上支出来的短须都看得见。",
+        "这道亮边从耳垂底下斜着往下走，起初挺陡，快到下巴的时候，慢慢拐了个圆弯。",
+        "左边也有这么一个弯，只是胡茬落在暗处，看着是深灰色的。",
+        "下巴看着有点方，偏偏这两个拐弯都挺圆。",
+        "两个弯之间还隔着一小段，灰白的胡茬在这儿排成了一道近乎水平的短边。",
+        "衬出头顶那道大圆弧的是深蓝色的背景，衬出下巴这小段平边的，却是脖子上的阴影。"
+      ],
+      "section": "portrait",
+      "feature": "灰白胡茬勾出的下颌斜边和下巴底部的短平边",
+      "classic_source": "",
+      "book_basis": "",
+      "photo_detail": "画面右边，灰白的胡茬紧挨着深蓝色的背景，连边上支出来的短须都看得见。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "2007年1月9日，乔布斯发布了苹果的第一款手机，iPhone。",
+        "按苹果当天的介绍，这款产品把三种设备的功能合在了一起：一部手机，一台宽屏音乐播放器，还有一台互联网通信设备。"
+      ],
+      "section": "life",
+      "source_url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "用手指在屏幕上点按、轻扫，或者用两根手指捏合，就能操作这部手机。",
+        "从发布到上市，中间隔了五个多月。",
+        "同年6月29日，初代iPhone在美国的苹果零售店正式开售。"
+      ],
+      "section": "life",
+      "source_url": "https://www.apple.com/newsroom/2007/06/28iPhone-Premieres-This-Friday-Night-at-Apple-Retail-Stores/"
+    }
+  ],
+  "visual_argument": {
+    "impression": "乔布斯这张脸，上头又宽又圆，下巴窄了不少，倒有点方。",
+    "contrast": "画面左边露出来的脸颊更宽，往下到了下颌，倒是右边的轮廓更清楚。",
+    "closing": "衬出头顶那道大圆弧的是深蓝色的背景，衬出下巴这小段平边的，却是脖子上的阴影。"
+  },
+  "desc": "史蒂夫·乔布斯，一九五五年至二零一一年。第28期｜从头顶的圆弧看到灰白胡茬下的平边，再说初代iPhone的发布与上市。相书据上海文明书局印行本《神相水镜集》上册卷一，三停见扫描第40页，五岳见第17页。资料：苹果官网纪念页（S1）、发布稿（S2）及开售公告（S3）。",
+  "tags": [
+    "史蒂夫·乔布斯",
+    "一日一面相",
+    "苹果公司",
+    "初代iPhone",
+    "人物肖像",
+    "神相水镜集",
+    "科技史"
+  ],
+  "portrait_prompt": "Paint a realistic upper-body portrait of Steve Jobs as he appeared in his fifties, nearly facing the viewer with his face turned slightly toward the viewer's right. He has a broad, high forehead, a smoothly rounded crown, prominent cheekbones, a tapering jaw and a narrower chin with softly rounded corners and a short, nearly flat lower edge. His eyes appear dark behind small oval rimless spectacles with thin metal temples. He has gently arched gray-brown eyebrows, a prominent straight nose with a rounded tip, close salt-and-pepper stubble along the cheeks, jaw and chin, and a short matching mustache. His hairline is deeply receded, with sparse short hair across the crown and denser graying hair at the sides. He wears a plain black mock turtleneck and no headwear. Directional lighting highlights the forehead and the silvery stubble along the viewer's right side of the jaw. Preserve the contrasting contours of the rounded crown and the subtly squared chin against a deep midnight-blue background, with a dark natural shadow beneath the chin.",
+  "fact_review": {
+    "status": "skipped",
+    "revised": false
+  },
+  "copy_rule": "portrait_classics_short_v5",
+  "research": {
+    "mode": "verified_web",
+    "name": "史蒂夫·乔布斯",
+    "display_name": "史蒂夫·乔布斯",
+    "ambiguous": false,
+    "as_of": "2026-12-12",
+    "identity_check": {
+      "qid": "Q19837",
+      "input": "史蒂夫·乔布斯"
+    },
+    "wiki": {
+      "qid": "Q19837",
+      "title": "Steve Jobs",
+      "names": [
+        "Steve Jobs",
+        "史提夫·喬布斯",
+        "史蒂夫·乔布斯",
+        "喬布斯",
+        "史提夫·賈伯斯",
+        "史提芬·喬布斯",
+        "史蒂夫乔布斯",
+        "史提夫·賈布斯",
+        "賈伯斯",
+        "史蒂夫·賈伯斯",
+        "斯蒂夫·乔布斯",
+        "賈柏斯",
+        "史提芬·乔布斯",
+        "乔布斯",
+        "史蒂夫",
+        "Steven Paul Jobs"
+      ],
+      "descriptions": [
+        "American entrepreneur; co-founder of Apple Inc. (1955–2011)",
+        "美國企業家・蘋果公司創辦人",
+        "美国企业家，苹果公司创办人",
+        "美國企業家，蘋果公司創辦人"
+      ],
+      "name": "史蒂夫·乔布斯",
+      "birth": "1955",
+      "death": "2011",
+      "status": "deceased",
+      "url": "https://en.wikipedia.org/wiki/Steve_Jobs",
+      "extract": "Steven Paul Jobs  (February 24, 1955 – October 5, 2011) was an American businessman and investor. A pioneer of the personal computer revolution of the 1970s and 1980s, Jobs co-founded Apple Computer Company (now Apple Inc.) in 1976 with his early business partner Steve Wozniak. After the company's board of directors fired him in 1985, he founded NeXT in the same year and purchased Pixar in 1986, becoming its chairman and majority shareholder until 2007. Jobs returned to Apple in 1997 as CEO, where he was closely involved with the creation and promotion of many of the company's most influential products until his resignation in 2011.\nJobs was born in San Francisco in 1955 and adopted shortly afterward. He attended Reed College in 1972 before withdrawing that same year. In 1974, he traveled through India, seeking enlightenment before later studying Zen Buddhism. He and Wozniak co-founded Apple in 1976 to further develop and sell Wozniak's Apple I personal computer. Together, the duo gained fame and wealth a year later with the production and sale of the Apple II, one of the first highly successful mass-produced microcomputers. \nJobs saw the commercial potential of the Xerox Alto in 1979...",
+      "entity_url": "https://www.wikidata.org/wiki/Q19837"
+    },
+    "status": "deceased",
+    "birth_source": "https://www.wikidata.org/wiki/Q19837",
+    "status_source": "https://en.wikipedia.org/wiki/Steve_Jobs",
+    "lifespan": "1955年—2011年",
+    "sources": [
+      "https://www.apple.com/stevejobs/",
+      "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+      "https://www.apple.com/newsroom/2007/06/28iPhone-Premieres-This-Friday-Night-at-Apple-Retail-Stores/",
+      "https://en.wikipedia.org/wiki/Steve_Jobs",
+      "https://www.wikidata.org/wiki/Q19837"
+    ],
+    "facts": [
+      {
+        "subject": "史蒂夫·乔布斯",
+        "claim": "史蒂夫·乔布斯，1955年至2011年，苹果联合创始人。",
+        "url": "https://www.apple.com/stevejobs/"
+      },
+      {
+        "subject": "史蒂夫·乔布斯",
+        "claim": "2007年1月9日乔布斯发布初代iPhone，将手机、宽屏音乐播放器和互联网通信设备合在一台设备上，用户可用手指在屏幕上操作。照片仅作肖像，不能说是发布初代手机的当场照片。",
+        "url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/"
+      },
+      {
+        "subject": "史蒂夫·乔布斯",
+        "claim": "2007年6月29日，初代iPhone在美国苹果零售店开售，手指点按、轻扫或捏合即可在屏幕上操作。",
+        "url": "https://www.apple.com/newsroom/2007/06/28iPhone-Premieres-This-Friday-Night-at-Apple-Retail-Stores/"
+      }
+    ]
+  },
+  "portrait_asset": "selected-photo",
+  "portrait_source": {
+    "file": "portrait_source_9358e4746a7c69e1aa39ae2f89df43d9856922951615ecb091c5f559aea78a9d.jpg",
+    "sha256": "9358e4746a7c69e1aa39ae2f89df43d9856922951615ecb091c5f559aea78a9d",
+    "credit": "画像来源：维基共享资源 Steve Jobs Headshot 2010-CROP (cropped 2).jpg（Matthew Yohe，CC BY-SA 3.0） https://commons.wikimedia.org/wiki/File:Steve_Jobs_Headshot_2010-CROP_(cropped_2).jpg https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+}

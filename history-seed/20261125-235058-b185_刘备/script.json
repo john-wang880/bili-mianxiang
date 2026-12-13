@@ -1,0 +1,43 @@
+{
+  "topic": "刘备",
+  "title": "双耳垂肩是演义，垂手过膝见正史",
+  "cover_text": "刘备",
+  "scenes": [
+    {
+      "image_prompt": "",
+      "lines": [
+        "刘备，字玄德，蜀汉开国皇帝。",
+        "他是涿郡人，早年与母亲织席贩履。",
+        "《三国志·先主传》记他身长七尺五寸。",
+        "传中还说：“垂手下膝，顾自见其耳。”",
+        "也就是双手垂下过膝，回头能看见自己的耳朵。",
+        "《三国演义》又添了“两耳垂肩”一笔。",
+        "传统相法以耳为采听官，也拿耳相论福寿。",
+        "耳大垂厚，便断作福厚寿长。",
+        "照小说的写法，这是少见的大福之相。",
+        "可正史没写耳垂长短，更没说厚薄。",
+        "至于垂手过膝，相家把它看作贵相。",
+        "刘备一度接掌徐州，却被吕布夺了下邳。",
+        "他此后屡遭败绩，先后投奔袁绍、刘表。",
+        "他在赤壁联孙破曹，随后取得荆南四郡。",
+        "此后他取益州、夺汉中，进位汉中王。",
+        "公元二二一年，他在成都称帝。",
+        "从织席贩履到称帝，倒合了长臂主贵的断语。",
+        "称帝次年，他在夷陵败给陆逊。",
+        "再过一年，他病逝于永安宫。",
+        "这副异相对得上他的帝位，却断不出他的起落。"
+      ]
+    }
+  ],
+  "desc": "《三国志》记刘备垂手下膝，回头能看见自己的耳朵；两耳垂肩则是《三国演义》的写法。本期分清正史与小说，再用传统相法的耳相与长臂断语，对照他从织席贩履到成都称帝、晚年兵败夷陵的经历。",
+  "tags": [
+    "刘备",
+    "一日一面相",
+    "三国志",
+    "三国演义",
+    "蜀汉",
+    "历史科普",
+    "传统相学"
+  ],
+  "portrait_prompt": "Full-length painted portrait of a man in his late fifties in the late Eastern Han period. He stands upright with both arms relaxed at his sides and his fingertips extending below his knees, as recorded in the chronicle. Turn his head slightly and give him prominent ears, a plausible interpretation of the account that he could turn and see his own ears. Keep the lobes well above his shoulders. Use a broad oval face, dark almond-shaped eyes, gently arched brows, a straight nose, a short mustache, and a neat chin beard as artistic choices rather than documented features. His dark hair, graying at the temples, is tied in a topknot beneath a black Han-style jinxian official cap. Dress him in a right-closing silk robe with a crossed collar, wide sleeves, and a waist sash. Keep both hands and knees visible."
+}

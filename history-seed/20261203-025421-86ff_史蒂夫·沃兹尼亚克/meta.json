@@ -1,0 +1,33 @@
+{
+  "day": 12,
+  "day_in_video": false,
+  "topic": "史蒂夫·沃兹尼亚克",
+  "pool_topic": "史蒂夫·沃兹尼亚克",
+  "headline": "一张笑脸，眼睛和嘴角谁先笑？",
+  "title": "12.一日一面相：史蒂夫·沃兹尼亚克｜新版样片",
+  "desc": "史蒂夫·沃兹尼亚克（1950年—至今）。沃兹尼亚克笑起来，嘴角扬得高，眼睛反倒收窄了。顺着眉毛和胡子的几条线看完这张肖像，再回到他做的头两台苹果电脑。\n本视频由AI辅助创作。\n参考资料\n《麻衣相法》上册扫描页5《十二宫分之图》\nhttps://computerhistory.org/profile/steve-wozniak/\nhttps://www.invent.org/inductees/steve-wozniak\n画像来源：维基共享资源 Steve Wozniak by Gage Skidmore.jpg（Gage Skidmore，CC BY-SA 3.0）。原图及摄影署名：https://commons.wikimedia.org/wiki/File:Steve_Wozniak_by_Gage_Skidmore.jpg\n照片经裁剪与缩放，处理后的照片同样按 CC BY-SA 3.0 提供：https://creativecommons.org/licenses/by-sa/3.0/\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "沃兹尼亚克",
+    "苹果电脑",
+    "计算机史",
+    "摄影"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.7227615965480043,
+      "life": 0.2772384034519957
+    },
+    "audio_share": {
+      "portrait": 0.7200795809224816,
+      "life": 0.2799204190775184
+    }
+  }
+}

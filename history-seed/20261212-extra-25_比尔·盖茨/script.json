@@ -1,0 +1,221 @@
+{
+  "topic": "比尔·盖茨",
+  "title": "比尔·盖茨：唇线几乎是直的，笑意从哪儿来？",
+  "cover_text": "比尔·盖茨",
+  "scenes": [
+    {
+      "section": "identity",
+      "image_prompt": "",
+      "lines": [
+        "比尔·盖茨，一九五五年至今。"
+      ]
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "他和保罗·艾伦共同创办了微软。"
+      ],
+      "section": "intro",
+      "source_url": "https://zh.wikipedia.org/wiki/%E6%AF%94%E5%B0%94%C2%B7%E7%9B%96%E8%8C%A8"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "从面相上来看，盖茨像是抿着嘴在笑，可带出笑意的那道弯，偏偏在嘴角外头。",
+        "画面左边的嘴角低，右边的嘴角高，中间这道唇缝斜是斜，却几乎是直的。",
+        "《麻衣相法》卷二的口形图里，方口和仰月口画在同一页上，都是用合拢的唇线勾出不同的轮廓。",
+        "照片里，上唇的颜色跟周围的皮肤很接近，下唇正中透着一点粉色。",
+        "上下唇贴在一起，最清楚的就是交界处那条细细的暗线。",
+        "从左边嘴角起，这条线就斜着往上走，过了正中间，斜度也没怎么变。",
+        "到了看着翘得最高的右边嘴角，最后那一小截反倒渐渐走平了。"
+      ],
+      "section": "portrait",
+      "feature": "左低右高、接近直线的唇缝",
+      "classic_source": "《麻衣相法》上册卷二·口形图·扫描第87页",
+      "book_basis": "《麻衣相法》卷二的口形图里，方口和仰月口画在同一页上，都是用合拢的唇线勾出不同的轮廓。",
+      "photo_detail": "从左边嘴角起，这条线就斜着往上走，过了正中间，斜度也没怎么变。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "同样是左低右高，两只眼睛的高低差还要大一点。",
+        "镜片后面，两只眼睛都呈窄窄的椭圆形，瞳孔周围那圈灰蓝色，上下各让眼皮遮住了一截。",
+        "画面右边那只眼睛，连下眼皮都比左边那只眼睛的上眼皮略高一点。",
+        "单看嘴，像是右边嘴角翘起来了，可把两边的瞳孔连起来，这条线跟唇缝差不多平行。",
+        "盖茨的头微微偏向画面左边，眼睛和嘴就这么一起斜了过来。"
+      ],
+      "section": "portrait",
+      "feature": "两眼的高低差与唇缝的斜度",
+      "classic_source": "",
+      "book_basis": "",
+      "photo_detail": "画面右边那只眼睛，连下眼皮都比左边那只眼睛的上眼皮略高一点。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "跟这两条斜线一比，脸颊上的纹路就弯得多了。",
+        "《神相水镜集》讲五岳，把鼻子叫作中岳，左右两颧分别叫作东岳和西岳。",
+        "照片里，两边颧骨下方各有一片亮光，靠近鼻翼的这一侧，却各有一道斜着往下走的浅沟。",
+        "画面右边这道，从鼻翼旁边往外伸，到了嘴角附近，颜色就淡了。",
+        "左边这道却兜了个大弯。",
+        "它从鼻翼旁边一路往外撇，到了跟嘴角齐平的地方，还在往下走。",
+        "绕过嘴角以后，才又朝下巴的方向拐回来。",
+        "两边嘴角是右边高，嘴边的弧线倒是左边看得更全。",
+        "乍看像是嘴角弯出了笑意，细看，唇缝的尽头和脸颊上这道弯之间，还隔着一小块亮亮的皮肤。"
+      ],
+      "section": "portrait",
+      "feature": "鼻翼旁向下延伸、绕过左侧嘴角的弧形纹路",
+      "classic_source": "《神相水镜集》上册卷一·五岳、四渎及《五岳论》·扫描第17页",
+      "book_basis": "《神相水镜集》讲五岳，把鼻子叫作中岳，左右两颧分别叫作东岳和西岳。",
+      "photo_detail": "照片里，两边颧骨下方各有一片亮光，靠近鼻翼的这一侧，却各有一道斜着往下走的浅沟。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "盖茨和艾伦给Altair电脑写BASIC解释器时，手头连这台电脑用的芯片都没有。",
+        "艾伦用哈佛的大型机模拟那块芯片，盖茨负责写解释器的主体代码。"
+      ],
+      "section": "life",
+      "source_url": "https://www.gatesnotes.com/meet-bill/source-code/reader"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "据微软年表记载，一九七五年七月一日，这套软件正式发货。",
+        "七月二十二日，两人跟电脑厂商签许可协议时，还没给这次合作定下名字。"
+      ],
+      "section": "life",
+      "source_url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "据艾伦回忆，两人想过叫“艾伦和盖茨”，又觉得听着太像律师事务所。",
+        "艾伦把“微处理器”和“软件”的英文各取开头一截，中间加上一道短横，拼出了微软最早的英文名。"
+      ],
+      "section": "life",
+      "source_url": "https://www.vanityfair.com/news/2011/05/paul-allen-201105"
+    }
+  ],
+  "visual_argument": {
+    "impression": "盖茨像是抿着嘴在笑，可带出笑意的那道弯，偏偏在嘴角外头。",
+    "contrast": "单看嘴，像是右边嘴角翘起来了，可把两边的瞳孔连起来，这条线跟唇缝差不多平行。",
+    "closing": "乍看像是嘴角弯出了笑意，细看，唇缝的尽头和脸颊上这道弯之间，还隔着一小块亮亮的皮肤。"
+  },
+  "desc": "比尔·盖茨，一九五五年至今。第25期｜唇缝几乎是直的，哪道弧线带出了笑意？图版见《麻衣相法》上册卷二口形图扫描第87页，五岳释义见《神相水镜集》上册卷一扫描第17页，均为上海文明书局印行本。身份见S8，生平见盖茨自述S5、微软官方年表S7及艾伦回忆S6。",
+  "tags": [
+    "比尔·盖茨",
+    "一日一面相",
+    "微软",
+    "保罗·艾伦",
+    "计算机史",
+    "肖像观察",
+    "麻衣相法",
+    "神相水镜集"
+  ],
+  "portrait_prompt": "Create a realistic painted portrait of Bill Gates as an older man around seventy in appearance. He has a long oval face with a broad forehead, fine horizontal forehead lines, short vertical creases between the brows, lightly textured fair skin, narrow blue-gray eyes, sparse light gray eyebrows, a straight nose with a rounded tip, thin closed lips, and a rounded chin. His cheeks have visible curved folds extending from beside the nose toward the corners of the mouth, especially on the viewer's left. He is clean-shaven, with short, slightly wavy silver-gray hair swept loosely to one side and no headwear. He wears dark gray rectangular eyeglasses with rounded corners, a navy business suit, a pale blue button-down shirt, and a burgundy tie with diagonal silver stripes. His head tilts slightly toward the viewer's left, making the eye and mouth corner on the viewer's right appear higher. His lips form a nearly straight, gently inclined line with a faint suggestion of a smile. One hand holds a silver pen near his chest. Use soft frontal lighting and a blue background with partially visible yellow stars.",
+  "fact_review": {
+    "status": "skipped",
+    "revised": false
+  },
+  "copy_rule": "portrait_classics_short_v5",
+  "research": {
+    "as_of": "2026-12-12",
+    "mode": "web_search",
+    "name": "比尔·盖茨",
+    "display_name": "比尔·盖茨",
+    "name_source": "https://en.wikipedia.org/wiki/Bill_Gates",
+    "identity_check": {
+      "input": "比尔·盖茨",
+      "qid": "Q5284",
+      "reason": "与指定人物编号一致"
+    },
+    "lifespan": "1955年—至今",
+    "status": "living",
+    "facts": [
+      {
+        "subject": "比尔·盖茨",
+        "claim": "1974年12月，保罗·艾伦在哈佛校园的报刊亭看到《大众电子》杂志，拿给比尔·盖茨看。封面上的Altair 8800让两人看到了开发个人电脑软件的机会。",
+        "url": "https://www.gatesnotes.com/meet-bill/source-code/stack/source-code-download-banner"
+      },
+      {
+        "subject": "比尔·盖茨",
+        "claim": "据比尔·盖茨回忆，盖茨和保罗·艾伦联系Altair制造商MITS的创始人埃德·罗伯茨，声称已有适用于这台电脑所用芯片的BASIC软件。实际上两人还没写出来，随后花了两个月日夜赶工。",
+        "url": "https://www.gatesnotes.com/meet-bill/source-code/reader"
+      },
+      {
+        "subject": "比尔·盖茨",
+        "claim": "由于手头没有Altair使用的英特尔8080芯片，保罗·艾伦在哈佛大学的PDP-10大型机上编写模拟程序，让团队无需真机就能测试软件。比尔·盖茨负责编写BASIC解释器的主体代码，蒙特·戴维多夫负责数学运算模块。",
+        "url": "https://www.gatesnotes.com/meet-bill/source-code/reader"
+      },
+      {
+        "subject": "比尔·盖茨",
+        "claim": "当时给Altair添购内存的费用可能超过电脑本身的价格。为了把BASIC代码控制在4KB以内，并给用户自己编写的程序留下空间，比尔·盖茨采用了紧凑的数据结构和高效算法来节省内存。",
+        "url": "https://www.gatesnotes.com/meet-bill/source-code/reader"
+      },
+      {
+        "subject": "比尔·盖茨",
+        "claim": "据微软共同创办人保罗·艾伦回忆，在MITS演示与比尔·盖茨共同开发的BASIC时，艾伦当着埃德·罗伯茨和比尔·耶茨的面，用Altair前面板的开关逐字节输入引导程序，再用纸带读入解释器。艾伦键入PRINT 2+2，机器立即打印出4。这条指令同时检验了盖茨的核心代码、戴维多夫的浮点运算模块和艾伦的关键词压缩代码。",
+        "url": "https://www.vanityfair.com/news/2011/05/paul-allen-201105"
+      },
+      {
+        "subject": "比尔·盖茨",
+        "claim": "据微软官方年表，1975年7月1日，比尔·盖茨和保罗·艾伦开发的Altair BASIC以2.0版正式发货，分为4K和8K两个版本。7月22日，两人与MITS签署BASIC解释器许可协议，当时尚未选定微软这个名字。",
+        "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975"
+      },
+      {
+        "subject": "比尔·盖茨",
+        "claim": "据保罗·艾伦回忆，签订首份BASIC合同后，艾伦和比尔·盖茨曾考虑用两人的姓氏取名Allen & Gates，但觉得太像律师事务所。艾伦随后把微处理器（microprocessors）和软件（software）两个英文词组合成Micro-Soft，两人当即认定这个名字合适。",
+        "url": "https://www.vanityfair.com/news/2011/05/paul-allen-201105"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Gates",
+      "https://www.biography.com/business-leaders/bill-gates",
+      "https://www.axios.com/2026/12/09/san-francisco-ai-boom-awe-dread",
+      "https://www.gatesnotes.com/meet-bill/source-code/stack/source-code-download-banner",
+      "https://www.gatesnotes.com/meet-bill/source-code/reader",
+      "https://www.vanityfair.com/news/2011/05/paul-allen-201105",
+      "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
+      "https://zh.wikipedia.org/wiki/%E6%AF%94%E5%B0%94%C2%B7%E7%9B%96%E8%8C%A8",
+      "https://www.wikidata.org/wiki/Q5284"
+    ],
+    "birth_source": "https://www.biography.com/business-leaders/bill-gates",
+    "status_source": "https://www.axios.com/2026/12/09/san-francisco-ai-boom-awe-dread",
+    "wiki": {
+      "qid": "Q5284",
+      "title": "比尔·盖茨",
+      "names": [
+        "比尔·盖茨",
+        "Bill Gates",
+        "比爾·蓋茨",
+        "比尔盖茨",
+        "比爾蓋茨",
+        "William H. Gates III",
+        "William Henry \"Bill\" Gates",
+        "William H. Gates",
+        "William Henry \"Bill\" Gates III",
+        "William Henry Gates",
+        "William \"Bill\" Henry Gates"
+      ],
+      "descriptions": [
+        "American businessman, investor, and philanthropist (born 1955)",
+        "美國企業家"
+      ],
+      "name": "比尔·盖茨",
+      "birth": "1955",
+      "death": "",
+      "status": "living",
+      "url": "https://zh.wikipedia.org/wiki/%E6%AF%94%E5%B0%94%C2%B7%E7%9B%96%E8%8C%A8",
+      "extract": "威廉·亨利·盖茨三世，KBE（英語：William Henry Gates III，1955年10月28日—），常稱比爾·蓋茨（Bill Gates），是一名美國著名资本家、投资者、軟件工程師、慈善家。他與保羅·艾倫一起創建微軟公司，曾任微軟董事長、CEO和首席軟件設計師，並持有公司超過8%的普通股，也是公司最大的個人股東。\n1995年到2007年的《福布斯》全球富豪榜中，蓋茨曾經連續13年蟬聯世界首富。2008年6月27日離開微軟公司，並把580億美元個人公司財產捐到比尔及梅琳达·盖茨基金会。《福布斯》杂志2014年美国富豪排名，盖茨以812億美元资产重登榜首。蓋茨在彭博亿万富翁指数和福布斯2019年億萬富翁排行榜中名列第2位，資產達到1,000億美元，他在2019美國400富豪榜以1,060億美元的資產排名第2。2020年4月，《富比士》公佈的全球富豪榜，蓋茨以淨資產980億美元，排名第2名。他在《富比士》2020年9月公佈的美國前400大富豪排名榜排名第2名，資產達1,110億美元。\n盖茨在2000年1月辞去微软首席执行官。他仍然担任董事长，并为自己创立一个新职位「首席软件架构师」。2006年6月，盖茨宣布，他将在微软的全职工作转变为兼职工作，他渐渐的转移他的职责。他于2014年2月辞去微软的董事长，同时仍作为技术顾问，協助新任命的首席执行官纳德拉。\n2017年11月当选为中国工程院外籍院士。2020年3月，盖茨离任微软及伯克希尔·哈撒韦的董事。此後他仅在微软内部担任CEO納德拉和其他高管的「技术顾问」。\n\n\n== 早年生活 ==\n\n1955年10月28日，蓋茨出生於華盛頓州西雅圖的瑞典人醫院，其父親老威廉乃當地著名律師，母親瑪麗時任布雷默頓一所初中學校教師、後來轉型成為華盛頓第一州際銀行董事，而外祖父马克斯韦尔（James Willard Maxwell）則是西雅圖國民城市銀行（National City Bank of Seattle）歷任行长之一。盖茨和兩個姊妹一塊長大，曾就讀於西雅圖的公立小學和私立的湖濱中學，在湖濱中學蓋茨認識了保羅艾倫，蓋茨是一名出色的學生，在他13歲时候就在湖滨中学接触到了ASR-33电传打字机并開始了電腦程式設計，他编写的第一个程序是三连棋。而后的1971年3月，一家位于俄勒冈州波特兰的信息科学公司曾找到湖滨中学的盖茨等人，请他们帮忙编制程序，但盖茨等人提出按版权协议和项目产品规定收费，最终他们获得了这个程序利润的10%，并获得应得的版权费等，所以盖茨常以个人自由和维护自己的知识产权而聞名。\n在盖茨17岁那年，艾伦推荐给盖茨一款英特尔软件公司推出的一款名为Intel 8008的处理器芯片，之后他们用其设计了一款计算交通流量的机器，并成立了交通数据公司。在盖茨进入哈佛大学前，曾在华盛顿特区担任一名众议院服务人员，在其实习期间，曾以每枚5美分的价格买入5000枚麦戈文…",
+      "entity_url": "https://www.wikidata.org/wiki/Q5284"
+    },
+    "ambiguous": false
+  },
+  "portrait_asset": "selected-photo",
+  "portrait_source": {
+    "file": "portrait_source_6f4ddf5cdefaaef5b091e28321d5ba00b359e9647a5153ab800fdcce788ebb35.jpg",
+    "sha256": "6f4ddf5cdefaaef5b091e28321d5ba00b359e9647a5153ab800fdcce788ebb35",
+    "credit": "画像来源：维基共享资源 Bill Gates - 2023 - P062021-203496 (cropped).jpg（European Commission / Jennifer Jacquemart，CC BY 4.0） https://commons.wikimedia.org/wiki/File:Bill_Gates_-_2023_-_P062021-203496_(cropped).jpg https://creativecommons.org/licenses/by/4.0/"
+  }
+}

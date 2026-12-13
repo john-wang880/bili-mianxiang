@@ -1,0 +1,165 @@
+{
+  "topic": "拉尔夫·贝尔",
+  "title": "拉尔夫·贝尔这张正面照，为什么越看越不像证件照",
+  "cover_text": "拉尔夫·贝尔",
+  "scenes": [
+    {
+      "section": "identity",
+      "image_prompt": "",
+      "lines": [
+        "拉尔夫·贝尔，一九二二年至二零一四年。"
+      ]
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "他是把电子游戏带进家庭电视的发明家。"
+      ],
+      "section": "intro",
+      "source_url": "https://invention.si.edu/invention-stories/ralph-h-baer-endowment-invention-education"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "从面相上来看，这张脸乍看端端正正，像要拍证件照；多看一眼，那两只眼睛已经往旁边看了。",
+        "最能给人这种端正感的，是一副细金属眼镜。横梁几乎横着搭在画面中心，两个镜片一边一个，鼻子就在下面。",
+        "《神相全编》的《十二宫诀》说命宫在两眉之间、山根之上。这一小块地方，放到照片里，正挨着镜架中间那两截细细的横线。",
+        "两道眉头夹着鼻梁上端，两只镜片又围出两个小框。先看这些硬线条，脸的正中很容易找。",
+        "镜框朝着镜头，眼珠却稍稍偏向画面左边，这两处没有指向同一个方向。",
+        "拿画面左边的眼睛看得最清楚：瞳孔一侧离镜片外沿还有一段距离，它的位置却已经偏离镜片的正中央。刚才那种左右齐整的印象，",
+        "到眼神这里就松动了。"
+      ],
+      "section": "portrait",
+      "feature": "正对镜头的眼镜与偏开的目光",
+      "classic_source": "《神相全编》卷一·《十二宫诀·一命宫》·扫描第67页",
+      "book_basis": "《神相全编》的《十二宫诀》说命宫在两眉之间、山根之上。这一小块地方，放到照片里，正挨着镜架中间那两截细细的横线。",
+      "photo_detail": "两道眉头夹着鼻梁上端，两只镜片又围出两个小框。先看这些硬线条，脸的正中很容易找。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "顺着鼻梁往上，是一整片受光的额头。这里线条少，浅色的头发贴着两侧；顺着鼻梁往下，下巴和白衬衫领子却隔着一道很清楚的阴影。",
+        "《神相水镜集》讲三停，把额、鼻、下颏分别称作上停、中停、下停。书页上的三个位置上下排开，适合拿来看看这张脸的中线。",
+        "照片里，额头的亮面宽，下巴的轮廓收得窄，两边白衬衫领子还在下巴底下合了起来。",
+        "刚才要是只看眼珠，目光会往画面左边走。现在退远一点，宽额头、鼻尖和领口又把视线拉回到中间。",
+        "同一张照片，远看是一个上宽下窄的正面轮廓；凑近了，才发现里面还有一个往旁边看的小动作。"
+      ],
+      "section": "portrait",
+      "feature": "额头与下颏的两端",
+      "classic_source": "《神相水镜集》上册卷一·《三停者》·扫描第40页",
+      "book_basis": "《神相水镜集》讲三停，把额、鼻、下颏分别称作上停、中停、下停。书页上的三个位置上下排开，适合拿来看看这张脸的中线。",
+      "photo_detail": "照片里，额头的亮面宽，下巴的轮廓收得窄，两边白衬衫领子还在下巴底下合了起来。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "嘴边也有这么个小动作。隔远一点，上下两片唇仿佛抿在一起；画面放大，正中却有一小段暗缝，下唇还带着一点亮。",
+        "《神相水镜集》的《论唇》用金覆说上唇，用金载说下唇。书里把上下分开来讲，正好提醒人把这道暗缝的两边分别看一遍。",
+        "上唇的颜色比旁边皮肤深，到了嘴角逐渐淡下去；下唇正中那点反光，却把下边沿托了出来。",
+        "如果只顺着眼镜的两边去比，这张脸看上去很规整。可眼睛偏开的那一点，嘴边似合未合的那一点，全是照片才留得住的小变化。",
+        "证件照似的框架还在，真正叫人再看一眼的，却是框里这两个不肯站正的小细节。"
+      ],
+      "section": "portrait",
+      "feature": "微微张开的唇线",
+      "classic_source": "《神相水镜集》上册卷一·《论唇》·扫描第55–56页",
+      "book_basis": "《神相水镜集》的《论唇》用金覆说上唇，用金载说下唇。书里把上下分开来讲，正好提醒人把这道暗缝的两边分别看一遍。",
+      "photo_detail": "上唇的颜色比旁边皮肤深，到了嘴角逐渐淡下去；下唇正中那点反光，却把下边沿托了出来。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "二十世纪六十年代后期，贝尔和同事做出一台能接家用电视的游戏原型机。它后来被叫做棕盒子。把控制器接上去，",
+        "屏幕上的光点就能随着玩家的操作移动，还能用来打两个人的电视网球。"
+      ],
+      "section": "life",
+      "source_url": "https://americanhistory.si.edu/collections/object/nmah_1301997"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "一九七二年，基于这台原型机的奥德赛进入市场，那年贝尔五十岁。电视机还是家里原先那一台，多接上一个盒子，",
+        "坐在屏幕前的人就能决定接下来会发生什么。"
+      ],
+      "section": "life",
+      "source_url": "https://americanhistory.si.edu/collections/object/nmah_1302004"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "如今，史密森尼学会收藏了贝尔留下的设计资料、硬件原型，也收藏了他做发明的地下室工作间。",
+        "从纸上画出的电路到真正接上电视的机器，这些物件都留了下来。"
+      ],
+      "section": "life",
+      "source_url": "https://invention.si.edu/invention-stories/ralph-h-baer-endowment-invention-education"
+    }
+  ],
+  "visual_argument": {
+    "impression": "这张脸乍看端端正正，像要拍证件照；多看一眼，那两只眼睛已经往旁边看了。",
+    "contrast": "镜框朝着镜头，眼珠却稍稍偏向画面左边，这两处没有指向同一个方向。",
+    "closing": "证件照似的框架还在，真正叫人再看一眼的，却是框里这两个不肯站正的小细节。"
+  },
+  "desc": "拉尔夫·贝尔，一九二二年至二零一四年。拉尔夫·贝尔这张正面照，为什么越看越不像证件照。以古籍图文作肖像的视觉与文化比较。",
+  "tags": [
+    "拉尔夫·贝尔",
+    "电子游戏史",
+    "游戏机",
+    "奥德赛"
+  ],
+  "portrait_prompt": "",
+  "copy_rule": "portrait_classics_intro_v4",
+  "research": {
+    "name": "拉尔夫·贝尔",
+    "display_name": "拉尔夫·贝尔",
+    "lifespan": "1922年—2014年",
+    "status": "deceased",
+    "as_of": "2026-12-08",
+    "birth_source": "https://invention.si.edu/invention-stories/ralph-h-baer-endowment-invention-education",
+    "status_source": "https://www.wikidata.org/wiki/Q70997",
+    "sources": [
+      "https://invention.si.edu/invention-stories/ralph-h-baer-endowment-invention-education",
+      "https://americanhistory.si.edu/collections/object/nmah_1301997",
+      "https://americanhistory.si.edu/collections/object/nmah_1302004",
+      "https://www.wikidata.org/wiki/Q70997"
+    ],
+    "facts": [
+      {
+        "subject": "拉尔夫·贝尔",
+        "claim": "他是把电子游戏带进家庭电视的发明家。",
+        "url": "https://invention.si.edu/invention-stories/ralph-h-baer-endowment-invention-education"
+      },
+      {
+        "subject": "拉尔夫·贝尔",
+        "claim": "二十世纪六十年代后期，贝尔和同事做出一台能接家用电视的游戏原型机。它后来被叫做棕盒子。把控制器接上去，屏幕上的光点就能随着玩家的操作移动，还能用来打两个人的电视网球。",
+        "url": "https://americanhistory.si.edu/collections/object/nmah_1301997"
+      },
+      {
+        "subject": "拉尔夫·贝尔",
+        "claim": "一九七二年，基于这台原型机的奥德赛进入市场，那年贝尔五十岁。电视机还是家里原先那一台，多接上一个盒子，坐在屏幕前的人就能决定接下来会发生什么。",
+        "url": "https://americanhistory.si.edu/collections/object/nmah_1302004"
+      },
+      {
+        "subject": "拉尔夫·贝尔",
+        "claim": "如今，史密森尼学会收藏了贝尔留下的设计资料、硬件原型，也收藏了他做发明的地下室工作间。从纸上画出的电路到真正接上电视的机器，这些物件都留了下来。",
+        "url": "https://invention.si.edu/invention-stories/ralph-h-baer-endowment-invention-education"
+      }
+    ],
+    "wiki": {
+      "qid": "Q70997",
+      "names": [
+        "拉尔夫·贝尔",
+        "Ralph H. Baer"
+      ],
+      "url": "https://www.wikidata.org/wiki/Q70997"
+    }
+  },
+  "portrait_asset": "selected-photo",
+  "portrait_source": {
+    "file": "portrait_source_264397b997127fcde6ca898cb7e252040e13f2d168fd25c48b31922f75b255e2.jpg",
+    "sha256": "264397b997127fcde6ca898cb7e252040e13f2d168fd25c48b31922f75b255e2",
+    "credit": "画像来源：维基共享资源 Ralph-Baer.jpg（Michael Schilling，CC BY-SA 3.0）。照片经裁剪、缩放。改编的照片及封面照片沿用 CC BY-SA 3.0。原图：https://commons.wikimedia.org/wiki/File:Ralph-Baer.jpg 许可：https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "fact_review": {
+    "status": "passed",
+    "method": "人工比对本期照片、上海文明书局影印页、人物身份和生平出处。"
+  }
+}

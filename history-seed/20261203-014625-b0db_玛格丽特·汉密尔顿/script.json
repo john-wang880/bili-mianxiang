@@ -1,0 +1,154 @@
+{
+  "topic": "玛格丽特·汉密尔顿",
+  "title": "汉密尔顿听见一二零二告警的时候",
+  "cover_text": "玛格丽特·汉密尔顿",
+  "scenes": [
+    {
+      "image_prompt": "",
+      "lines": [
+        "玛格丽特·汉密尔顿（1936年—2026年）。",
+        "照片里的汉密尔顿戴着一副圆眼镜，镜片后面，两道眉毛的眉梢都露了出来。",
+        "镜架中间搭着的那一小段鼻梁，老相书管它叫山根。",
+        "这张照片拍在阿波罗飞船的指令舱里。",
+        "她一只手往头顶的面板上伸。",
+        "阿波罗执行飞行任务的时候，汉密尔顿留在地面，跟着飞船上天的是她和同事写的程序。",
+        "一九六五年，她加入麻省理工学院仪器实验室的阿波罗项目，起初写的是无人任务的程序，后来带着团队做载人飞行的软件。",
+        "等到阿波罗十一号起飞，她已经跟过好几趟任务。",
+        "这一趟，飞船每飞过一程，她留意的都是同一件事：程序在这一步跑得怎么样？",
+        "一九六九年七月二十日，登月舱正在下降。",
+        "汉密尔顿在实验室的通信室里，听着宇航员跟休斯敦地面控制中心通话。",
+        "忽然报了程序告警。",
+        "四十年后，她回忆那一天，她还记得屋子里的一个动作：她望向对面的同事弗雷德·马丁，马丁也正看着她。",
+        "当时宇航员说了什么，地面留了通话记录。",
+        "阿姆斯特朗报出一二零二，请休斯敦解释这个告警。",
+        "登月舱还在往下飞，机上的计算机仍得给着陆做运算。",
+        "可排着队等它干的活，已经多到快忙不过来了。",
+        "先有一件事情值得留意。",
+        "照平常的安排，舱里的显示器正给宇航员看飞行信息。",
+        "如果告警还得老老实实排在它后面，宇航员光看眼前的屏幕，怎么知道计算机那头已经忙成这样了？",
+        "汉密尔顿讲过，软件给这种告警留了优先的位置。",
+        "平时显示的信息会被打断，告警号码先亮出来，让人知道现在得作决定了。",
+        "亮出号码是给人看的。",
+        "轮到计算机自己，它又怎么腾出时间来？",
+        "按汉密尔顿的回忆，软件把原先那一队等着执行的工作清掉，再重新启动该做的事。",
+        "恢复的时候，排在前面的是着陆眼下最要紧的运算。",
+        "原来队里那些没那么急的工作，可以先放一放。",
+        "这样，即使计算机顾不过来所有事情，登月舱下降要用的那些计算还能接着做。",
+        "休斯敦给阿姆斯特朗的答复是可以继续。",
+        "下降途中，通话里还出现了另一个号码，一二零一。",
+        "软件把告警送到显示器上，宇航员把号码报给地面，休斯敦再把决定传回舱里。",
+        "登月舱最终落到了月面上。",
+        "这回阿姆斯特朗向休斯敦报告的是，鹰号已经着陆。"
+      ]
+    }
+  ],
+  "desc": "玛格丽特·汉密尔顿（1936年—2026年）。阿波罗十一号的登月舱正在下降，阿姆斯特朗向休斯敦询问一二零二告警。汉密尔顿当时正在地面听这段通话。她后来讲起，那时飞船上的软件正在做什么。",
+  "tags": [
+    "玛格丽特·汉密尔顿",
+    "阿波罗计划",
+    "软件工程",
+    "机载软件",
+    "任务优先级",
+    "航天史",
+    "麻省理工学院"
+  ],
+  "portrait_prompt": "Paint a black-and-white portrait based on the supplied photograph. Show an adult woman who appears to be in her thirties, with her head turned slightly, an oval face that narrows toward the chin, and eyes visible through thin, rounded wire-rim glasses. Her brows are only partly visible. Keep the natural shape of her nose, with the narrow spectacle bridge resting high on it. She has long, side-parted hair that falls over one shoulder, no visible facial hair, and no headwear. Reproduce the period knit sweater with its alternating light and dark zigzag pattern.",
+  "fact_review": {
+    "status": "passed",
+    "revised": true
+  },
+  "copy_rule": "spoken_zh_v4",
+  "research": {
+    "as_of": "2026-12-03",
+    "mode": "web_search",
+    "name": "玛格丽特·汉密尔顿",
+    "display_name": "玛格丽特·汉密尔顿",
+    "name_source": "https://news.mit.edu/2026/margaret-hamilton-computing-pioneer-dies-1007",
+    "identity_check": {
+      "input": "玛格丽特·汉密尔顿",
+      "qid": "Q11628",
+      "reason": "同一人物条目"
+    },
+    "lifespan": "1936年—2026年",
+    "status": "deceased",
+    "facts": [
+      {
+        "subject": "玛格丽特·汉密尔顿",
+        "claim": "汉密尔顿于1965年加入麻省理工学院仪器实验室的阿波罗项目，先为无人飞行任务编写软件，后来带领团队开发载人任务的机载飞行软件。",
+        "url": "https://news.mit.edu/2026/margaret-hamilton-computing-pioneer-dies-1007"
+      },
+      {
+        "subject": "玛格丽特·汉密尔顿",
+        "claim": "汉密尔顿向麻省理工学院回忆，计算机快要过载时，1201和1202告警会抢先盖过常规显示。软件随即清空待执行的计算队列，重启时只恢复着陆所需的关键工作。",
+        "url": "https://news.mit.edu/2009/apollo-vign-0717"
+      },
+      {
+        "subject": "玛格丽特·汉密尔顿",
+        "claim": "NASA的这幅档案照片拍的是玛格丽特·汉密尔顿身处阿波罗指令舱。她戴圆眼镜，正在抬手够头顶的控制面板。",
+        "url": "https://commons.wikimedia.org/wiki/File:Margaret_Hamilton_in_action.jpg"
+      },
+      {
+        "subject": "玛格丽特·汉密尔顿",
+        "claim": "1969年7月20日阿波罗11号登月。汉密尔顿在麻省理工学院仪器实验室的通信监听室听宇航员和任务控制中心之间的对话。对于这个瞬间她在2009年（40年后）回忆，看到告警时她与同事弗雷德·马丁隔着屋子互看了一眼。",
+        "url": "https://news.mit.edu/2009/apollo-vign-0717"
+      },
+      {
+        "subject": "玛格丽特·汉密尔顿",
+        "claim": "下降时，任务通话中记录了阿姆斯特朗向地面报告程序告警，要求解释1202。休斯敦回复可以继续下降。记录里也出现了1201。登月舱最终着陆，阿姆斯特朗向休斯敦报告鹰号已经着陆。",
+        "url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.landing.html"
+      },
+      {
+        "subject": "玛格丽特·汉密尔顿",
+        "claim": "汉密尔顿回忆，在此以前她跟过几趟任务；这次是首次载人登月，从起飞开始，她留心的是机载软件在任务每个阶段的表现。她作为仪器实验室软件工程部门负责人，对阿波罗机载飞行软件负责。",
+        "url": "https://news.mit.edu/2009/apollo-vign-0717"
+      },
+      {
+        "subject": "玛格丽特·汉密尔顿",
+        "claim": "按汉密尔顿本人回忆，CPU将近过载时会清空待执行的队列，重新启动相关工作，让最高优先级任务继续执行；优先显示的1201/1202告警能打断原有显示，留给宇航员和地面作是否继续着陆的决定。",
+        "url": "https://news.mit.edu/2009/apollo-vign-0717"
+      }
+    ],
+    "sources": [
+      "https://news.mit.edu/2026/margaret-hamilton-computing-pioneer-dies-1007",
+      "https://news.mit.edu/2009/apollo-vign-0717",
+      "https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)",
+      "https://www.wikidata.org/wiki/Q11628",
+      "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.landing.html",
+      "https://commons.wikimedia.org/wiki/File:Margaret_Hamilton_in_action.jpg"
+    ],
+    "birth_source": "https://news.mit.edu/2026/margaret-hamilton-computing-pioneer-dies-1007",
+    "status_source": "https://news.mit.edu/2026/margaret-hamilton-computing-pioneer-dies-1007",
+    "wiki": {
+      "qid": "Q11628",
+      "title": "Margaret Hamilton (software engineer)",
+      "names": [
+        "Margaret Hamilton (software engineer)",
+        "瑪格麗特·汉密尔顿",
+        "Margaret Hamilton",
+        "玛格丽特·汉密尔顿",
+        "Rope Mother",
+        "玛格丽特·希菲尔德·汉密尔顿",
+        "玛格丽特·H·汉密尔顿",
+        "瑪嘉烈·希菲耀·咸美頓"
+      ],
+      "descriptions": [
+        "American mathematician and designer of embedded computer systems (1936–2026)",
+        "美國計算機科學家、數學家（1936–2026）"
+      ],
+      "name": "瑪格麗特·汉密尔顿",
+      "birth": "1936",
+      "death": "",
+      "status": "deceased",
+      "url": "https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)",
+      "extract": "Margaret Elaine Hamilton (née Heafield; August 17, 1936 – September 30, 2026) was an American computer scientist. She directed the Software Engineering Division at the MIT Instrumentation Laboratory, where she led the development of the on-board flight software for NASA's Apollo Guidance Computer for the Apollo program. She later founded the software companies Higher Order Software in 1976 and Hamilton Technologies in 1986 — both in Cambridge, Massachusetts.\nHamilton published more than 130 papers, proceedings, and reports, about sixty projects, and six major programs. She coined the term software engineering, stating, \"I began to use the term 'software engineering' to distinguish it from hardware and other kinds of engineering, yet treat each type of engineering as part of the overall systems engineering process.\"\nOn November 22, 2016, Hamilton received the Presidential Medal of Freedom from President Barack Obama for her work leading to the development of on-board flight software for NASA's Apollo moon missions.\n\n\n== Early life and education ==\nMargaret Heafield was born on August 17, 1936, in Paoli, Indiana, to Kenneth Heafield and Ruth Esther Heafield (née Partington). The family...",
+      "entity_url": "https://www.wikidata.org/wiki/Q11628"
+    },
+    "ambiguous": false
+  },
+  "portrait_asset": "selected-photo",
+  "portrait_source": {
+    "file": "portrait_source_d252eb707fb9d56b15d91b0ba64b7daef3f71503180ec800b70f0e3be9f1aac2.jpg",
+    "sha256": "d252eb707fb9d56b15d91b0ba64b7daef3f71503180ec800b70f0e3be9f1aac2",
+    "credit": "画像来源：维基共享资源 Margaret Hamilton in action.jpg（NASA，Public domain）"
+  }
+}

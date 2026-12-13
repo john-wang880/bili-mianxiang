@@ -1,0 +1,151 @@
+{
+  "topic": "黄仁勋",
+  "title": "黄仁勋把CUDA带进游戏显卡",
+  "cover_text": "黄仁勋",
+  "scenes": [
+    {
+      "image_prompt": "",
+      "lines": [
+        "黄仁勋（1963年—至今）。",
+        "这位英伟达联合创始人做过一个决定：给游戏画三维图像的显卡，也要能跑图形之外的计算程序。",
+        "照片里，从镜框上沿看到发际，他的额头中间宽而平，两侧的发际线顺着额角向鬓边弯下去。",
+        "按传统相法，眉上到发际这一段叫上停，上停宽展，主早运顺，做事有主见，也肯领头。",
+        "黄仁勋在计算机历史博物馆的口述史里提到，他在 LSI Logic 工作时，",
+        "就和当时在 Sun 的克里斯·马拉科夫斯基、柯蒂斯·普里姆合作开发过芯片。",
+        "后来，是这两位准备离开 Sun 创业，找他一块儿定方案。",
+        "1993年4月5日，三个人创办英伟达，要把三维图形带进游戏和多媒体市场。",
+        "1999年，英伟达推出 GeForce 256，游戏画面里的三维场景，",
+        "就是这类芯片要处理的东西。",
+        "画一帧游戏画面，不少像素的颜色可以同时算，不用等前一个算完才轮到后一个。",
+        "GPU 擅长的就是把许多这样的小计算并着做，换成别的任务，只要也能拆开同时算，",
+        "就有机会用上同一块芯片。",
+        "CUDA 给开发者的，就是把图形之外的计算交给 GPU 的办法。",
+        "芯片能算是一回事，有没有人愿意为它写软件，是另一回事。",
+        "黄仁勋在访谈里说，他想先让足够多的人手里有能跑 CUDA 的芯片，",
+        "再吸引开发者给这个平台写软件。",
+        "要是从一款专用计算芯片卖起，就得从头攒这批用户。",
+        "他推动的办法，是把 CUDA 做进 GeForce，",
+        "这条游戏产品线原本一年就能卖几百万颗 GPU。",
+        "玩家照常买显卡打游戏，开发者写出来的计算程序，也能在这些机器上跑。",
+        "销路是现成的，投入却省不下来，黄仁勋回忆，这个决定花掉了公司相当一部分利润。",
+        "2006年，英伟达推出 CUDA，接下来还要把写程序的工具交到开发者手里。",
+        "2007年2月16日，",
+        "英伟达团队放出了 CUDA 软件开发工具包和 C 编译器的公开测试版。",
+        "开发者可以用这些工具写程序，把适合并行的计算交给 GeForce 8800 来跑。",
+        "到2008年5月，",
+        "英伟达已经出货超过七千万颗支持 CUDA 的 GeForce 8 和 9 系列图形芯片。"
+      ]
+    }
+  ],
+  "desc": "黄仁勋（1963年—至今）。英伟达从游戏和多媒体的三维图形起步。黄仁勋推动把 CUDA 做进已有销量的 GeForce 游戏显卡，英伟达团队再把开发工具交给程序员。到2008年5月，支持 CUDA 的 GeForce 8 和 9 系列 GPU 出货超过七千万颗。",
+  "tags": [
+    "黄仁勋",
+    "英伟达",
+    "CUDA",
+    "GPU",
+    "GeForce",
+    "通用计算",
+    "一日一面相"
+  ],
+  "portrait_prompt": "A contemporary painted portrait of a man around sixty, turned slightly toward the viewer's left. He has a broad oval face with a high, wide forehead and a rounded chin, dark brown eyes with slightly hooded upper lids, mostly straight gray brows, and a straight nose with a rounded tip. He is clean-shaven, with thick silver-gray hair parted to one side and swept up and back. He wears slim dark rectangular glasses, a black zip-front leather jacket over a black crew-neck shirt, and no headwear.",
+  "research": {
+    "as_of": "2026-11-30",
+    "mode": "web_search",
+    "name": "黄仁勋",
+    "display_name": null,
+    "name_source": null,
+    "identity_check": {
+      "input": "黄仁勋",
+      "qid": "Q305177",
+      "reason": "同一人物条目"
+    },
+    "lifespan": "1963年—至今",
+    "status": "living",
+    "facts": [
+      {
+        "subject": "黄仁勋",
+        "claim": "黄仁勋在计算机历史博物馆的口述史中回忆，他任职于 LSI Logic 时，曾与当时在 Sun Microsystems 工作的 Chris Malachowsky 和 Curtis Priem 合作开发芯片。后来，两人计划离开 Sun 创业，邀请他一起制定方案。",
+        "url": "https://www.youtube.com/watch?v=0c8i4T9BSqY"
+      },
+      {
+        "subject": "黄仁勋",
+        "claim": "1993年4月5日，黄仁勋与 Chris Malachowsky、Curtis Priem 共同创立英伟达，最初的目标是把三维图形技术带入游戏和多媒体市场。",
+        "url": "https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/"
+      },
+      {
+        "subject": "黄仁勋",
+        "claim": "1999年，黄仁勋领导的英伟达推出 GeForce 256，这是公司从三维图形业务起步后的一个产品里程碑。",
+        "url": "https://computerhistory.org/profile/jensen-huang/"
+      },
+      {
+        "subject": "黄仁勋",
+        "claim": "黄仁勋回忆，英伟达决定把 CUDA 做进已经年销数百万颗的 GeForce 游戏 GPU，借现有销量建立足够大的用户基础，再吸引开发者为这个平台写软件。他说，这项产品决策耗费了公司相当一部分利润。",
+        "url": "https://lexfridman.com/jensen-huang-transcript"
+      },
+      {
+        "subject": "黄仁勋",
+        "claim": "黄仁勋领导的英伟达在2006年推出 CUDA，把 GPU 的用途从图形渲染扩展到通用并行计算。",
+        "url": "https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/"
+      },
+      {
+        "subject": "黄仁勋",
+        "claim": "2007年2月16日，黄仁勋领导的英伟达发布 CUDA 软件开发工具包和 C 编译器的公开测试版，开发者可以用这些工具为 GeForce 8800 编写计算程序。",
+        "url": "https://ptacts.uspto.gov/ptacts/public-informations/petitions/1557425/download-documents?artifactId=ngvDK0NnsLFGowyI7l0ANwhkb2OcT0d6vg2j42johKP9Y8nnjaWNaV0"
+      },
+      {
+        "subject": "黄仁勋",
+        "claim": "把 CUDA 带进游戏显卡后，到2008年5月，黄仁勋领导的英伟达已出货逾7000万颗支持 CUDA 的 GeForce 8 和 9 系列 GPU。这个数字是芯片出货量，不是 CUDA 的实际使用人数。",
+        "url": "https://www.nvidia.com/docs/io/55506/geforce_gtx_200_gpu_technical_brief.pdf"
+      }
+    ],
+    "sources": [
+      "https://computerhistory.org/profile/jensen-huang/",
+      "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+      "https://www.youtube.com/watch?v=0c8i4T9BSqY",
+      "https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/",
+      "https://lexfridman.com/jensen-huang-transcript",
+      "https://ptacts.uspto.gov/ptacts/public-informations/petitions/1557425/download-documents?artifactId=ngvDK0NnsLFGowyI7l0ANwhkb2OcT0d6vg2j42johKP9Y8nnjaWNaV0",
+      "https://www.nvidia.com/docs/io/55506/geforce_gtx_200_gpu_technical_brief.pdf",
+      "https://zh.wikipedia.org/wiki/%E9%BB%83%E4%BB%81%E5%8B%B3",
+      "https://www.wikidata.org/wiki/Q305177"
+    ],
+    "birth_source": "https://computerhistory.org/profile/jensen-huang/",
+    "status_source": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+    "wiki": {
+      "qid": "Q305177",
+      "title": "黃仁勳",
+      "names": [
+        "黃仁勳",
+        "黄仁勋",
+        "Jensen Huang",
+        "Jen-hsun Jensen Huang",
+        "Jen-Hsun Huang"
+      ],
+      "descriptions": [
+        "Taiwanese-American entrepreneur and business executive; co-founder, President and CEO of Nvidia (1963–)",
+        "臺裔美籍企業家，輝達創辦人、總裁、執行長",
+        "臺裔美籍企業家，輝達創辦人、總裁、執行長",
+        "台裔美籍企业家，辉达创办人、总裁、执行长"
+      ],
+      "name": "黄仁勋",
+      "birth": "1963",
+      "death": "",
+      "status": "living",
+      "url": "https://zh.wikipedia.org/wiki/%E9%BB%83%E4%BB%81%E5%8B%B3",
+      "extract": "黃仁勳（英語：Jen-Hsun \"Jensen\" Huang，1963年2月17日—）是臺灣裔美國籍企業家、電機工程師，為圖形晶片公司英伟达的共同創辦人，自1993年起擔任輝達總裁兼執行長職務。\n黃仁勳生於中華民國（臺灣）臺北市，9歲時移居美國。他在俄勒岡州立大學取得電機工程學學士學位，後於史丹佛大學獲得電機工程碩士學位。1993年創立輝達，並專注於研發圖形處理器（GPU）。該公司GeForce系列GPU產品在电子游戏、区块链以及人工智能領域取得了巨大成功，使公司成為全球領先的科技企業之一。黃仁勳以其領導能力和技術創新聞名，他經常在技術論壇和會議上發表演講，成為全球半導體與科技業界的著名人物。\n2024年，隨著人工智能熱潮對GPU的需求增加，輝達成為全球市值最大的公司，黃仁勳也因此成為世界排名第6名的富豪，2026年個人財富身價達US$2,125億。2026年11月間，他曾一度因婚外情及涉諜指控而辭去輝達領導職務，但隨後在美國政府支持下迅速復職。\n\n\n== 早年 ==\n1963年2月17日，黃仁勳於中華民國臺灣省臺北市出生，童年时随家人遷至臺南。他是家中次子，其兄名爲黃仁傑，父亲黄兴泰在炼油厂当化学工程师，母亲罗采秀是小学教师，出身臺南望族。他们属于台湾中产家庭，並因父親工作經常搬家。黃仁勳母語為臺語，但其母每天會从字典里随机挑十个词，教两个儿子英语，造就兩兄弟日後的流利英語能力。\n黃仁勳五岁时，其父找到了一份泰國炼油厂的工作，於是舉家遷往曼谷约四年，期间黃就读於曼谷魯安魯迪國際學校。\n1968年初，黄兴泰从台湾到美國纽约的开利全球公司参加培训。回国后，他决定送两个儿子去美国读书。1973年，黃仁勳九岁，英语还不流利。当时泰国国内爆发示威，父母担心孩子安全，便把他和哥哥送到美国，与住在华盛顿州塔科马的叔叔同住。黃仁勳的叔叔嬸嬸當時刚移民美国不久，对美国学校不太了解。肯塔基州的奥奈达浸会学院名义上是寄宿学校，实际上是收容问题青少年的宗教感化院。叔叔嬸嬸误以为那是有名的好学校，便主动把兄弟俩从叔叔家接走，送去了肯塔基。为了凑足学费，黄仁勋的父母几乎变卖了所有家产。\n十岁时，黃仁勳和哥哥一起住在奥奈达的男生宿舍。每个学生每天都要服勞務，哥哥被派到附近的烟草农场做体力活。黃仁勳年纪太小，不能上感化院的课，就在另一所公立学校——肯塔基州奥奈达的奥奈达小学读书。据《纽约客》报道，他当时身材矮小，留着长头发，说话带着浓重口音，在那所小学里是个少数族裔。他经常被同学欺负。黃仁勳在奥奈达每天刷厕所，学会了打乒乓球。《福布斯》报道称，1978年他15岁时曾在美国乒乓球公开赛青少年双打中获得第三名。他还参加了游泳队，14岁时登上《体育画报》。他的室友当时17岁，身上有纹身和刀疤。《连线》杂志称他为文盲，但未说明这一判断的依据。黃仁勳教他认字，对方则教他练卧推。2002年，黃仁勳接受采访时说…",
+      "entity_url": "https://www.wikidata.org/wiki/Q305177"
+    },
+    "ambiguous": false
+  },
+  "portrait_asset": "Q305177",
+  "portrait_source": {
+    "file": "portrait_source_191bffe2ea8babd16eef2fbd834217e1aff19b78875e237ae5d4e2665c801928.jpg",
+    "sha256": "191bffe2ea8babd16eef2fbd834217e1aff19b78875e237ae5d4e2665c801928",
+    "credit": "画像来源：维基共享资源 Jensen Huang Stanford 2026-04-30 010 (cropped).jpg（Anderseidesvik，CC BY-SA 4.0）"
+  },
+  "copy_rule": "spoken_zh_v2",
+  "fact_review": {
+    "status": "passed",
+    "revised": true
+  }
+}

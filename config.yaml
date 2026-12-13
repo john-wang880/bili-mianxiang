@@ -1,0 +1,96 @@
+# =====================================================
+#   一日一面相 · B站自动化工作流 配置文件
+#   API Key 等敏感信息写在 .env 里，不要写在这里
+# =====================================================
+
+channel:
+  series_name: "一日一面相"
+  start_day: 1                 # 第一期的编号（如果之前已经手动发过几期，可以调大）
+  # B站标题模板：{series} 系列名，{day} 期数，{topic} 本期人物，{title} GPT 生成的一句话看点
+  # 参考「一日一科普」：415.一日一科普：杨玲  →  1.一日一面相：曾国藩
+  title_template: "{day}.{series}：{topic}"
+
+# 风格：kepu = 仿「一日一科普」（固定真实肖像、短字幕、原书局部与简短生平）
+#       cinematic = 每期 GPT 生成多张配图 + 推拉镜头 + 片头信息条
+style: "kepu"
+
+kepu:
+  character: "assets/character.png"   # 看板娘立绘（运行 python main.py make-character 生成，或换成你自己的图）
+  # 每期画面：真实画像（你上传的优先，否则自动从维基百科/维基共享资源找）→ 人脸裁剪 → AI 轻度修图 → 高清
+  # 都找不到时用看板娘。
+  use_person_image: true
+  person_image_dir: "assets/people"    # 画像放这里，文件名 = 人名（自动找到的也存这里，旁边的 .json 是来源/许可）
+  real_image_auto: true                # 自动从维基找真实画像
+  crop_face: true                      # 按人脸居中裁成正方形（头肩特写）并高清化
+  ai_retouch: true                     # 用 image_model 轻度修图：去噪、修复划痕、提清晰度，要求五官不变
+  retouch_paintings: false             # 古画也修图？（AI 容易把古画修成新画风，默认只修照片）
+  ai_portrait: false                   # 找不到真实图时是否让 AI 画一张（你要求真实图片，默认关闭）
+  portrait_style: "traditional Chinese gongbi portrait painting, fine brushwork, museum quality, high detail"
+  background: "#000000"                # 画布底色（原作是黑底 + 居中方图）
+  image_width_ratio: 1.0               # 立绘宽度占画面宽度的比例
+  photo_layout: "fill"                 # 人物照片按视频画幅等比构图
+  show_book_pages: true               # 讲到已校读概念时短暂展示原书局部
+  subtitle_size: 58
+  subtitle_bottom: 0.80               # 字幕底边在画面高度的位置（0~1）
+  cover_focus: [0.5, 0.33]             # 封面特写的中心点（相对立绘的 x, y），一般对准脸
+  cover_zoom: 0.85                     # 封面截取立绘宽度的比例，越小越近
+  character_prompt: >-
+    original anime-style mascot girl for a Chinese traditional-culture channel about face reading,
+    half-body portrait, gentle smile, long black hair with a jade hairpin, light hanfu-inspired outfit,
+    holding a folding fan, clean pure white background, soft cel shading, high quality illustration
+
+openai:
+  # 选题、核查、照片分析、写稿和审稿共用的模型（python main.py models 可列出你账号上所有可用模型）
+  text_model: "gpt-6.3-astra"
+  reasoning_effort: "xhigh"    # 推理挡位：none / minimal / low / medium / high / xhigh；模型不支持时会自动去掉
+  image_model: "gpt-image-2.6-sunburst"   # 绘图模型（画像/看板娘）；也可用 gpt-image-2.6-flare / gpt-image-2 等
+  image_quality: "high"        # low / medium / high（越高越贵）
+  generate_images: true        # false = 不调用绘图接口，用内置水墨风卡片（省钱）
+
+content:
+  separate_script_review: false  # 不另起一轮模型审稿，保留来源和结构校验
+  person_aliases:
+    达里奥: {title: "Ray Dalio", qid: "Q7297378", display_name: "瑞·达利欧", name_source: "https://www.bridgewater.cn/culture"}
+  target_seconds: 165          # 目标 2 分 45 秒，尽量在 150～180 秒内
+  scenes: 4                    # cinematic 风格：每期分几个画面（= 每期生成几张图）
+  # 配图统一画风（英文效果更稳定）
+  image_style: >-
+    elegant Chinese gongbi and ink-wash illustration, fictional East Asian person,
+    soft warm rice-paper texture, cinematic lighting, highly detailed face, calm mood
+  # 额外创作要求（可留空），例如："重点看这张照片里眉眼的明暗"
+  extra_requirements: ""
+
+tts:
+  provider: "edge"             # edge = 微软免费配音（推荐）/ openai = GPT 配音 / silent = 静音测试
+  edge_voice: "zh-CN-XiaoxiaoNeural"   # 女声；更活泼可用 zh-CN-XiaoyiNeural，男声 zh-CN-YunxiNeural
+  edge_rate: "+5%"
+  narration_tempo: 1.10        # 含句间停顿的原旁白做一次保音高变速，随后混入原速配乐
+  openai_model: "gpt-4o-mini-tts"
+  openai_voice: "onyx"
+  openai_instructions: "用沉稳、亲切、略带神秘感的普通话讲解，语速适中。"
+  gap_seconds: 0.25            # 每句之间的停顿
+
+video:
+  width: 1080                  # 竖屏 1080x1920；想发横屏改成 1920x1080
+  height: 1920
+  fps: 30
+  ken_burns: true              # 画面缓慢推拉，更有动感
+  zoom_ratio: 0.10
+  bgm_dir: "assets/bgm"
+  bgm_file: "assets/bgm/Sakuya.mp3"
+  bgm_credit: "背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+  bgm_volume: 0.12
+  font: "C:/Windows/Fonts/msyhbd.ttc"
+  ffmpeg_path: ""              # 留空自动查找（PATH 或 pip 自带的 ffmpeg）
+
+upload:
+  enabled: true                # true = 做完自动投稿（工作台/API/每日任务默认都会发）；false = 只生成不发
+  biliup_path: "tools/biliup/biliup.exe"
+  cookie_file: "secrets/cookies.json"
+  tid: 228                     # 分区 ID：228 = 知识·人文历史，21 = 生活·日常
+  copyright: 1                 # 1 自制，2 转载
+  source: ""                   # 转载时必填来源
+  extra_tags: ["面相", "科普", "人文", "历史", "人物", "原创"]
+  publish_time: "19:00"        # 每天北京时间晚七点
+  line: ""                     # 上传线路，留空自动；可选 bda2 / ws / qn / bldsa / tx / txa / bda
+  proxy: ""                    # 需要代理时填，如 http://127.0.0.1:7890

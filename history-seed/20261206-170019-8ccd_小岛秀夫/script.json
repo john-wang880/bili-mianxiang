@@ -1,0 +1,154 @@
+{
+  "topic": "小岛秀夫",
+  "title": "小岛秀夫的银框眼镜，怎么改变了这张脸的线条？",
+  "cover_text": "小岛秀夫",
+  "scenes": [
+    {
+      "image_prompt": "",
+      "lines": [
+        "看小岛秀夫这副眼镜，中间那截细细的银桥，刚好横在鼻梁上。先别急着看镜片，把目光往上挪一点。",
+        "额前的黑发垂下来，发梢分成几绺，一绺斜着扫过眉上，旁边那一绺落得更低。两绺头发之间露出一小块额头，",
+        "照片里的光正好打在这里。",
+        "《神相全编》的《十二宫诀》把命宫放在两眉之间、山根之上。",
+        "山根是鼻梁上端。拿这两个位置来找，先从镜架中间往上走，到两边眉头之间就停，别一路看到发际去。",
+        "照片里，眉头被头发遮去一部分，鼻梁上端却有这截银色的镜架当路标。",
+        "这样再看，额头上最亮的地方和书里说的眉间隔着一小段。头发、眉毛、镜框挨得这么近，三道线还是能一层一层分开。"
+      ],
+      "section": "portrait",
+      "feature": "镜架上方的眉间",
+      "classic_source": "《神相全编》卷一·《十二宫诀·一命宫》·扫描第67页",
+      "book_basis": "《神相全编》的《十二宫诀》把命宫放在两眉之间、山根之上。",
+      "photo_detail": "照片里，眉头被头发遮去一部分，鼻梁上端却有这截银色的镜架当路标。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "顺着银桥往下走，鼻尖有一小点亮光。镜框在这里已经收住了，鼻子两边的脸颊却铺得很开。",
+        "《神相水镜集》的五岳图把鼻子叫中岳，左右两处颧骨分别叫东岳、西岳。",
+        "那张图里，一个位置在正中，另外两个分列在两侧。用手指在照片上比一下，先点鼻尖，再往左、往右各移一段，",
+        "就从镜架的窄处走到了脸上宽的地方。",
+        "镜片下方露着两边的脸颊，跟颧部这一片浅浅的光相比，鼻尖那一点反光要集中得多。",
+        "还有个容易忽略的地方。朝脸中央看，两片镜片的下沿是清楚的银白线；再往两侧看，脸颊的亮色慢慢过渡到鬓角的阴影，",
+        "找不到同样清楚的一道边。",
+        "眼镜像是画上去的线，颧部则靠明暗才显出起伏。同一张正面照，轮廓原来可以有两种画法。"
+      ],
+      "section": "portrait",
+      "feature": "鼻尖与两侧颧部",
+      "classic_source": "《神相水镜集》上册卷一·五岳、四渎及《五岳论》·扫描第17页",
+      "book_basis": "《神相水镜集》的五岳图把鼻子叫中岳，左右两处颧骨分别叫东岳、西岳。",
+      "photo_detail": "镜片下方露着两边的脸颊，跟颧部这一片浅浅的光相比，鼻尖那一点反光要集中得多。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "视线落到嘴边，颜色忽然淡下来了。最先看清的是两唇合起来的那条细缝。",
+        "《麻衣相法》的口形图把方口、仰月口和弯弓口并排画在一页上。",
+        "小图里没有眼镜、头发，也没有胡须。只画上下唇和中间那条线，眼睛自然会去追两端，看线到了嘴角是平着过去，还是略略转个弯。",
+        "小岛秀夫这张照片里，上下唇轻轻合着，嘴角附近的颜色比下唇中央要深。",
+        "看中间，下唇有一小片浅色。看到两头，唇色和皮肤的颜色已经很接近了，细缝倒还看得见。",
+        "同样是横过脸的一笔，镜框又亮又硬，嘴角这条线轻得多。把照片缩小一点，银色镜架还在，嘴边的细节就先淡下去了。"
+      ],
+      "section": "portrait",
+      "feature": "合拢的唇线",
+      "classic_source": "《麻衣相法》上册卷二·口形图·扫描第87页",
+      "book_basis": "《麻衣相法》的口形图把方口、仰月口和弯弓口并排画在一页上。",
+      "photo_detail": "小岛秀夫这张照片里，上下唇轻轻合着，嘴角附近的颜色比下唇中央要深。"
+    },
+    {
+      "section": "identity",
+      "image_prompt": "",
+      "lines": [
+        "小岛秀夫（1963年—至今）。"
+      ]
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "一九八七年，小岛秀夫推出了自己的第一部导演作品《合金装备》。玩家要潜入敌方据点，想办法让守卫看不见自己。",
+        "动作游戏里最紧张的时刻，也可以是静静等人转身。"
+      ],
+      "section": "life",
+      "source_url": "https://www.viz.com/the-creative-gene"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "二〇一五年十二月，小岛制作作为独立工作室正式成立。第二年六月，团队公布了独立后的第一款作品《死亡搁浅》。"
+      ],
+      "section": "life",
+      "source_url": "https://kojimaproductions.jp/en/company"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "到了二〇一九年，《死亡搁浅》发售。玩家扮演送货的山姆，要把背上的货物送到目的地。路上遇到难走的地形，可以架起梯子；",
+        "也可能走到一半，发现别的玩家已经在这里留下了一座桥。"
+      ],
+      "section": "life",
+      "source_url": "https://blog.playstation.com/2019/11/07/hit-the-ground-running-with-these-day-one-death-stranding-tips/"
+    }
+  ],
+  "desc": "小岛秀夫（1963年—至今）。小岛秀夫的银框眼镜，把眉间和鼻梁分出了两层。顺着镜架看鼻尖、两颊和唇线，再讲《合金装备》和《死亡搁浅》。",
+  "tags": [
+    "小岛秀夫",
+    "合金装备",
+    "死亡搁浅",
+    "面相",
+    "游戏史"
+  ],
+  "portrait_prompt": "",
+  "copy_rule": "portrait_classics_neutral_v2",
+  "research": {
+    "name": "小岛秀夫",
+    "display_name": "小岛秀夫",
+    "lifespan": "1963年—至今",
+    "status": "living",
+    "mode": "manual_primary_sources",
+    "as_of": "2026-12-07",
+    "birth_source": "https://www.viz.com/the-creative-gene",
+    "status_source": "https://kojimaproductions.jp/en/company",
+    "sources": [
+      "https://www.viz.com/the-creative-gene",
+      "https://kojimaproductions.jp/en/company",
+      "https://blog.playstation.com/2019/11/07/hit-the-ground-running-with-these-day-one-death-stranding-tips/",
+      "https://www.konami.com/mg/archive/mg/intro.html",
+      "https://zh.wikipedia.org/wiki/%E5%B0%8F%E5%B2%9B%E7%A7%80%E5%A4%AB"
+    ],
+    "facts": [
+      {
+        "subject": "小岛秀夫",
+        "claim": "一九八七年，小岛秀夫推出了自己的第一部导演作品《合金装备》。玩家要潜入敌方据点，想办法让守卫看不见自己。动作游戏里最紧张的时刻，也可以是静静等人转身。",
+        "url": "https://www.viz.com/the-creative-gene"
+      },
+      {
+        "subject": "小岛秀夫",
+        "claim": "二〇一五年十二月，小岛制作作为独立工作室正式成立。第二年六月，团队公布了独立后的第一款作品《死亡搁浅》。",
+        "url": "https://kojimaproductions.jp/en/company"
+      },
+      {
+        "subject": "小岛秀夫",
+        "claim": "到了二〇一九年，《死亡搁浅》发售。玩家扮演送货的山姆，要把背上的货物送到目的地。路上遇到难走的地形，可以架起梯子；也可能走到一半，发现别的玩家已经在这里留下了一座桥。",
+        "url": "https://blog.playstation.com/2019/11/07/hit-the-ground-running-with-these-day-one-death-stranding-tips/"
+      }
+    ],
+    "wiki": {
+      "qid": "Q315577",
+      "names": [
+        "小岛秀夫",
+        "小島秀夫",
+        "Hideo Kojima"
+      ],
+      "url": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E5%B2%9B%E7%A7%80%E5%A4%AB"
+    }
+  },
+  "portrait_asset": "selected-photo",
+  "portrait_source": {
+    "file": "portrait_source_1233072880d65fdcec50175fb6250573c075d4e2a1a935617705cfaa1f639ed3.jpg",
+    "sha256": "1233072880d65fdcec50175fb6250573c075d4e2a1a935617705cfaa1f639ed3",
+    "credit": "画像来源：维基共享资源 Kojima Hideo.jpg（Nic Fillingham，CC BY 2.0）。照片已裁剪、缩放。原图：https://commons.wikimedia.org/wiki/File:Kojima_Hideo.jpg 许可：https://creativecommons.org/licenses/by/2.0/"
+  },
+  "fact_review": {
+    "status": "passed",
+    "method": "人工对照本期授权原照、三份上海文明书局印行本书页及作者出版社、开发商和发行方原始资料。"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "topic": "杰弗里·辛顿",
+  "title": "辛顿托着脸的这张照片，两边眉眼为什么看起来不同？",
+  "cover_text": "杰弗里·辛顿",
+  "scenes": [
+    {
+      "image_prompt": "",
+      "lines": [
+        "看辛顿的两只眼睛，里面各有一点白光。连起这两个亮点，画面左边高，右边低。再看两条眉毛，也顺着这个方向斜下来。",
+        "细看却有个地方变了。左边的眉毛到了外侧，几根长眉毛往上挑，尖尖的，和皮肤的颜色很接近。另一边有一撮银白色的眉毛，",
+        "沿着眉骨往下垂。",
+        "《神相水镜集》卷一《论眉》，有一句说的是眉毛长过眼，还谈眉线的起伏。借这句话看眉尾，得先找准眼睛的外角。",
+        "照片右边的眉尾挨着眼角上方，浅色的眉毛衬在暗处，比亮处的几根更显眼。",
+        "把目光从眉尖移到眼睛，那两个白点又跳了出来。颜色最浅的是眉毛，最先抓住视线的却还是眼睛。小小一点亮光，",
+        "就把这一带的层次拉开了。"
+      ],
+      "section": "portrait",
+      "feature": "眉尾与眼角",
+      "classic_source": "《神相水镜集》上册卷一·《论眉》·扫描第49页",
+      "book_basis": "《神相水镜集》卷一《论眉》，有一句说的是眉毛长过眼，还谈眉线的起伏。借这句话看眉尾，得先找准眼睛的外角。",
+      "photo_detail": "照片右边的眉尾挨着眼角上方，浅色的眉毛衬在暗处，比亮处的几根更显眼。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "顺着两眼中间往下看，辛顿的鼻梁一侧受光，另一侧落进阴影。光走到鼻尖才绕回来一点，鼻翼旁边还有一片更深的暗色。",
+        "同书《三停者》把额、鼻和颏分别放在上停、中停和下停。颏就是下巴。书上画的是一张正面小像，三个位置顺着脸的中央往下排。",
+        "在这张肖像里，额头朝着光的一面很敞亮；再往下，鼻尖和下巴都偏向画面左侧。",
+        "有意思的是那只手。手指从画面右边贴着脸侧，拇指又从下方伸过去，刚好托住下巴。把这只手遮住再放开，头往哪边倚，",
+        "一下就有了着落。",
+        "书页上的墨线交代每个部位在哪里，照片里还有这么一层亮暗和这么一个姿势。同样是从额头看到下巴，眼睛走过的路线已经不一样了。"
+      ],
+      "section": "portrait",
+      "feature": "侧光下的额、鼻与颏",
+      "classic_source": "《神相水镜集》上册卷一·《三停者》·扫描第40页",
+      "book_basis": "同书《三停者》把额、鼻和颏分别放在上停、中停和下停。颏就是下巴。书上画的是一张正面小像，三个位置顺着脸的中央往下排。",
+      "photo_detail": "在这张肖像里，额头朝着光的一面很敞亮；再往下，鼻尖和下巴都偏向画面左侧。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "手和脸之间，还留着一小块三角形的暗处。沿着那片暗色往上，嘴角旁边也藏着一道短短的阴影，很容易把它当成唇线的延长。",
+        "《麻衣相法》卷二的口形图，把四字口、方口、仰月口和弯弓口排在一行。画得很省，有的是平平的一划，有的到了两端再折一下。",
+        "辛顿的上下唇合着，中间的细缝很暗；到了画面左边的嘴角，唇色就和旁边的肤色慢慢接在一起。",
+        "回头看右边，唇缝下面还有一点阴影。要是把两道深色都算进去，嘴角好像要往下拐很远。沿着真正的唇色走一遍，",
+        "线条收得比第一眼看上去要早。",
+        "单看书上的简笔画，很容易一眼看到底。照片里的光却会捉弄眼睛，同一道嘴角，盯住深色和盯住唇边，看到的轮廓就有点不同。"
+      ],
+      "section": "portrait",
+      "feature": "合拢的唇线",
+      "classic_source": "《麻衣相法》上册卷二·口形图·扫描第87页",
+      "book_basis": "《麻衣相法》卷二的口形图，把四字口、方口、仰月口和弯弓口排在一行。画得很省，有的是平平的一划，有的到了两端再折一下。",
+      "photo_detail": "辛顿的上下唇合着，中间的细缝很暗；到了画面左边的嘴角，唇色就和旁边的肤色慢慢接在一起。"
+    },
+    {
+      "section": "identity",
+      "image_prompt": "",
+      "lines": [
+        "杰弗里·辛顿（1947年—至今）。"
+      ]
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "一九八六年，辛顿与鲁梅尔哈特、威廉斯在《自然》发表论文，讲神经网络怎样跟着误差调整连接。给网络一个例子，",
+        "算出答案差了多少，再把这个差距一层层往回传。"
+      ],
+      "section": "life",
+      "source_url": "https://www.nature.com/articles/323533a0"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "二〇一二年，他和克里热夫斯基、苏茨克维做图像识别，把网络分到两块显卡上训练。给它一张照片，它要从一千个类别里挑出答案。",
+        "这个团队在当年的图像识别比赛拿了第一。"
+      ],
+      "section": "life",
+      "source_url": "https://proceedings.neurips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c-Abstract.html"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "二〇二四年，辛顿与霍普菲尔德分享诺贝尔物理学奖。获奖说明专门提到辛顿研究的玻尔兹曼机，",
+        "它能从一批示例里学出反复出现的特征。"
+      ],
+      "section": "life",
+      "source_url": "https://www.nobelprize.org/uploads/2024/11/press-physicsprize2024-2.pdf"
+    }
+  ],
+  "desc": "杰弗里·辛顿（1947年—至今）。端详一张托腮的辛顿肖像，借古籍图文对照眉尾、鼻梁和唇线，再讲神经网络怎样学会辨认图像。相书术语在本片中只用于图像与民俗文化比较。",
+  "tags": [
+    "杰弗里·辛顿",
+    "人工智能",
+    "深度学习",
+    "肖像摄影",
+    "图像识别"
+  ],
+  "portrait_prompt": "",
+  "copy_rule": "portrait_classics_neutral_v2",
+  "research": {
+    "name": "杰弗里·辛顿",
+    "display_name": "杰弗里·辛顿",
+    "lifespan": "1947年—至今",
+    "status": "living",
+    "mode": "manual_primary_sources",
+    "as_of": "2026-12-07",
+    "birth_source": "https://www.nobelprize.org/uploads/2024/11/press-physicsprize2024-2.pdf",
+    "status_source": "https://www.pbs.org/video/geoffrey-hinton-biumi2/",
+    "sources": [
+      "https://www.nature.com/articles/323533a0",
+      "https://proceedings.neurips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c-Abstract.html",
+      "https://www.nobelprize.org/uploads/2024/11/press-physicsprize2024-2.pdf",
+      "https://www.pbs.org/video/geoffrey-hinton-biumi2/",
+      "https://www.cs.cmu.edu/~jeanoh/16-785/papers/krizhevsky-nips2012-alexnet.pdf",
+      "https://www.utoronto.ca/news/neural-net-behind-geoffrey-hinton-s-nobel-prize-be-preserved-computer-history-museum"
+    ],
+    "facts": [
+      {
+        "subject": "杰弗里·辛顿",
+        "claim": "一九八六年，辛顿与鲁梅尔哈特、威廉斯在《自然》发表论文，讲神经网络怎样跟着误差调整连接。给网络一个例子，算出答案差了多少，再把这个差距一层层往回传。",
+        "url": "https://www.nature.com/articles/323533a0"
+      },
+      {
+        "subject": "杰弗里·辛顿",
+        "claim": "二〇一二年，他和克里热夫斯基、苏茨克维做图像识别，把网络分到两块显卡上训练。给它一张照片，它要从一千个类别里挑出答案。这个团队在当年的图像识别比赛拿了第一。",
+        "url": "https://proceedings.neurips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c-Abstract.html"
+      },
+      {
+        "subject": "杰弗里·辛顿",
+        "claim": "二〇二四年，辛顿与霍普菲尔德分享诺贝尔物理学奖。获奖说明专门提到辛顿研究的玻尔兹曼机，它能从一批示例里学出反复出现的特征。",
+        "url": "https://www.nobelprize.org/uploads/2024/11/press-physicsprize2024-2.pdf"
+      }
+    ],
+    "wiki": {
+      "qid": "Q92894",
+      "names": [
+        "杰弗里·辛顿",
+        "Geoffrey Hinton",
+        "Geoffrey Everest Hinton"
+      ],
+      "url": "https://www.wikidata.org/wiki/Q92894"
+    }
+  },
+  "portrait_asset": "selected-photo",
+  "portrait_source": {
+    "file": "portrait_source_21f2a0ebf131c93b61ee2b9cbe178e78c2d395fb077b8a6720a26a2d08cd3b72.jpg",
+    "sha256": "21f2a0ebf131c93b61ee2b9cbe178e78c2d395fb077b8a6720a26a2d08cd3b72",
+    "credit": "照片《Geoffrey Hinton in 2026》，Cmichel67 摄，维基共享资源。本片与封面所用照片经裁切和缩放，改编图像沿用 CC BY-SA 4.0。原照 https://commons.wikimedia.org/wiki/File:Geoffrey_Hinton_in_2026.jpg  许可 https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "fact_review": {
+    "status": "passed",
+    "method": "校读文明书局影印第49、40、87页，对比摄影师原照。核实辛顿1986年共同作者、2012年识图论文及2024年诺奖归属。"
+  }
+}

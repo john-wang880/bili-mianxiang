@@ -1,0 +1,150 @@
+{
+  "topic": "威尔·莱特",
+  "title": "威尔·莱特：镜框里的横线，镜框外的光",
+  "cover_text": "威尔·莱特",
+  "desc": "威尔·莱特（1960-今）。从 GDC 的一张肖像照片看镜框、面部线条与光线，再回到《模拟城市》和《模拟人生》。AI辅助制作。",
+  "tags": [
+    "威尔莱特",
+    "模拟城市",
+    "模拟人生",
+    "游戏设计",
+    "一日一面相"
+  ],
+  "portrait_prompt": "",
+  "portrait_asset": null,
+  "copy_rule": "portrait_classics_intro_v4",
+  "fact_review": {
+    "status": "passed",
+    "method": "核对照片授权、档案与游戏馆藏及三份相书影印页。"
+  },
+  "research": {
+    "name": "威尔·莱特",
+    "display_name": "威尔·莱特",
+    "lifeSpan": "",
+    "lifespan": "1960年—至今",
+    "status": "living",
+    "as_of": "2026-12-11",
+    "birth_source": "https://www.museumofplay.org/app/uploads/2021/09/Finding-Aid-to-the-Will-Wright-Collection_110717.pdf#page=2",
+    "status_source": "https://www.museumofplay.org/app/uploads/2021/09/Finding-Aid-to-the-Will-Wright-Collection_110717.pdf#page=2",
+    "sources": [
+      "https://www.museumofplay.org/app/uploads/2021/09/Finding-Aid-to-the-Will-Wright-Collection_110717.pdf#page=2",
+      "https://www.museumofplay.org/games/simcity/",
+      "https://www.moma.org/collection/works/162461"
+    ],
+    "wiki": {
+      "qid": "Q309493",
+      "names": [
+        "威尔·莱特",
+        "威尔·赖特",
+        "Will Wright"
+      ]
+    },
+    "facts": [
+      {
+        "subject": "威尔·莱特",
+        "claim": "他是美国游戏设计师，也是麦克西斯的联合创办人。",
+        "url": "https://www.museumofplay.org/app/uploads/2021/09/Finding-Aid-to-the-Will-Wright-Collection_110717.pdf#page=2"
+      },
+      {
+        "subject": "威尔·莱特",
+        "claim": "一九八九年，二十九岁左右的莱特推出《模拟城市》。玩家不再闯关，而是自己规划道路、划分用地，再看一座城怎么长起来。",
+        "url": "https://www.museumofplay.org/games/simcity/"
+      },
+      {
+        "subject": "威尔·莱特",
+        "claim": "二〇〇〇年，四十岁左右的他推出《模拟人生》。这次，模拟的范围从一座城市缩到一户人家。玩家摆放家具，也要照料住在里面的人。模拟的主角不是英雄，而是在家里过日子的普通角色。",
+        "url": "https://www.moma.org/collection/works/162461"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "section": "identity",
+      "lines": [
+        "威尔·莱特，一九六零年至今。"
+      ],
+      "image_prompt": ""
+    },
+    {
+      "section": "intro",
+      "source_url": "https://www.museumofplay.org/app/uploads/2021/09/Finding-Aid-to-the-Will-Wright-Collection_110717.pdf#page=2",
+      "lines": [
+        "他是美国游戏设计师，也是麦克西斯的联合创办人。"
+      ],
+      "image_prompt": ""
+    },
+    {
+      "section": "portrait",
+      "feature": "眉间与镜桥",
+      "classic_source": "《神相全编》卷一·《十二宫诀·一命宫》·扫描第67页",
+      "book_basis": "《神相全编》把命宫的位置放在两眉之间、山根之上。",
+      "photo_detail": "这张照片里，镜桥正好穿过鼻根附近，眉间的皮肤还露在镜桥上方。",
+      "lines": [
+        "从面相上来看，这张照片最耐看的，是两种线条的反差：镜框长而平，脸上的明暗却一层层往下转。",
+        "先别看鼻尖，顺着两个镜片的上边往中间走，能找到眉眼之间那一小段空白。",
+        "《神相全编》把命宫的位置放在两眉之间、山根之上。",
+        "这张照片里，镜桥正好穿过鼻根附近，眉间的皮肤还露在镜桥上方。",
+        "镜框的黑边很硬，眉间的过渡却很软。眼镜往两边伸出去，眉间留白又把视线拉回画面中央。",
+        "照片略带侧角，远处的镜片看起来窄一点。这一点不对称，让横线不至于像在脸上拿尺子划出来。"
+      ],
+      "image_prompt": ""
+    },
+    {
+      "section": "portrait",
+      "feature": "鼻梁与面颊",
+      "classic_source": "《神相水镜集》上册卷一·五岳、四渎及《五岳论》·扫描第17页",
+      "book_basis": "《神相水镜集》的五岳图把鼻子标作中岳，两侧颧部各有标记。",
+      "photo_detail": "照片上，鼻梁靠中间是一片窄亮面，脸颊的亮面更宽，靠外才慢慢转暗。",
+      "lines": [
+        "再往下看，镜框没有把脸切成两个平面。它下面还有一道从窄到宽的明暗。",
+        "《神相水镜集》的五岳图把鼻子标作中岳，两侧颧部各有标记。",
+        "照片上，鼻梁靠中间是一片窄亮面，脸颊的亮面更宽，靠外才慢慢转暗。",
+        "额头上是一块连贯的暖光，到了眼镜下面，鼻旁的亮面和脸颊的阴影就分开了。",
+        "如果只看镜架，这一张很容易读成几条平行线。看到颧侧的光，才会发现脸是向侧面轻轻转过去的。"
+      ],
+      "image_prompt": ""
+    },
+    {
+      "section": "portrait",
+      "feature": "说话时短而圆的唇线",
+      "classic_source": "《麻衣相法》上册卷二·口形图·扫描第87页",
+      "book_basis": "《麻衣相法》的口形图把方口和仰月口并列，都是用闭合的唇线画轮廓。",
+      "photo_detail": "这张照片偏偏拍到莱特开口说话。嘴唇抿出一个小圆口，近处的唇线比另一侧更清楚。",
+      "lines": [
+        "最后看下半张脸。唇线比眼镜短，也没有镜架那样均匀的粗细。",
+        "《麻衣相法》的口形图把方口和仰月口并列，都是用闭合的唇线画轮廓。",
+        "这张照片偏偏拍到莱特开口说话。嘴唇抿出一个小圆口，近处的唇线比另一侧更清楚。",
+        "上面镜架的边缘很清楚，下面嘴角的边缘却没有画死。唇边有一小块亮色，下巴的光已经转淡。",
+        "回到全图，镜架划出一道长线，开口说话的唇线在下方收成一个小弧，中间的光把两笔接在一起。"
+      ],
+      "image_prompt": ""
+    },
+    {
+      "section": "life",
+      "source_url": "https://www.museumofplay.org/games/simcity/",
+      "lines": [
+        "一九八九年，二十九岁左右的莱特推出《模拟城市》。玩家不再闯关，而是自己规划道路、划分用地，再看一座城怎么长起来。"
+      ],
+      "image_prompt": ""
+    },
+    {
+      "section": "life",
+      "source_url": "https://www.moma.org/collection/works/162461",
+      "lines": [
+        "二〇〇〇年，四十岁左右的他推出《模拟人生》。这次，模拟的范围从一座城市缩到一户人家。玩家摆放家具，也要照料住在里面的人。",
+        "模拟的主角不是英雄，而是在家里过日子的普通角色。"
+      ],
+      "image_prompt": ""
+    }
+  ],
+  "visual_argument": {
+    "impression": "这张照片最耐看的，是两种线条的反差：镜框长而平，脸上的明暗却一层层往下转。",
+    "contrast": "额头上是一块连贯的暖光，到了眼镜下面，鼻旁的亮面和脸颊的阴影就分开了。",
+    "closing": "回到全图，镜架划出一道长线，开口说话的唇线在下方收成一个小弧，中间的光把两笔接在一起。"
+  },
+  "portrait_source": {
+    "file": "portrait_source_02b28bebfe9b1c0b46af583cd41799689e2d4a17ffe9e4ed4f43d2b346a25c21.jpg",
+    "sha256": "02b28bebfe9b1c0b46af583cd41799689e2d4a17ffe9e4ed4f43d2b346a25c21",
+    "credit": "照片：Official GDC，Game Developers Conference 2010（第 5 日），CC BY 2.0，视频中经裁剪及缩放。原图：https://commons.wikimedia.org/wiki/File:Will_Wright_-_Game_Developers_Conference_2010.jpg 许可：https://creativecommons.org/licenses/by/2.0/"
+  }
+}

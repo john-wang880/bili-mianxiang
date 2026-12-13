@@ -1,0 +1,35 @@
+{
+  "day": 22,
+  "day_in_video": false,
+  "topic": "拉尔夫·贝尔",
+  "pool_topic": "拉尔夫·贝尔",
+  "headline": "拉尔夫·贝尔这张正面照，为什么越看越不像证件照",
+  "title": "22.一日一面相：拉尔夫·贝尔",
+  "desc": "拉尔夫·贝尔，一九二二年至二零一四年。拉尔夫·贝尔这张正面照，为什么越看越不像证件照。以古籍图文作肖像的视觉与文化比较。\n本视频由AI辅助创作。\n参考资料\nhttps://invention.si.edu/invention-stories/ralph-h-baer-endowment-invention-education\n《神相全编》卷一·《十二宫诀·一命宫》·扫描第67页（上海文明书局印行本）\n《神相水镜集》上册卷一·《三停者》·扫描第40页（上海文明书局印行本）\n《神相水镜集》上册卷一·《论唇》·扫描第55–56页（上海文明书局印行本）\nhttps://americanhistory.si.edu/collections/object/nmah_1301997\nhttps://americanhistory.si.edu/collections/object/nmah_1302004\n画像来源：维基共享资源 Ralph-Baer.jpg（Michael Schilling，CC BY-SA 3.0）。照片经裁剪、缩放。改编的照片及封面照片沿用 CC BY-SA 3.0。原图：https://commons.wikimedia.org/wiki/File:Ralph-Baer.jpg 许可：https://creativecommons.org/licenses/by-sa/3.0/\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "拉尔夫·贝尔",
+    "电子游戏史",
+    "游戏机",
+    "奥德赛"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "ai_generated": true,
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.7397408207343412,
+      "life": 0.2602591792656587
+    },
+    "audio_share": {
+      "portrait": 0.7448099488931254,
+      "life": 0.2551900511068747
+    }
+  },
+  "day_locked": true
+}

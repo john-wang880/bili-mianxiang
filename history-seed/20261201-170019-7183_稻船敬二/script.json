@@ -1,0 +1,160 @@
+{
+  "topic": "稻船敬二",
+  "title": "从画《洛克人》头目到众筹《无敌9号》",
+  "cover_text": "稻船敬二",
+  "scenes": [
+    {
+      "image_prompt": "",
+      "lines": [
+        "稻船敬二（1965年—至今）。",
+        "照片里，他穿一件深色外套，胸口绣着卡普空的英文标志。",
+        "他的脸朝画面右边转着，靠镜头的那道眉毛往眉梢渐渐收细，两眉之间没拧出皱纹。",
+        "《麻衣相法》的十二宫图把眉间标作命宫，按旧相法，命宫平展，主处事从容，行运少阻。",
+        "1987年，他进卡普空做图像设计，参与的第一款游戏是《街头霸王》。",
+        "2007年在东京电玩展上，他回忆说，自己刚进公司时，初代《洛克人》的主角已经有了基本造型。",
+        "不算普通敌人，第一个由他从头画起的角色，是头目 Elec Man。",
+        "画这个头目时，他想做出《蜘蛛侠》和《X战警》那样的美式漫画味。",
+        "到了《洛克人X》，打倒哪个头目，就能拿到哪个头目的武器，这条老规矩留了下来。",
+        "稻船敬二还想添一种变强的办法，让玩家给主角艾克斯找装甲部件，一件件装到身上。",
+        "艾克斯是加治隼人设计的。加治后来在官方设定集里回忆，换到超级任天堂，画角色能用的颜色多了，自己一时反倒不习惯。",
+        "初稿迟迟定不下来，等艾克斯的样子定了，加治和稻船才分头把装甲部件的不同组合画出来。",
+        "做《鬼武者3》时，稻船敬二和美术团队在法国待了一个多星期，换着角度拍当地的地标建筑。",
+        "回到日本，他们再翻照片挑场景，既看哪些地方有法国特色，也看玩家到了那里能做什么。",
+        "圣米歇尔山是他挑的，他想给玩家一座能走进去、四处探索的堡垒。",
+        "做《洛克人9》，他和团队没往高清画面上走，反而回到八位机的样子，想找回早期作品那种简单、好玩的感觉。",
+        "这回他主要担任制作人，画面和玩法也都参与，游戏里的头目还是他亲自设计的。",
+        "2010年，他离开工作了二十三年的卡普空，那年十二月成立了自己的公司 Comcept。",
+        "第二年谈起离职，他说想自己担一回创业的风险，让人记住他的名字，而不只是知道他是卡普空的员工。",
+        "他和做过《洛克人》的团队成员一起做了款横版动作游戏，叫《无敌9号》。",
+        "2013年，Comcept USA 在 Kickstarter 上为这款游戏发起众筹，",
+        "六万七千多名支持者一共认缴了约三百八十五万美元。",
+        "几次延期之后，《无敌9号》到2016年才正式发售，游戏里的故障和内容设计随后招来了玩家的批评。"
+      ]
+    }
+  ],
+  "desc": "稻船敬二（1965年—至今）。给初代《洛克人》画头目，给《洛克人X》添装甲，再为《鬼武者3》挑一座能四处探索的堡垒。离开卡普空后，他和做过《洛克人》的团队成员一起开发《无敌9号》，把这款横版动作游戏推上了众筹平台。",
+  "tags": [
+    "稻船敬二",
+    "卡普空",
+    "洛克人",
+    "洛克人X",
+    "鬼武者3",
+    "无敌9号",
+    "游戏制作"
+  ],
+  "portrait_prompt": "Paint a three-quarter-view portrait of a middle-aged Japanese man looking toward the right side of the frame. He has a broad oval face with pronounced cheekbones and a rounded chin, narrow dark eyes, and dark brows that taper at the outer ends. His nose has a rounded tip, and he has a faint mustache with short stubble along his chin and jaw. His black hair is cropped close at the sides and spiked on top. He is bareheaded and wears the dark padded zip-up jacket shown in the reference, with a raised collar, thin white piping, and yellow CAPCOM embroidery on the left chest. An olive-green zip-up layer with a diagonal yellow stripe is visible underneath.",
+  "fact_review": {
+    "status": "passed",
+    "revised": false
+  },
+  "copy_rule": "spoken_zh_v4",
+  "research": {
+    "as_of": "2026-12-02",
+    "mode": "web_search",
+    "name": "稻船敬二",
+    "display_name": "稻船敬二",
+    "name_source": "https://zh.wikipedia.org/wiki/%E7%A8%BB%E8%88%B9%E6%95%AC%E4%BA%8C",
+    "identity_check": {
+      "input": "稻船敬二",
+      "qid": "Q731559",
+      "reason": "同一人物条目"
+    },
+    "lifespan": "1965年—至今",
+    "status": "living",
+    "facts": [
+      {
+        "subject": "稻船敬二",
+        "claim": "稻船敬二在2007年东京电玩展上回忆，他加入卡普空时，初代《洛克人》主角的基本造型已经有了。除普通敌人外，他第一个从零设计的角色是头目 Elec Man，画这个角色时想做出《蜘蛛侠》《X战警》那样的美式漫画风格。",
+        "url": "https://themmnetwork.com/interviews/keiji-inafune-interview-gamespot-92307/"
+      },
+      {
+        "subject": "稻船敬二",
+        "claim": "开发《洛克人X》时，稻船敬二想让玩家除了沿用击败头目取得武器的旧机制，还能通过装甲部件强化角色。加治隼人负责设计主角艾克斯，回忆说初稿迟迟定不下来，超级任天堂增加了可用颜色，也让他一时不太适应；定稿后，稻船敬二和加治隼人分工绘制装甲部件的不同组合。",
+        "url": "https://segaretro.org/images/c/cc/R20RockmanandRockmanXOfficialCompleteWorks_JP.pdf#page=108"
+      },
+      {
+        "subject": "稻船敬二",
+        "claim": "制作《鬼武者3》时，稻船敬二和美术团队在法国待了一个多星期，从不同角度拍摄地标建筑，回日本后再按玩法和文化辨识度挑选场景。稻船敬二选入圣米歇尔山，是因为他想让玩家有一座可以四处探索的堡垒。",
+        "url": "https://www.gamekult.com/actualite/interview-keiji-inafune-onimusha-3-34566.html"
+      },
+      {
+        "subject": "稻船敬二",
+        "claim": "稻船敬二回忆，为欧美市场制作的《罗马之影》让玩家扮演角斗士，但他认为作品过于血腥，也发现仅靠增加暴力场面并不能做出成功的游戏。团队试过几种变体后，稻船敬二提出《丧尸围城》，把战斗对象从角斗士换成了丧尸。",
+        "url": "https://www.mckinsey.com/~/media/McKinsey/Industries/Technology%20Media%20and%20Telecommunications/High%20Tech/Our%20Insights/Staying%20in%20the%20game/Staying%20in%20the%20game.pdf#page=4"
+      },
+      {
+        "subject": "稻船敬二",
+        "claim": "制作《洛克人9》时，稻船敬二和团队没有走高清画面路线，而是主动回到8位机风格，想找回早期作品简单好玩的感觉。稻船敬二主要担任制作人，但也直接参与画面和玩法设计，亲自设计了游戏头目。",
+        "url": "https://www.gamesradar.com/mega-man-9-exclusive-interview-with-the-mind-behind-the-machines/"
+      },
+      {
+        "subject": "稻船敬二",
+        "claim": "稻船敬二在卡普空工作23年后于2010年离职。2011年，他以Comcept首席执行官的身份解释，自己想承担独立创业的风险，建立个人品牌，而不只是以卡普空员工的身份为人所知。",
+        "url": "https://www.mckinsey.com/~/media/McKinsey/Industries/Technology%20Media%20and%20Telecommunications/High%20Tech/Our%20Insights/Staying%20in%20the%20game/Staying%20in%20the%20game.pdf#page=4"
+      },
+      {
+        "subject": "稻船敬二",
+        "claim": "稻船敬二与曾参与《洛克人》开发的团队成员制作横版动作游戏《无敌9号》（Mighty No. 9），由Comcept USA在Kickstarter发起众筹；平台记录显示，67,226名支持者认缴了3,845,170美元。",
+        "url": "https://www.kickstarter.com/projects/mightyno9/mighty-no-9?result=project&term=mighty+no"
+      },
+      {
+        "subject": "稻船敬二",
+        "claim": "稻船敬二的Comcept与Armature Studio、Microsoft Studios合作推出《ReCore》。游戏于2016年9月13日登陆Xbox One和Windows 10，是首款Xbox Play Anywhere游戏；女主角Joule Adams与三名机器人伙伴的关系贯穿故事和玩法。",
+        "url": "https://news.xbox.com/en-us/2016/09/13/recore-arrives-xbox-one-windows-10-first-xbox-play-anywhere-game/amp/"
+      },
+      {
+        "subject": "稻船敬二",
+        "claim": "LEVEL5社长日野晃博在开发日志中说，2024年年中前后，原制作人稻船敬二离职，《幻想生活ｉ：转圈圈的龙和偷取时间的少女》因此重组。日野晃博接任制作人，把开发重心从大阪移到总部；重组后的团队加入了开放世界和跑酷动作，并调整了游戏系统的解锁顺序。",
+        "url": "https://www.level5.co.jp/blog/250303/"
+      },
+      {
+        "subject": "稻船敬二",
+        "claim": "稻船敬二加入Rocket Studio担任执行役员后，提议开设内部培训「稻船塾」。他在2026年刊出的访谈中说，札幌总部和大阪工作室各每月办一次，由他主讲，每次约一个半小时，员工自愿参加；课程重在工作习惯和思考方式，不只讲游戏制作技巧。",
+        "url": "https://cgworld.jp/regular/202604-manabi6-1.html"
+      }
+    ],
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E7%A8%BB%E8%88%B9%E6%95%AC%E4%BA%8C",
+      "https://www.allcinema.net/person/pdf/484287#page=1",
+      "https://cgworld.jp/regular/202604-manabi6-2.html",
+      "https://themmnetwork.com/interviews/keiji-inafune-interview-gamespot-92307/",
+      "https://segaretro.org/images/c/cc/R20RockmanandRockmanXOfficialCompleteWorks_JP.pdf#page=108",
+      "https://www.gamekult.com/actualite/interview-keiji-inafune-onimusha-3-34566.html",
+      "https://www.mckinsey.com/~/media/McKinsey/Industries/Technology%20Media%20and%20Telecommunications/High%20Tech/Our%20Insights/Staying%20in%20the%20game/Staying%20in%20the%20game.pdf#page=4",
+      "https://www.gamesradar.com/mega-man-9-exclusive-interview-with-the-mind-behind-the-machines/",
+      "https://www.kickstarter.com/projects/mightyno9/mighty-no-9?result=project&term=mighty+no",
+      "https://news.xbox.com/en-us/2016/09/13/recore-arrives-xbox-one-windows-10-first-xbox-play-anywhere-game/amp/",
+      "https://www.level5.co.jp/blog/250303/",
+      "https://cgworld.jp/regular/202604-manabi6-1.html",
+      "https://www.wikidata.org/wiki/Q731559"
+    ],
+    "birth_source": "https://www.allcinema.net/person/pdf/484287#page=1",
+    "status_source": "https://cgworld.jp/regular/202604-manabi6-2.html",
+    "wiki": {
+      "qid": "Q731559",
+      "title": "稻船敬二",
+      "names": [
+        "稻船敬二",
+        "Keiji Inafune"
+      ],
+      "descriptions": [
+        "Japanese video game designer",
+        "日本游戏创作者"
+      ],
+      "name": "稻船敬二",
+      "birth": "1965",
+      "death": "",
+      "status": "living",
+      "url": "https://zh.wikipedia.org/wiki/%E7%A8%BB%E8%88%B9%E6%95%AC%E4%BA%8C",
+      "extract": "稻船敬二（1965年5月8日—）是日本的遊戲創作者，人物設計師。株式会社Comcept以及Intercept执行董事。在中文圈常被誤稱為洛克人之父，但實際上稻船敬二在初代洛克人遊戲中僅負責部份人物設定，僅為四位初代洛克人人物設定者之一（而真正的「洛克人之父」是北村玲而非稻船敬二）。有關洛克人之父的謬傳，來源已不可考。稻船敬二退出卡普空後的代表作為《麥提9號》、《忍者外傳YAIBA》與《核心機群》等，其中又以《麥提9號》最廣為人知。\n\n\n== 生平 ==\n稻船敬二出生于大阪府岸和田市。1987年，22岁的稻船敬二进入卡普空，担任图像设计师。第一款参与的游戏是《街头霸王》。後來參與製作洛克人讓稻船在業界聲名鵲起。\n2010年10月，稻船敬二宣布从卡普空辞职。\n同年12月，稻船敬二成立游戏公司：株式会社comcept。\n2013年，稻船敬二以《洛克人》精神續作的遊戲《麥提9號》，在Kickstarter上進行眾籌，最終成功獲得了約380萬美元的籌款。\n2016年，《麥提9號》在多次延期後正式發售，但眾多BUG與不理想的內容設計遭到空前批評，被認為是比起集資更少的獨立小品遊戲還不如的糞作，不論消費者或業界都很訝異經驗老到的稻船竟會做出如此負評如潮的爛遊戲。稻船想以《麥提9號》挑戰洛克人的計畫徹底失敗，更讓自己的一世英名徹底掃地。承諾發售的掌機版也依然持續跳票中，同時一部份的PSV版序號已同捆售出，玩家至今依然無法兌換遊戲，讓不少玩家認為該遊戲不只製作不理想甚至有詐欺之嫌，稻船敬二的人格亦遭到質疑。雖然官方一度澄清掌機版的製作還在繼續，但遊戲發售已過數年都毫無消息，官方從此也不再有其他表示。同時歐洲任天堂頁面也已將《麥提9號》3DS版的待發售頁面移除，該作品的掌機版發售機會更顯渺茫。\n2017年6月，稻船敬二所屬的comcept被Level-5收購成為子公司，並變更名稱為Level-5 comcept，並承諾原公司（comcept）會繼續將剩餘作業（包含掌機版麥提9號在內完成），但後續情形目前為止並無下文。\n2025年3月3日，Level-5總裁日野晃博在官方開發部落格中透露，稻船敬二已於2024年從子公司Level-5 comcept離職。稻船隨後進入Rocket Studio，成為執行董事。\n\n\n== 作品 ==\n\n\n=== 卡普空时期 ===\n洛克人系列\n洛克人：角色設計\n洛克人2：威利博士之謎：角色設計\n洛克人3：威利博士的末期！？：角色設計、輔助企劃\n洛克人4：新的野心！！：企劃、企劃製造\n洛克人5：布魯斯的陷阱！？：物件設計、建議\n洛克人6：史上最大戰爭！！：物件設計\n洛克人7：宿命的對決！：物件設計\n洛克人8：金屬英雄們：製作\n洛克人與佛魯迪：製作\n洛克人9：野心的復活！！：製作\n洛克人10：來自宇宙的威脅！！：製作\n洛克人洛克人：執行製作人\n洛克人X系列\n洛克人X：角色設計…",
+      "entity_url": "https://www.wikidata.org/wiki/Q731559"
+    },
+    "ambiguous": false
+  },
+  "portrait_asset": "selected-photo",
+  "portrait_source": {
+    "file": "portrait_source_250dc5b1cac1ad99c000c3f7f783bef39e3aedda2fdf15519e11618fd2faec1a.jpg",
+    "sha256": "250dc5b1cac1ad99c000c3f7f783bef39e3aedda2fdf15519e11618fd2faec1a",
+    "credit": "画像来源：维基共享资源 Keiji Inafune 2007.jpg（Keiji_Inafune.jpg : Gamerscoreblog derivative work: Prime Blue ( talk )，CC BY-SA 2.0）"
+  }
+}

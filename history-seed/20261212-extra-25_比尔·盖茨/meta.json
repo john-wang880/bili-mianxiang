@@ -1,0 +1,42 @@
+{
+  "day": 25,
+  "day_in_video": false,
+  "topic": "比尔·盖茨",
+  "pool_topic": "比尔·盖茨",
+  "headline": "比尔·盖茨：唇线几乎是直的，笑意从哪儿来？",
+  "title": "25.一日一面相：比尔·盖茨",
+  "desc": "比尔·盖茨，1955-今。盖茨像是抿着嘴在笑，可带出笑意的那道弯，偏偏在嘴角外头。\n传统相书作为文化与图像比较的参考。本视频由AI辅助创作，含合成配音。\n参考资料\nhttps://zh.wikipedia.org/wiki/%E6%AF%94%E5%B0%94%C2%B7%E7%9B%96%E8%8C%A8\n《麻衣相法》上册卷二·口形图·扫描第87页（上海文明书局印行本）\n《神相水镜集》上册卷一·五岳、四渎及《五岳论》·扫描第17页（上海文明书局印行本）\nhttps://www.gatesnotes.com/meet-bill/source-code/reader\nhttps://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975\nhttps://www.vanityfair.com/news/2011/05/paul-allen-201105\nhttps://www.biography.com/business-leaders/bill-gates\n画像来源：维基共享资源 Bill Gates - 2023 - P062021-203496 (cropped).jpg（European Commission / Jennifer Jacquemart，CC BY 4.0） https://commons.wikimedia.org/wiki/File:Bill_Gates_-_2023_-_P062021-203496_(cropped).jpg https://creativecommons.org/licenses/by/4.0/\n照片经裁剪、缩放。\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "比尔·盖茨",
+    "一日一面相",
+    "微软",
+    "保罗·艾伦"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "ai_generated": true,
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.7296248382923674,
+      "life": 0.2703751617076326
+    },
+    "audio_share": {
+      "portrait": 0.7313577917512812,
+      "life": 0.26864220824871876
+    },
+    "seconds": 170.216,
+    "on_target": true
+  },
+  "caption_count": 62,
+  "book_excerpts": [
+    "ma1-87",
+    "shui1-17"
+  ],
+  "day_locked": true
+}

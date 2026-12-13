@@ -1,0 +1,35 @@
+{
+  "day": 17,
+  "day_in_video": false,
+  "topic": "杰弗里·辛顿",
+  "pool_topic": "杰弗里·辛顿",
+  "headline": "辛顿托着脸的这张照片，两边眉眼为什么看起来不同？",
+  "title": "17.一日一面相：杰弗里·辛顿",
+  "desc": "杰弗里·辛顿（1947年—至今）。端详一张托腮的辛顿肖像，借古籍图文对照眉尾、鼻梁和唇线，再讲神经网络怎样学会辨认图像。相书术语在本片中只用于图像与民俗文化比较。\n本视频由AI辅助创作。\n参考资料\n《神相水镜集》上册卷一·《论眉》·扫描第49页（上海文明书局印行本）\n《神相水镜集》上册卷一·《三停者》·扫描第40页（上海文明书局印行本）\n《麻衣相法》上册卷二·口形图·扫描第87页（上海文明书局印行本）\nhttps://www.nature.com/articles/323533a0\nhttps://proceedings.neurips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c-Abstract.html\nhttps://www.nobelprize.org/uploads/2024/11/press-physicsprize2024-2.pdf\n照片《Geoffrey Hinton in 2026》，Cmichel67 摄，维基共享资源。本片与封面所用照片经裁切和缩放，改编图像沿用 CC BY-SA 4.0。原照 https://commons.wikimedia.org/wiki/File:Geoffrey_Hinton_in_2026.jpg  许可 https://creativecommons.org/licenses/by-sa/4.0/\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/\n两块显卡、千类图像和竞赛成绩见三位作者的论文原文：https://www.cs.utoronto.ca/~hinton/absps/imagenet.pdf",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "杰弗里·辛顿",
+    "人工智能",
+    "深度学习",
+    "肖像摄影"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.7798066595059077,
+      "life": 0.22019334049409237
+    },
+    "audio_share": {
+      "portrait": 0.7798290930964935,
+      "life": 0.22017090690350657
+    }
+  },
+  "ai_generated": true,
+  "day_locked": true
+}

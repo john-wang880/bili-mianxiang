@@ -1,0 +1,42 @@
+{
+  "day": 27,
+  "day_in_video": false,
+  "topic": "蒂姆·伯纳斯-李",
+  "pool_topic": "蒂姆·伯纳斯-李",
+  "headline": "眼角比嘴角更像在笑：蒂姆·伯纳斯-李",
+  "title": "27.一日一面相：蒂姆·伯纳斯-李",
+  "desc": "蒂姆·伯纳斯-李，1955-今。他的眼睛比嘴巴更像在笑。\n传统相书作为文化与图像比较的参考。本视频由AI辅助创作，含合成配音。\n参考资料\nhttps://home.cern/world-wide-web-35\n《神相水镜集》上册卷一·《论眉》·扫描第49页（上海文明书局印行本）\n《神相水镜集》上册卷一·五岳、四渎及《五岳论》·扫描第17页（上海文明书局印行本）\n《麻衣相法》上册卷二·口形图·扫描第87页（上海文明书局印行本）\nhttps://home.cern/science/computing/the-birth-of-the-web/short-history-web/\nhttps://www.w3.org/People/Berners-Lee/WorldWideWeb.html\nhttps://lemelson.mit.edu/resources/tim-berners\n画像来源：维基共享资源 Sir Tim Berners-Lee (cropped).jpg（Paul Clarke，CC BY-SA 4.0） https://commons.wikimedia.org/wiki/File:Sir_Tim_Berners-Lee_(cropped).jpg https://creativecommons.org/licenses/by-sa/4.0/\n照片经裁剪、缩放。改编照片及封面照片沿用 CC BY-SA 4.0 许可。\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "蒂姆·伯纳斯-李",
+    "一日一面相",
+    "万维网",
+    "计算机史"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "ai_generated": true,
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.7493224932249323,
+      "life": 0.2506775067750677
+    },
+    "audio_share": {
+      "portrait": 0.7479441300126675,
+      "life": 0.25205586998733254
+    },
+    "seconds": 162.72,
+    "on_target": true
+  },
+  "caption_count": 60,
+  "book_excerpts": [
+    "shui1-17",
+    "ma1-87"
+  ],
+  "day_locked": true
+}

@@ -1,0 +1,166 @@
+{
+  "topic": "约翰·卡马克",
+  "title": "约翰·卡马克的侧脸，哪一笔像还没画完",
+  "cover_text": "约翰·卡马克",
+  "scenes": [
+    {
+      "section": "identity",
+      "image_prompt": "",
+      "lines": [
+        "约翰·卡马克，一九七零年至今。"
+      ]
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "他是游戏程序员，也是《毁灭战士》的主要程序开发者。"
+      ],
+      "section": "intro",
+      "source_url": "https://www.bafta.org/media-centre/press-releases/john-carmack-to-be-honoured-with-bafta-fellowship/"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "从面相上来看，卡马克这个侧面像速写，前面几笔折得很利落，画到笑开的嘴边，却故意留了个空。",
+        "把目光放在脸和背景相接的地方，从眉间往下走。鼻梁先向外探，到了鼻尖往里一收，轮廓在这里有个短促的转折。",
+        "《神相水镜集》的五岳图把鼻子称作中岳，左右颧部分列两旁。书上那张脸朝着正前，鼻和两颧都在脸的里面。",
+        "卡马克转向了画面左边，鼻尖直接贴着背景，靠镜头这边的颧部却还留在脸内。",
+        "看同一个部位，正脸图得在中间找，转过脸以后，它自己成了外边沿。远侧的脸颊在这个角度露得少，",
+        "近侧的脸颊还有一大片地方接着光。"
+      ],
+      "section": "portrait",
+      "feature": "朝向一侧的鼻尖与颧部",
+      "classic_source": "《神相水镜集》上册卷一·五岳、四渎及《五岳论》·扫描第17页",
+      "book_basis": "《神相水镜集》的五岳图把鼻子称作中岳，左右颧部分列两旁。书上那张脸朝着正前，鼻和两颧都在脸的里面。",
+      "photo_detail": "卡马克转向了画面左边，鼻尖直接贴着背景，靠镜头这边的颧部却还留在脸内。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "再看眼睛上面，一道很细的线从镜片边上往耳朵走。隔远了看，它跟眉毛差不多深，很容易把两条线连成一笔。",
+        "《神相水镜集》的《论眉》谈眉毛的长短、起伏，也把眉尾和眼尾放在一起看。照这个次序找，就能把前后两条线拆开。",
+        "靠镜头这一侧，眉线在眼睛上方就淡了，镜腿却还继续往后，一直接到鬓边。",
+        "同一束红光在头顶连成一片，到了细细的镜腿上，却只剩一点反光。",
+        "可以把耳朵旁边那半截镜腿先挡住。刚才好像很长的一道眉，立刻就变短了；再把它露出来，镜架便把眼睛和侧脸后半部连在一起。",
+        "头发的红、眼镜的小亮点、鼻梁旁的暗影，挨着看的时候，这张侧脸既有折得干脆的线，也有慢慢化开的边。"
+      ],
+      "section": "portrait",
+      "feature": "侧面镜腿与眉眼",
+      "classic_source": "《神相水镜集》上册卷一·《论眉》·扫描第49页",
+      "book_basis": "《神相水镜集》的《论眉》谈眉毛的长短、起伏，也把眉尾和眼尾放在一起看。照这个次序找，就能把前后两条线拆开。",
+      "photo_detail": "靠镜头这一侧，眉线在眼睛上方就淡了，镜腿却还继续往后，一直接到鬓边。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "前面那条外轮廓，到了嘴边还要再折一次。上唇伸出来，笑开的嘴露出一排牙齿，往下才接回下唇和下巴。",
+        "《麻衣相法》把方口、仰月口和弯弓口画在同一页上。几张小图的嘴都闭着，两唇相接的地方可以一口气勾到嘴角。",
+        "卡马克的上下唇却分开了。牙齿前沿是亮的，靠近嘴角的口腔是暗的，中间留得出一小块空。",
+        "顺着唇缘描，到了开口得停一下，换到另一片唇上才能接着走。正是这一停，把正在笑的那个瞬间留了下来。",
+        "鼻尖这一折能一笔画完，笑开的嘴至少要两笔。这张侧脸最传神的地方，就在两笔之间。"
+      ],
+      "section": "portrait",
+      "feature": "张开的口角和下唇",
+      "classic_source": "《麻衣相法》上册卷二·口形图·扫描第87页",
+      "book_basis": "《麻衣相法》把方口、仰月口和弯弓口画在同一页上。几张小图的嘴都闭着，两唇相接的地方可以一口气勾到嘴角。",
+      "photo_detail": "卡马克的上下唇却分开了。牙齿前沿是亮的，靠近嘴角的口腔是暗的，中间留得出一小块空。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "一九九一年，卡马克和汤姆·霍尔、阿德里安·卡马克、约翰·罗梅洛共同创办了一家游戏公司。四个人里有程序员、美术和设计师，",
+        "后来做出的作品里有《毁灭战士》，也有《雷神之锤》。"
+      ],
+      "section": "life",
+      "source_url": "https://www.bafta.org/stories/john-carmack-bafta-fellowship-in-2016/"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "卡马克负责过这些游戏的核心程序。《毁灭战士》和《雷神之锤》都推动了多人游戏和玩家修改游戏内容的发展。",
+        "玩家除了进入开发者做好的关卡，还可以自己动手，改出另一种玩法。"
+      ],
+      "section": "life",
+      "source_url": "https://www.bafta.org/media-centre/press-releases/john-carmack-to-be-honoured-with-bafta-fellowship/"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "二〇一六年四月，四十五岁的卡马克获得英国电影和电视艺术学院颁发的终身成就荣誉。那一年，",
+        "学院把这份荣誉授给了一位写游戏程序的人。"
+      ],
+      "section": "life",
+      "source_url": "https://www.bafta.org/awards/games/fellowship-games/"
+    }
+  ],
+  "visual_argument": {
+    "impression": "卡马克这个侧面像速写，前面几笔折得很利落，画到笑开的嘴边，却故意留了个空。",
+    "contrast": "同一束红光在头顶连成一片，到了细细的镜腿上，却只剩一点反光。",
+    "closing": "鼻尖这一折能一笔画完，笑开的嘴至少要两笔。这张侧脸最传神的地方，就在两笔之间。"
+  },
+  "desc": "约翰·卡马克，一九七零年至今。约翰·卡马克的侧脸，哪一笔像还没画完。以古籍图文作肖像的视觉与文化比较。",
+  "tags": [
+    "约翰·卡马克",
+    "毁灭战士",
+    "游戏开发",
+    "雷神之锤"
+  ],
+  "portrait_prompt": "",
+  "copy_rule": "portrait_classics_intro_v4",
+  "research": {
+    "name": "约翰·卡马克",
+    "display_name": "约翰·卡马克",
+    "lifespan": "1970年—至今",
+    "status": "living",
+    "as_of": "2026-12-08",
+    "birth_source": "https://entities.oclc.org/worldcat/entity/E39PBJdmq8yb9YTJjMTbXtWv73.html",
+    "status_source": "https://www.wikidata.org/wiki/Q92605",
+    "sources": [
+      "https://entities.oclc.org/worldcat/entity/E39PBJdmq8yb9YTJjMTbXtWv73.html",
+      "https://www.bafta.org/media-centre/press-releases/john-carmack-to-be-honoured-with-bafta-fellowship/",
+      "https://www.bafta.org/stories/john-carmack-bafta-fellowship-in-2016/",
+      "https://www.bafta.org/awards/games/fellowship-games/",
+      "https://www.wikidata.org/wiki/Q92605"
+    ],
+    "facts": [
+      {
+        "subject": "约翰·卡马克",
+        "claim": "他是游戏程序员，也是《毁灭战士》的主要程序开发者。",
+        "url": "https://www.bafta.org/media-centre/press-releases/john-carmack-to-be-honoured-with-bafta-fellowship/"
+      },
+      {
+        "subject": "约翰·卡马克",
+        "claim": "一九九一年，卡马克和汤姆·霍尔、阿德里安·卡马克、约翰·罗梅洛共同创办了一家游戏公司。四个人里有程序员、美术和设计师，后来做出的作品里有《毁灭战士》，也有《雷神之锤》。",
+        "url": "https://www.bafta.org/stories/john-carmack-bafta-fellowship-in-2016/"
+      },
+      {
+        "subject": "约翰·卡马克",
+        "claim": "卡马克负责过这些游戏的核心程序。《毁灭战士》和《雷神之锤》都推动了多人游戏和玩家修改游戏内容的发展。玩家除了进入开发者做好的关卡，还可以自己动手，改出另一种玩法。",
+        "url": "https://www.bafta.org/media-centre/press-releases/john-carmack-to-be-honoured-with-bafta-fellowship/"
+      },
+      {
+        "subject": "约翰·卡马克",
+        "claim": "二〇一六年四月，四十五岁的卡马克获得英国电影和电视艺术学院颁发的终身成就荣誉。那一年，学院把这份荣誉授给了一位写游戏程序的人。",
+        "url": "https://www.bafta.org/awards/games/fellowship-games/"
+      }
+    ],
+    "wiki": {
+      "qid": "Q92605",
+      "names": [
+        "约翰·卡马克",
+        "John Carmack"
+      ],
+      "url": "https://www.wikidata.org/wiki/Q92605"
+    }
+  },
+  "portrait_asset": "selected-photo",
+  "portrait_source": {
+    "file": "portrait_source_1f125f74fba9b70f462f871ce86ce70613a1071963024cd295aecd9b3234c565.png",
+    "sha256": "1f125f74fba9b70f462f871ce86ce70613a1071963024cd295aecd9b3234c565",
+    "credit": "画像来源：维基共享资源 John_Carmack_at_QuakeCon_2009.jpg（Drew “Prognar” Campbell，CC BY 2.0）。照片经裁剪、缩放。原图：https://commons.wikimedia.org/wiki/File:John_Carmack_at_QuakeCon_2009.jpg 许可：https://creativecommons.org/licenses/by/2.0/"
+  },
+  "fact_review": {
+    "status": "passed",
+    "method": "人工比对本期照片、上海文明书局影印页、人物身份和生平出处。"
+  }
+}

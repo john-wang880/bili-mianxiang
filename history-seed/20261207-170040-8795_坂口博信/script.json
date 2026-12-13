@@ -1,0 +1,159 @@
+{
+  "topic": "坂口博信",
+  "title": "坂口博信：眼神在画外，话筒在眼前",
+  "cover_text": "坂口博信",
+  "desc": "坂口博信（1962-今）。从一张真实活动照片看眉眼、光线与话筒的构图，最后回到《最终幻想》和他后来的创作。AI辅助制作。",
+  "tags": [
+    "坂口博信",
+    "最终幻想",
+    "一日一面相",
+    "游戏制作人"
+  ],
+  "portrait_prompt": "",
+  "portrait_asset": null,
+  "copy_rule": "portrait_classics_intro_v4",
+  "fact_review": {
+    "status": "passed",
+    "method": "人工核对照片、书证目录和原始活动及获奖机构资料。"
+  },
+  "research": {
+    "name": "坂口博信",
+    "display_name": "坂口博信",
+    "lifespan": "1962年—至今",
+    "status": "living",
+    "as_of": "2026-12-10",
+    "birth_source": "https://expo.nikkeibp.co.jp/tgs/2021/pdf/tgs_release_en_20210918.pdf#page=3",
+    "status_source": "https://expo.nikkeibp.co.jp/tgs/2021/pdf/tgs_release_en_20210918.pdf#page=3",
+    "sources": [
+      "https://expo.nikkeibp.co.jp/tgs/2021/pdf/tgs_release_en_20210918.pdf#page=3",
+      "https://www.interactive.org/special_awards/details.asp?idSpecialAwards=7",
+      "https://news.microsoft.com/source/2005/02/24/video-game-legend-hironobu-sakaguchi-joins-microsoft-game-studios-as-a-developer-for-next-generation-xbox-platform/"
+    ],
+    "wiki": {
+      "names": [
+        "坂口博信",
+        "Hironobu Sakaguchi"
+      ]
+    },
+    "facts": [
+      {
+        "subject": "坂口博信",
+        "claim": "他是日本游戏制作人，也是《最终幻想》系列的创始人。",
+        "url": "https://expo.nikkeibp.co.jp/tgs/2021/pdf/tgs_release_en_20210918.pdf#page=3"
+      },
+      {
+        "subject": "坂口博信",
+        "claim": "一九八七年，二十五岁的坂口博信推出初代《最终幻想》。从这一作开始，系列慢慢把角色故事和冒险做成了许多玩家熟悉的样子。",
+        "url": "https://www.interactive.org/special_awards/details.asp?idSpecialAwards=7"
+      },
+      {
+        "subject": "坂口博信",
+        "claim": "二〇〇四年，他在四十岁出头创立了自己的游戏公司。次年，微软宣布与他合作开发角色扮演游戏，这家公司后来也参与制作了《蓝龙》和《失落的奥德赛》。",
+        "url": "https://expo.nikkeibp.co.jp/tgs/2021/pdf/tgs_release_en_20210918.pdf#page=3"
+      },
+      {
+        "subject": "坂口博信",
+        "claim": "到了二〇二一年，五十八岁的坂口博信又在东京电玩展和吉田直树对谈。那时他带来的新作，叫《幻想之境》。",
+        "url": "https://expo.nikkeibp.co.jp/tgs/2021/pdf/tgs_release_en_20210918.pdf#page=3"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "section": "identity",
+      "lines": [
+        "坂口博信，一九六二年至今。"
+      ],
+      "image_prompt": ""
+    },
+    {
+      "section": "intro",
+      "lines": [
+        "他是日本游戏制作人，也是《最终幻想》系列的创始人。"
+      ],
+      "image_prompt": "",
+      "source_url": "https://expo.nikkeibp.co.jp/tgs/2021/pdf/tgs_release_en_20210918.pdf#page=3"
+    },
+    {
+      "section": "portrait",
+      "lines": [
+        "从面相上来看，这张脸最醒目的地方，是一双眼睛把画面往外拉，话筒却把视线拉回脸上。",
+        "先把视线放在画面右边的眉毛上。顺着眉头往外看，能看到颜色最深的地方其实在弧线中段。",
+        "《麻衣相法》把一字眉和卧蚕眉并列画出，一张线势较平，一张弧度更明显。",
+        "照片右边这道眉，靠眉心一段微微抬起，再向太阳穴方向变细，眉梢最后几根快要并进暗处。",
+        "眼睛的亮点比眉尾更靠内，视线却偏向画面左上。眉线往外走，目光往另一边去，脸上最有动感的是这两条方向。",
+        "另一边额前刚好垂下一绺头发。旁边的黑色和眉尾接得近，远看时容易把本来分开的两道线认成一笔。"
+      ],
+      "image_prompt": "",
+      "feature": "眉毛前段与眉尾的起伏",
+      "classic_source": "《麻衣相法》上册卷二·眉形图·扫描第60页",
+      "book_basis": "《麻衣相法》把一字眉和卧蚕眉并列画出，一张线势较平，一张弧度更明显。",
+      "photo_detail": "照片右边这道眉，靠眉心一段微微抬起，再向太阳穴方向变细，眉梢最后几根快要并进暗处。"
+    },
+    {
+      "section": "portrait",
+      "lines": [
+        "把视线往中间移一点。两只眼睛都有小亮点，但从亮点往里，脸中央没有一条同样锋利的边。",
+        "《神相全编》用两眉之间、山根之上来定位命宫。山根，就是鼻梁最上面那一段。",
+        "在这张照片上，两眉之间还比较开阔，往鼻根一收，亮面就变窄，直到鼻尖附近才又亮起来。",
+        "这段最值得看的是明暗怎样转过去。面向镜头的地方光更足，偏开的脸颊从亮到暗慢慢过渡。",
+        "上半张脸看起来松，靠的就是眉间留白和脸颊上这块没有被切断的亮面。再往下，那片亮面马上碰到一个硬边。"
+      ],
+      "image_prompt": "",
+      "feature": "眉间到鼻根的亮面",
+      "classic_source": "《神相全编》卷一·《十二宫诀·一命宫》·扫描第67页",
+      "book_basis": "《神相全编》用两眉之间、山根之上来定位命宫。山根，就是鼻梁最上面那一段。",
+      "photo_detail": "在这张照片上，两眉之间还比较开阔，往鼻根一收，亮面就变窄，直到鼻尖附近才又亮起来。"
+    },
+    {
+      "section": "portrait",
+      "lines": [
+        "硬边就在话筒的圆头上。银色网罩挨着嘴唇，黑色手柄斜往下，跟刚才慢慢淡下去的眉尾形成反差。",
+        "《麻衣相法》的口形图用合拢的唇线做对照，方口、仰月口的差别，要看到嘴角才分得出来。",
+        "但这张照片里的话筒挡住了画面左侧的嘴角，只剩右侧一小段唇线和上方的胡须能同时看清。",
+        "眉毛的边缘细而散，话筒的边缘圆而亮。两条线都抢眼，但一个把目光带向远处，一个把目光扣在眼前。",
+        "顺着右边露出来的唇线看过去，会在网罩那里中断。这个断口比硬给嘴唇补一条轮廓更有意思，照片里刚好有人开口、刚好有东西挡过来。",
+        "最后再看全图：眼睛望出画面，话筒挡住半截嘴。这一开一收，把正在说话的瞬间留住了。"
+      ],
+      "image_prompt": "",
+      "feature": "话筒和没有露全的唇线",
+      "classic_source": "《麻衣相法》上册卷二·口形图·扫描第87页",
+      "book_basis": "《麻衣相法》的口形图用合拢的唇线做对照，方口、仰月口的差别，要看到嘴角才分得出来。",
+      "photo_detail": "但这张照片里的话筒挡住了画面左侧的嘴角，只剩右侧一小段唇线和上方的胡须能同时看清。"
+    },
+    {
+      "section": "life",
+      "lines": [
+        "一九八七年，二十五岁的坂口博信推出初代《最终幻想》。从这一作开始，系列慢慢把角色故事和冒险做成了许多玩家熟悉的样子。"
+      ],
+      "image_prompt": "",
+      "source_url": "https://www.interactive.org/special_awards/details.asp?idSpecialAwards=7"
+    },
+    {
+      "section": "life",
+      "lines": [
+        "二〇〇四年，他在四十岁出头创立了自己的游戏公司。次年，微软宣布与他合作开发角色扮演游戏，这家公司后来也参与制作了《蓝龙》和《失落的奥德赛》。"
+      ],
+      "image_prompt": "",
+      "source_url": "https://expo.nikkeibp.co.jp/tgs/2021/pdf/tgs_release_en_20210918.pdf#page=3"
+    },
+    {
+      "section": "life",
+      "lines": [
+        "到了二〇二一年，五十八岁的坂口博信又在东京电玩展和吉田直树对谈。那时他带来的新作，叫《幻想之境》。"
+      ],
+      "image_prompt": "",
+      "source_url": "https://expo.nikkeibp.co.jp/tgs/2021/pdf/tgs_release_en_20210918.pdf#page=3"
+    }
+  ],
+  "visual_argument": {
+    "impression": "这张脸最醒目的地方，是一双眼睛把画面往外拉，话筒却把视线拉回脸上。",
+    "contrast": "眉毛的边缘细而散，话筒的边缘圆而亮。两条线都抢眼，但一个把目光带向远处，一个把目光扣在眼前。",
+    "closing": "最后再看全图：眼睛望出画面，话筒挡住半截嘴。这一开一收，把正在说话的瞬间留住了。"
+  },
+  "portrait_source": {
+    "file": "portrait_source_a57aa1589c5310c1c323f041c5052246e64bc9cb4a98f8584c0ec322557457ca.jpg",
+    "sha256": "a57aa1589c5310c1c323f041c5052246e64bc9cb4a98f8584c0ec322557457ca",
+    "credit": "照片：Georges Seguin（Okki），Japan Expo 2007，CC BY-SA 3.0。裁剪及缩放的照片亦按 CC BY-SA 3.0 许可。原图：https://commons.wikimedia.org/wiki/File:Hironobu_Sakaguchi_20070706_Japan_Expo_2.jpg 许可：https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+}

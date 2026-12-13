@@ -1,0 +1,35 @@
+{
+  "day": 21,
+  "day_in_video": false,
+  "topic": "约翰·卡马克",
+  "pool_topic": "约翰·卡马克",
+  "headline": "约翰·卡马克的侧脸，哪一笔像还没画完",
+  "title": "21.一日一面相：约翰·卡马克",
+  "desc": "约翰·卡马克，一九七零年至今。约翰·卡马克的侧脸，哪一笔像还没画完。以古籍图文作肖像的视觉与文化比较。\n本视频由AI辅助创作。\n参考资料\nhttps://www.bafta.org/media-centre/press-releases/john-carmack-to-be-honoured-with-bafta-fellowship/\n《神相水镜集》上册卷一·五岳、四渎及《五岳论》·扫描第17页（上海文明书局印行本）\n《神相水镜集》上册卷一·《论眉》·扫描第49页（上海文明书局印行本）\n《麻衣相法》上册卷二·口形图·扫描第87页（上海文明书局印行本）\nhttps://www.bafta.org/stories/john-carmack-bafta-fellowship-in-2016/\nhttps://www.bafta.org/awards/games/fellowship-games/\n画像来源：维基共享资源 John_Carmack_at_QuakeCon_2009.jpg（Drew “Prognar” Campbell，CC BY 2.0）。照片经裁剪、缩放。原图：https://commons.wikimedia.org/wiki/File:John_Carmack_at_QuakeCon_2009.jpg 许可：https://creativecommons.org/licenses/by/2.0/\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "约翰·卡马克",
+    "毁灭战士",
+    "游戏开发",
+    "雷神之锤"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "ai_generated": true,
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.7382022471910112,
+      "life": 0.26179775280898876
+    },
+    "audio_share": {
+      "portrait": 0.7335172576323461,
+      "life": 0.26648274236765396
+    }
+  },
+  "day_locked": true
+}

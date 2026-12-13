@@ -1,0 +1,34 @@
+{
+  "day": 23,
+  "day_in_video": false,
+  "topic": "坂口博信",
+  "pool_topic": "坂口博信",
+  "headline": "坂口博信：眼神在画外，话筒在眼前",
+  "title": "23.一日一面相：坂口博信",
+  "desc": "坂口博信（1962-今）。从一张真实活动照片看眉眼、光线与话筒的构图，最后回到《最终幻想》和他后来的创作。AI辅助制作。\n参考资料\nhttps://expo.nikkeibp.co.jp/tgs/2021/pdf/tgs_release_en_20210918.pdf#page=3\n《麻衣相法》上册卷二·眉形图·扫描第60页（上海文明书局印行本）\n《神相全编》卷一·《十二宫诀·一命宫》·扫描第67页（上海文明书局印行本）\n《麻衣相法》上册卷二·口形图·扫描第87页（上海文明书局印行本）\nhttps://www.interactive.org/special_awards/details.asp?idSpecialAwards=7\n照片：Georges Seguin（Okki），Japan Expo 2007，CC BY-SA 3.0。裁剪及缩放的照片亦按 CC BY-SA 3.0 许可。原图：https://commons.wikimedia.org/wiki/File:Hironobu_Sakaguchi_20070706_Japan_Expo_2.jpg 许可：https://creativecommons.org/licenses/by-sa/3.0/\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "坂口博信",
+    "最终幻想",
+    "一日一面相",
+    "游戏制作人"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "ai_generated": true,
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.7780401416765053,
+      "life": 0.22195985832349469
+    },
+    "audio_share": {
+      "portrait": 0.7781502038706125,
+      "life": 0.22184979612938752
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "topic": "史蒂夫·沃兹尼亚克",
+  "title": "从嘴角、鼻尖看到眉间",
+  "cover_text": "史蒂夫·沃兹尼亚克",
+  "scenes": [
+    {
+      "image_prompt": "",
+      "lines": [
+        "先看沃兹尼亚克的嘴角。",
+        "《麻衣相法》并排画了四字口、方口、仰月口和弯弓口。四幅小图都合着嘴，顺着中间那道唇线，就能看到两头是平的还是翘的。",
+        "照片里，他一笑，嘴角上扬，两片嘴唇却分开了。视线从一边嘴角走到另一边，中间经过的是一排亮白的上牙。"
+      ],
+      "section": "portrait",
+      "feature": "张口时的嘴角",
+      "classic_source": "《麻衣相法》上册卷二·口形图·扫描第87页",
+      "book_basis": "《麻衣相法》并排画了四字口、方口、仰月口和弯弓口。",
+      "photo_detail": "照片里，他一笑，嘴角上扬，两片嘴唇却分开了。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "从上排牙齿往上看，是鼻尖。",
+        "《神相水镜集》把鼻子比作中岳，两边颧骨分列东岳和西岳。照着图上这三个位置看，视线正好从脸中间走到两边。",
+        "照片里鼻尖有一个小亮点，画面左边的脸颊也亮了一片。笑起来，颊肉往上一抬，连下眼皮也托起来了。"
+      ],
+      "section": "portrait",
+      "feature": "鼻尖与两颧",
+      "classic_source": "《神相水镜集》上册卷一·五岳、四渎及《五岳论》·扫描第17页",
+      "book_basis": "《神相水镜集》把鼻子比作中岳，两边颧骨分列东岳和西岳。",
+      "photo_detail": "照片里鼻尖有一个小亮点，画面左边的脸颊也亮了一片。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "眼睛已经笑窄了，两道眉头却还分着。",
+        "《神相全编》的《十二宫诀》给命宫定位置，用了两个参照：两眉之间，山根之上。",
+        "这张照片上的两道眉头隔着一小块皮肤，鼻梁的上端就在它下面。这样找，书里那两个参照正好落在同一处。"
+      ],
+      "section": "portrait",
+      "feature": "两眉和鼻梁之间",
+      "classic_source": "《神相全编》卷一·《十二宫诀·一命宫》·扫描第67页",
+      "book_basis": "《神相全编》的《十二宫诀》给命宫定位置，用了两个参照：两眉之间，山根之上。",
+      "photo_detail": "这张照片上的两道眉头隔着一小块皮肤，鼻梁的上端就在它下面。"
+    },
+    {
+      "section": "identity",
+      "image_prompt": "",
+      "lines": [
+        "史蒂夫·沃兹尼亚克（1950年—至今）。"
+      ]
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "一九七六年，沃兹尼亚克把自己设计的苹果一号带到了加州的家酿计算机俱乐部，展示给同样爱摆弄电路的人。后来有家商店下了订单，",
+        "要五十块装好的板子。"
+      ],
+      "section": "life",
+      "source_url": "https://computerhistory.org/profile/steve-wozniak/"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "第二年，他推出了苹果二号。键盘已经装进机壳里，屏幕还能显示彩色图形。"
+      ],
+      "section": "life",
+      "source_url": "https://www.invent.org/inductees/steve-wozniak"
+    }
+  ],
+  "desc": "史蒂夫·沃兹尼亚克（1950年—至今）。顺着一张笑脸看嘴角、鼻尖和眉间，再讲沃兹尼亚克设计的两台电脑。",
+  "tags": [
+    "沃兹尼亚克",
+    "计算机史",
+    "肖像"
+  ],
+  "portrait_prompt": "",
+  "fact_review": {
+    "status": "passed",
+    "revised": true
+  },
+  "copy_rule": "portrait_classics_neutral_v2",
+  "research": {
+    "display_name": "史蒂夫·沃兹尼亚克",
+    "name": "史蒂夫·沃兹尼亚克",
+    "lifespan": "1950年—至今",
+    "status": "living",
+    "mode": "manual_primary_sources",
+    "as_of": "2026-12-03",
+    "sources": [
+      "https://computerhistory.org/profile/steve-wozniak/",
+      "https://www.invent.org/inductees/steve-wozniak",
+      "https://woz.org/about/"
+    ],
+    "wiki": {
+      "qid": "Q483382",
+      "names": [
+        "史蒂夫·沃兹尼亚克",
+        "Steve Wozniak"
+      ],
+      "url": "https://www.wikidata.org/wiki/Q483382"
+    },
+    "facts": [
+      {
+        "subject": "史蒂夫·沃兹尼亚克",
+        "claim": "一九七六年，沃兹尼亚克把自己设计的苹果一号带到了加州的家酿计算机俱乐部，展示给同样爱摆弄电路的人。后来有家商店下了订单，要五十块装好的板子。",
+        "url": "https://computerhistory.org/profile/steve-wozniak/"
+      },
+      {
+        "subject": "史蒂夫·沃兹尼亚克",
+        "claim": "第二年，他推出了苹果二号。键盘已经装进机壳里，屏幕还能显示彩色图形。",
+        "url": "https://www.invent.org/inductees/steve-wozniak"
+      }
+    ]
+  },
+  "portrait_asset": "selected-photo",
+  "portrait_source": {
+    "file": "portrait_source_a861fb462ee2adfb78472caee75dbaebc64f0ac2d59807f304531ec740082cbd.jpg",
+    "sha256": "a861fb462ee2adfb78472caee75dbaebc64f0ac2d59807f304531ec740082cbd",
+    "credit": "画像来源：维基共享资源 Steve Wozniak by Gage Skidmore.jpg（Gage Skidmore，CC BY-SA 3.0）"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "day": 15,
+  "day_in_video": false,
+  "topic": "岩田聪",
+  "pool_topic": "岩田聪",
+  "headline": "岩田聪的演讲照片，怎样留住一个还没说完的字？",
+  "title": "15.一日一面相：岩田聪",
+  "desc": "岩田聪（1959年—2015年）。二〇一一年游戏开发者大会上，岩田聪转过头，嘴唇刚刚张开。对照古籍看舞台光里的唇线、眉毛和下巴，再从他的毕业课题讲到任天堂的手柄。古籍术语用于肖像与传统图像文化的比较。\n本视频由AI辅助创作。\n参考资料\n《神相水镜集》上册卷一·《论唇》·扫描第55–56页（上海文明书局印行本）\n《神相水镜集》上册卷一·《论眉》·扫描第49页（上海文明书局印行本）\n《神相水镜集》上册卷一·《三停者》·扫描第40页（上海文明书局印行本）\nhttps://www.titech.ac.jp/english/news/2015/032130\nhttps://www.nintendo.co.jp/ir/pdf/2015/150713e.pdf\nhttps://iwataasks.nintendo.com/interviews/wii/wii_remote/0/1/\n画像来源：维基共享资源 Satoru Iwata GDC 2011 (cropped).jpg（Official GDC，CC BY 2.0）。原作拍摄于2011年游戏开发者大会，照片已裁剪、缩放。原图：https://commons.wikimedia.org/wiki/File:Satoru_Iwata_GDC_2011_(cropped).jpg 许可：https://creativecommons.org/licenses/by/2.0/\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "岩田聪",
+    "任天堂",
+    "游戏开发",
+    "肖像观察"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.7551020408163265,
+      "life": 0.24489795918367346
+    },
+    "audio_share": {
+      "portrait": 0.7573413501709895,
+      "life": 0.2426586498290105
+    }
+  },
+  "day_locked": true,
+  "ai_generated": true
+}

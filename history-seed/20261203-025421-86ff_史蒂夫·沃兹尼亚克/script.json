@@ -1,0 +1,148 @@
+{
+  "topic": "史蒂夫·沃兹尼亚克",
+  "title": "一张笑脸，眼睛和嘴角谁先笑？",
+  "cover_text": "史蒂夫·沃兹尼亚克",
+  "scenes": [
+    {
+      "image_prompt": "",
+      "lines": [
+        "看沃兹尼亚克的嘴角。你要是用手遮住上半张脸，光看这排牙，就知道他笑得有多开。",
+        "最亮的是中间的几颗上牙，往两边走，露出来的白色越来越窄，最后消失在嘴角的暗处。",
+        "我特别喜欢左边这一小截，就是画面上靠你左手的这边。白牙已经看不清了，嘴角那条细线还在往上走。",
+        "再把视线放宽一点。上唇有一圈浅色的小胡子，下唇却露出一段粉色。牙、嘴唇、胡子贴得这么近，笑的轮廓还是很清楚。",
+        "所以我看这张照片，先注意到的甚至不是整张脸，而是这道弧。"
+      ],
+      "section": "portrait",
+      "feature": "嘴角与露齿的弧线",
+      "classic_source": ""
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "可把牙遮住，再往上看，你觉得笑意还在不在？我觉得还在，尤其是画面左边那只眼睛。",
+        "脸颊抬得高，下眼皮也跟着往上，眼睛就只剩窄窄的一道。眼尾还有两道很细的纹路，顺着脸颊的方向往外散。",
+        "这里有个特别好玩的对照：嘴巴越笑越开，眼睛反倒越笑越窄。把这两处连起来看，这个表情一下就鲜活了。",
+        "你再看眼睛下面那块脸颊，正面有一小块反光，靠耳朵的一侧颜色深一些。明暗交界的位置，恰好把脸颊往上鼓起来的弧度托了出来。"
+      ],
+      "section": "portrait",
+      "feature": "眼下的弧线与面颊",
+      "classic_source": ""
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "再往上一点，两道眉毛也不太一样。画面左边这道颜色匀些，右边那道夹着好几根白眉毛，一碰上光，就显得特别亮。",
+        "要是在《麻衣相法》的十二宫分之图上找，两道眉头中间这一小块，图上标的是命宫。你可以把它当成一个位置来找。",
+        "回到照片上，这一块皮肤是露出来的。下面两只眼睛笑得眯起来，上面两道眉毛倒还分得挺开。",
+        "我觉得这给整张笑脸留了点余地：眼尾和嘴角都挤出了线条，眉心这儿却敞亮。照片看久了，目光会在这个地方歇一下。"
+      ],
+      "section": "portrait",
+      "feature": "眉梢与眉间的空隙",
+      "classic_source": "《麻衣相法》上册扫描页5《十二宫分之图》"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "最后看下巴。要找下巴的边，别从嘴唇往下数，直接从黑衬衫往上看，最容易。",
+        "黑衣领上面是一圈灰白的胡子，中间长一些，两侧短一些，远看连成了一个圆弧。走近看，边上又全是一根一根散出来的毛。",
+        "同样是白色，牙齿是亮而整齐的一小排，胡子却是松松的一大片。我的目光从嘴角绕出去，顺着胡子兜了一圈，",
+        "最后还是回到了他的笑上。"
+      ],
+      "section": "portrait",
+      "feature": "下颌的胡须轮廓",
+      "classic_source": ""
+    },
+    {
+      "section": "identity",
+      "image_prompt": "",
+      "lines": [
+        "史蒂夫·沃兹尼亚克（1950年—至今）。"
+      ]
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "一九七六年，他把自己设计的一台电脑带到加州的家酿计算机俱乐部，给一群同样爱摆弄电路的人看。这就是后来大家说的苹果一号。",
+        "它的主体是一块电路板，键盘和显示器得另外接上。现在看着简单，当时却已经能让爱好者在家里用键盘和电脑打交道。"
+      ],
+      "section": "life",
+      "source_url": "https://computerhistory.org/profile/steve-wozniak/"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "他和乔布斯接到过一笔很具体的订单。当地一家商店要五十块板子，而且要装好的。俱乐部里给同好看的东西，就这样上了商店的货架。"
+      ],
+      "section": "life",
+      "source_url": "https://computerhistory.org/profile/steve-wozniak/"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "跟一号机配电源、找机壳的用法相比，二号机一下子好认多了。",
+        "一九七七年，沃兹尼亚克推出苹果二号。这一回，键盘装进了机壳，屏幕还能显示彩色图形。一年之间，两台机器摆在桌上，",
+        "已经是完全不同的模样。"
+      ],
+      "section": "life",
+      "source_url": "https://www.invent.org/inductees/steve-wozniak"
+    }
+  ],
+  "desc": "史蒂夫·沃兹尼亚克（1950年—至今）。沃兹尼亚克笑起来，嘴角扬得高，眼睛反倒收窄了。顺着眉毛和胡子的几条线看完这张肖像，再回到他做的头两台苹果电脑。",
+  "tags": [
+    "沃兹尼亚克",
+    "苹果电脑",
+    "计算机史",
+    "摄影",
+    "面相"
+  ],
+  "portrait_prompt": "",
+  "copy_rule": "portrait_first_v1",
+  "research": {
+    "display_name": "史蒂夫·沃兹尼亚克",
+    "name": "史蒂夫·沃兹尼亚克",
+    "lifespan": "1950年—至今",
+    "status": "living",
+    "mode": "manual_primary_sources",
+    "as_of": "2026-12-03",
+    "wiki": {
+      "qid": "Q483382",
+      "names": [
+        "史蒂夫·沃兹尼亚克",
+        "Steve Wozniak"
+      ],
+      "url": "https://www.wikidata.org/wiki/Q483382"
+    },
+    "facts": [
+      {
+        "claim": "一九七六年，他把自己设计的一台电脑带到加州的家酿计算机俱乐部，给一群同样爱摆弄电路的人看。这就是后来大家说的苹果一号。 它的主体是一块电路板，键盘和显示器得另外接上。现在看着简单，当时却已经能让爱好者在家里用键盘和电脑打交道。",
+        "url": "https://computerhistory.org/profile/steve-wozniak/",
+        "subject": "史蒂夫·沃兹尼亚克"
+      },
+      {
+        "claim": "他和乔布斯接到过一笔很具体的订单。当地一家商店要五十块板子，而且要装好的。俱乐部里给同好看的东西，就这样上了商店的货架。",
+        "url": "https://computerhistory.org/profile/steve-wozniak/",
+        "subject": "史蒂夫·沃兹尼亚克"
+      },
+      {
+        "claim": "跟一号机配电源、找机壳的用法相比，二号机一下子好认多了。 一九七七年，沃兹尼亚克推出苹果二号。这一回，键盘装进了机壳，屏幕还能显示彩色图形。一年之间，两台机器摆在桌上，已经是完全不同的模样。",
+        "url": "https://www.invent.org/inductees/steve-wozniak",
+        "subject": "史蒂夫·沃兹尼亚克"
+      }
+    ],
+    "sources": [
+      "https://computerhistory.org/profile/steve-wozniak/",
+      "https://www.invent.org/inductees/steve-wozniak",
+      "https://woz.org/about/"
+    ]
+  },
+  "portrait_asset": "selected-photo",
+  "portrait_source": {
+    "file": "portrait_source_a861fb462ee2adfb78472caee75dbaebc64f0ac2d59807f304531ec740082cbd.jpg",
+    "sha256": "a861fb462ee2adfb78472caee75dbaebc64f0ac2d59807f304531ec740082cbd",
+    "credit": "画像来源：维基共享资源 Steve Wozniak by Gage Skidmore.jpg（Gage Skidmore，CC BY-SA 3.0）。原图及摄影署名：https://commons.wikimedia.org/wiki/File:Steve_Wozniak_by_Gage_Skidmore.jpg\n照片经裁剪与缩放，处理后的照片同样按 CC BY-SA 3.0 提供：https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "fact_review": {
+    "status": "passed",
+    "method": "人工逐段对照所选实照、相书图页和机构原始资料，独立核查事实和画面归属。"
+  }
+}

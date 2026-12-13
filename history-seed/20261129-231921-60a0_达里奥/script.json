@@ -1,0 +1,140 @@
+{
+  "topic": "瑞·达利欧",
+  "title": "瑞·达利欧：从高尔夫球童到桥水创始人",
+  "cover_text": "瑞·达利欧",
+  "scenes": [
+    {
+      "image_prompt": "",
+      "lines": [
+        "瑞·达利欧（1949年—至今）。",
+        "美国投资人，桥水创始人。",
+        "1975年，他在纽约创办桥水。",
+        "地点就是他自己的两居室公寓。",
+        "照片中，他灰白的头发梳向一侧。",
+        "额面较开阔，几道横纹清晰。",
+        "传统相学称发际至眉线为上停。",
+        "旧说上停开阔，主早年运势顺遂。",
+        "他的鼻尖圆润，鼻翼旁可见向下的纹路。",
+        "传统相学称鼻尖为准头。",
+        "准头圆润，旧说有聚财之象。",
+        "传统相学称鼻翼旁的这两道纹路为法令。",
+        "法令分明，旧说主威仪。",
+        "据桥水官网，他十二岁时当过高尔夫球童。",
+        "他用攒下的收入买了第一只股票：东北航空。",
+        "1973年，他获哈佛商学院工商管理硕士学位。",
+        "2017年，他出版《原则：生活和工作》。",
+        "书中分享了他用于生活和管理桥水的原则。",
+        "他与儿子马克共同创办非营利项目OceanX。",
+        "项目通过科学探索和影像向公众介绍海洋。",
+        "2026年5月13日，他回到母校长岛大学。",
+        "他在百年校庆之际的毕业典礼上发表主旨演讲。"
+      ]
+    }
+  ],
+  "desc": "瑞·达利欧（1949年—至今）。美国投资人，曾用当球童攒下的钱买入东北航空股票。1975年，他在纽约的两居室公寓里创办桥水。照片中，他的额纹清晰，鼻尖圆润。传统相学称鼻尖为准头，称鼻翼旁的下行纹路为法令。2017年，他出版《原则：生活和工作》。",
+  "tags": [
+    "瑞·达利欧",
+    "桥水",
+    "传统相学",
+    "人物传记",
+    "投资史",
+    "一日一面相"
+  ],
+  "portrait_prompt": "Paint an older, clean-shaven man with an oval face, a rounded chin, and a broad forehead with visible horizontal lines. His gray-brown brows are gently arched, and his slightly hooded eyes glance toward the viewer’s right. His nose has a fairly straight bridge and a rounded tip. His fine silver-gray hair is side-parted and swept away from most of his forehead. He is bareheaded, wearing a light blue open-collar shirt under a dark knit cardigan. Red-templed glasses hang from his shirt opening, and a small flesh-colored headset microphone sits by his cheek.",
+  "fact_review": {
+    "status": "passed",
+    "revised": false
+  },
+  "copy_rule": "direct_narration_v1",
+  "research": {
+    "as_of": "2026-11-29",
+    "mode": "web_search",
+    "name": "瑞·达利欧",
+    "display_name": "瑞·达利欧",
+    "name_source": "https://www.bridgewater.cn/culture",
+    "identity_check": {
+      "input": "达里奥",
+      "qid": "Q7297378",
+      "reason": "同一人物条目"
+    },
+    "lifespan": "1949年—至今",
+    "status": "living",
+    "facts": [
+      {
+        "subject": "Ray Dalio",
+        "claim": "据桥水官网传记，达利欧12岁时在当地高尔夫球场当球童，用攒下的收入买了人生第一只股票：东北航空。",
+        "url": "https://www.bridgewater.com/our-founder"
+      },
+      {
+        "subject": "Ray Dalio",
+        "claim": "1973年，达利欧获得哈佛商学院工商管理硕士学位；2021年，他获该校校友成就奖。",
+        "url": "https://www.hbs.edu/news/releases/achievement-award-21"
+      },
+      {
+        "subject": "Ray Dalio",
+        "claim": "1975年，达利欧在自己位于纽约市的两居室公寓里创办了桥水。",
+        "url": "https://www.bridgewater.com/our-founder"
+      },
+      {
+        "subject": "Ray Dalio",
+        "claim": "2017年，达利欧出版《原则：生活和工作》（Principles: Life & Work），分享他在生活和管理桥水时采用的原则。",
+        "url": "https://news.harvard.edu/gazette/story/2018/02/ray-dalio-explains-unorthodox-principles-behind-his-investment-firm/"
+      },
+      {
+        "subject": "Ray Dalio",
+        "claim": "达利欧与儿子马克共同创办了非营利海洋探索项目 OceanX，借助科学探索和影像报道向公众介绍海洋。",
+        "url": "https://oceanx.org/about/"
+      },
+      {
+        "subject": "Ray Dalio",
+        "claim": "2026年5月13日，达利欧回到母校长岛大学，在该校百年校庆之际举行的毕业典礼上发表主旨演讲。",
+        "url": "https://www.prnewswire.com/news-releases/long-island-university-honors-alumnus-ray-dalio-71-at-centennial-commencement-graduates-receive-scholarship-to-learn-transcendental-meditation-technique-302769770.html"
+      }
+    ],
+    "sources": [
+      "https://www.bridgewater.cn/culture",
+      "https://www.alumni.hbs.edu/Documents/Awards/2021_AAA_Booklet.pdf",
+      "https://www.sourcery.vc/p/breaking-ray-dalio?action=share",
+      "https://www.bridgewater.com/our-founder",
+      "https://www.hbs.edu/news/releases/achievement-award-21",
+      "https://news.harvard.edu/gazette/story/2018/02/ray-dalio-explains-unorthodox-principles-behind-his-investment-firm/",
+      "https://oceanx.org/about/",
+      "https://www.prnewswire.com/news-releases/long-island-university-honors-alumnus-ray-dalio-71-at-centennial-commencement-graduates-receive-scholarship-to-learn-transcendental-meditation-technique-302769770.html",
+      "https://en.wikipedia.org/wiki/Ray_Dalio",
+      "https://www.wikidata.org/wiki/Q7297378"
+    ],
+    "birth_source": "https://www.alumni.hbs.edu/Documents/Awards/2021_AAA_Booklet.pdf",
+    "status_source": "https://www.sourcery.vc/p/breaking-ray-dalio?action=share",
+    "wiki": {
+      "qid": "Q7297378",
+      "title": "Ray Dalio",
+      "names": [
+        "Ray Dalio",
+        "雷·达里奧",
+        "雷·達利奧",
+        "Raymond Dalio",
+        "Raymond Thomas Dalio",
+        "瑞·達利奧",
+        "瑞·达利欧"
+      ],
+      "descriptions": [
+        "American billionaire hedge fund manager",
+        "美國商人"
+      ],
+      "name": "雷·达里奧",
+      "birth": "1949",
+      "death": "",
+      "status": "living",
+      "url": "https://en.wikipedia.org/wiki/Ray_Dalio",
+      "extract": "Raymond Thomas Dalio (born August 8, 1949) is an American billionaire investor and founder of Bridgewater Associates, one of the world's largest hedge funds.\nDalio is the author of the 2017 book, Principles: Life & Work, about corporate management and investment philosophy and The Changing World Order on why nations succeed and fail. As of June 2026, he has a net worth of $21.5 billion, and ranks 126th on the Bloomberg Billionaire Index.\n\n\n== Early life and education ==\nDalio was born in the Jackson Heights neighborhood of New York City's Queens Borough. He is the son of the Italian-American parents, jazz musician Marino Dallolio (1911–2002), and Ann, a homemaker.  When he was 8, his family moved from Jackson Heights to Manhasset in Nassau County, Long Island, New York.\nHe attended Herricks High School. He then received a bachelor's degree in finance from C.W. Post College of Long Island University. After graduating from C.W. Post College, Dalio worked as a clerk on the New York Stock Exchange.\nHe received an MBA from Harvard Business School in 1973.\n\n\n== Investment career ==\nDuring his time at Harvard, Dalio and his friends created the company that later became Bridgewater Associates....",
+      "entity_url": "https://www.wikidata.org/wiki/Q7297378"
+    },
+    "ambiguous": false
+  },
+  "portrait_asset": "Q7297378",
+  "portrait_source": {
+    "file": "portrait_source_4ef424b250f875cee1dfb692d114d81d07da7e355136716785cfffbecb11ce5b.jpg",
+    "sha256": "4ef424b250f875cee1dfb692d114d81d07da7e355136716785cfffbecb11ce5b",
+    "credit": "画像来源：维基共享资源 Web Summit 2018 - Forum - Day 2, November 7 HM1 7481 (44858045925).jpg（Web Summit，CC BY 2.0）"
+  }
+}

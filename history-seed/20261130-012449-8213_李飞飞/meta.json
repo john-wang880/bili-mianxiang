@@ -1,0 +1,23 @@
+{
+  "day": 3,
+  "day_in_video": false,
+  "topic": "李飞飞",
+  "pool_topic": "李飞飞",
+  "headline": "李飞飞用ImageNet为视觉识别建立基准",
+  "title": "3.一日一面相：李飞飞",
+  "desc": "李飞飞（1976年—至今）。斯坦福大学的计算机视觉研究者。她发起了图像数据库ImageNet。团队借用英语词库组织图片，用众包核验标签。她参与创办识别挑战赛，让各队的成绩可以直接比较。模型学到的特征还被用于场景识别和鸟类细分类。\n本视频由AI辅助创作。\n画像来源：维基共享资源 Fei-Fei Li at AI for Good 2017.jpg（ITU Pictures，CC BY 2.0）\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "李飞飞",
+    "ImageNet",
+    "计算机视觉",
+    "图像标注"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg"
+}

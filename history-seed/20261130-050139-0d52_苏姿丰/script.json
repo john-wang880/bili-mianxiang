@@ -1,0 +1,171 @@
+{
+  "topic": "苏姿丰",
+  "title": "苏姿丰和AMD为什么把芯片拆开做",
+  "cover_text": "苏姿丰",
+  "scenes": [
+    {
+      "image_prompt": "",
+      "lines": [
+        "苏姿丰（1969年—至今）。",
+        "2019年国际消费电子展上，苏姿丰演示了还没上市的第三代锐龙桌面处理器。",
+        "里面承担运算的核心用上了七纳米工艺。",
+        "可要看懂这款处理器特别在哪儿，得往回讲几年，看看她和AMD的工程师当初是怎么选的。",
+        "先看这张照片。",
+        "她戴着眼镜，短发向后梳，额头的轮廓露得很清楚。",
+        "顺着眉毛往上看到发际线，这一段就是相书里说的上停。",
+        "她的额头从中间向两侧舒展，老相法把这看作遇事有主见的一种相。",
+        "苏姿丰做芯片，是从工艺做起的。",
+        "1994年，她在麻省理工学院拿到博士学位，先去了德州仪器，后来在IBM做器件物理研究。",
+        "那时候团队要解决一个很实在的难题：芯片里打算用铜来连线，可在制造过程中，",
+        "铜杂质一旦跑到不该去的地方，就会污染器件。",
+        "怎样把这些杂质挡住，是她和同事做过的工作。",
+        "1998年，IBM推出了这项铜连线技术。",
+        "到了2012年，她加入AMD，开始负责公司的产品业务。",
+        "两年后，她接任首席执行官。",
+        "2014到2015年前后，她和AMD的资深技术专家讨论过另一个问题：",
+        "处理器的电路是放在一块芯片上，还是拆开来做？",
+        "拆开有个好处。",
+        "每一块的面积小些，做出合格品就容易些。",
+        "挑出做好的小芯片，再把它们封装在一起，成本也有机会降下来。",
+        "麻烦在于，原来在一块芯片里传的数据，现在要从一块传到另一块，中间这段路得足够快。",
+        "写软件的人也不能因为下面的芯片拆开了，就得把程序全换一种写法。",
+        "苏姿丰后来谈起这次取舍时说，团队决定往小芯片这条路上走。",
+        "这个决定在桌面电脑上看得特别清楚。",
+        "2017年，第一批锐龙7用了Zen架构，三款都是八个核心。",
+        "等到2019年，AMD把Zen 2的核心放在小芯片上，做出了第三代桌面锐龙。",
+        "同年，苏姿丰在台北国际电脑展上公布了第三代桌面锐龙的产品阵容，",
+        "其中的锐龙9 3900X有十二个核心。",
+        "7月7日，这款处理器上市，建议售价是499美元。"
+      ]
+    }
+  ],
+  "desc": "苏姿丰（1969年—至今）。在IBM，她做过铜连线工艺；在AMD，她和工程师要决定一颗处理器究竟该放在几块芯片上。第三代桌面锐龙里，就能看到这次选择的结果。",
+  "tags": [
+    "苏姿丰",
+    "AMD",
+    "锐龙",
+    "Zen架构",
+    "小芯片",
+    "半导体"
+  ],
+  "portrait_prompt": "",
+  "research": {
+    "as_of": "2026-11-30",
+    "mode": "web_search",
+    "name": "苏姿丰",
+    "display_name": null,
+    "name_source": null,
+    "identity_check": {
+      "input": "苏姿丰",
+      "qid": "Q18207172",
+      "reason": "同一人物条目"
+    },
+    "lifespan": "1969年—至今",
+    "status": "living",
+    "facts": [
+      {
+        "subject": "苏姿丰",
+        "claim": "苏姿丰在麻省理工学院取得电机工程博士学位。",
+        "url": "https://nthu-en.site.nthu.edu.tw/p/406-1003-250323.php"
+      },
+      {
+        "subject": "苏姿丰",
+        "claim": "苏姿丰先在德州仪器的半导体工艺与器件中心任技术人员，随后在IBM从事工程和管理工作，曾任半导体研发中心副总裁。",
+        "url": "https://www.amd.com/en/corporate/leadership/lisa-su.html"
+      },
+      {
+        "subject": "苏姿丰",
+        "claim": "2012年1月，苏姿丰加入AMD，担任高级副总裁兼全球业务部门总经理，负责AMD产品和解决方案的业务执行。",
+        "url": "https://www.amd.com/en/corporate/leadership/lisa-su.html"
+      },
+      {
+        "subject": "苏姿丰",
+        "claim": "2014年10月8日，AMD任命时任首席运营官苏姿丰为总裁兼首席执行官，接替罗里·里德。",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_b5553b658575f88a30a1bded4275de6a/amd/news/2014-10-08_AMD_Appoints_Dr_Lisa_Su_as_President_and_Chief_568.pdf"
+      },
+      {
+        "subject": "苏姿丰",
+        "claim": "苏姿丰在2025年的访谈中回忆，她曾与AMD资深技术专家共同讨论是否把小芯片（chiplet）设计作为公司产品路线的重点，最终团队决定采用这一方案。",
+        "url": "https://www.possible.fm/podcasts/lisa/"
+      },
+      {
+        "subject": "苏姿丰",
+        "claim": "苏姿丰在微软播客中把这项决定追溯到2014至2015年前后。她解释，当时团队看重较小芯片的良率和成本优势，同时必须解决芯片之间的互连问题，并尽量减少对软件编程的影响。",
+        "url": "https://www.youtube.com/watch?v=gd65Ok379ZI"
+      },
+      {
+        "subject": "苏姿丰",
+        "claim": "2017年3月2日，在苏姿丰担任首席执行官期间，AMD推出首批三款基于Zen架构的锐龙7桌面处理器，均为8核16线程。",
+        "url": "https://ir.amd.com/news-events/press-releases/detail/753/amd-ryzentm-7-desktop-processors-featuring-record-breaking-overclocking-performance-available-worldwide-today"
+      },
+      {
+        "subject": "苏姿丰",
+        "claim": "2019年国际消费电子展上，苏姿丰首次公开演示了即将推出的第三代锐龙桌面处理器；这代产品的CPU核心采用7纳米工艺。",
+        "url": "https://ir.amd.com/news-events/press-releases/detail/872/amd-president-and-ceo-dr-lisa-su-reveals-coming-high-performance-computing-inflection-point-in-ces-2019-keynote"
+      },
+      {
+        "subject": "苏姿丰",
+        "claim": "2019年台北国际电脑展上，苏姿丰公布了采用Zen 2架构和小芯片设计的第三代锐龙桌面处理器阵容，其中包括12核24线程的锐龙9 3900X。",
+        "url": "https://ir.amd.com/news-events/press-releases/detail/892/amd-announces-next-generation-leadership-products-at-computex-2019-keynote"
+      },
+      {
+        "subject": "苏姿丰",
+        "claim": "2019年7月7日，在苏姿丰任内，AMD宣布第三代锐龙桌面处理器在全球上市，锐龙9 3900X的建议零售价为499美元。",
+        "url": "https://ir.amd.com/news-events/press-releases/detail/899/amd-unleashes-ultimate-pc-gaming-platform-with-worldwide-availability-of-amd-radeon-rx-5700-series-graphics-cards-and-amd-ryzen-3000-series-desktop-processors"
+      }
+    ],
+    "sources": [
+      "https://nthu-en.site.nthu.edu.tw/p/406-1003-250323.php",
+      "https://d1io3yog0oux5.cloudfront.net/_c6535fc3a678e68d3bb60c4bb4dc902e/amd/db/841/9247/webcast_transcript/AMD_Q3_2026_Earnings_Call.pdf",
+      "https://www.amd.com/en/corporate/leadership/lisa-su.html",
+      "https://d1io3yog0oux5.cloudfront.net/_b5553b658575f88a30a1bded4275de6a/amd/news/2014-10-08_AMD_Appoints_Dr_Lisa_Su_as_President_and_Chief_568.pdf",
+      "https://www.possible.fm/podcasts/lisa/",
+      "https://www.youtube.com/watch?v=gd65Ok379ZI",
+      "https://ir.amd.com/news-events/press-releases/detail/753/amd-ryzentm-7-desktop-processors-featuring-record-breaking-overclocking-performance-available-worldwide-today",
+      "https://ir.amd.com/news-events/press-releases/detail/872/amd-president-and-ceo-dr-lisa-su-reveals-coming-high-performance-computing-inflection-point-in-ces-2019-keynote",
+      "https://ir.amd.com/news-events/press-releases/detail/892/amd-announces-next-generation-leadership-products-at-computex-2019-keynote",
+      "https://ir.amd.com/news-events/press-releases/detail/899/amd-unleashes-ultimate-pc-gaming-platform-with-worldwide-availability-of-amd-radeon-rx-5700-series-graphics-cards-and-amd-ryzen-3000-series-desktop-processors",
+      "https://zh.wikipedia.org/wiki/%E8%98%87%E5%A7%BF%E4%B8%B0",
+      "https://www.wikidata.org/wiki/Q18207172"
+    ],
+    "birth_source": "https://nthu-en.site.nthu.edu.tw/p/406-1003-250323.php",
+    "status_source": "https://d1io3yog0oux5.cloudfront.net/_c6535fc3a678e68d3bb60c4bb4dc902e/amd/db/841/9247/webcast_transcript/AMD_Q3_2026_Earnings_Call.pdf",
+    "wiki": {
+      "qid": "Q18207172",
+      "title": "蘇姿丰",
+      "names": [
+        "蘇姿丰",
+        "Lisa Su",
+        "苏姿丰",
+        "Lisa T. Su",
+        "Lisa Tzwu-Fang Su",
+        "Dr. Lisa Su"
+      ],
+      "descriptions": [
+        "American business executive and electrical engineer",
+        "臺灣裔美國人企業家",
+        "臺裔美國人企業家",
+        "台裔美国人企业家"
+      ],
+      "name": "苏姿丰",
+      "birth": "1969",
+      "death": "",
+      "status": "living",
+      "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E5%A7%BF%E4%B8%B0",
+      "extract": "蘇姿丰（英語：Lisa Tzwu-Fang Su，1969年11月7日—）是出生於臺灣臺南的美國電機工程專家和企業家，現任超威半導體公司（AMD）的董事長和執行長。她同時擔任美國半導體行業協會董事，以及電機電子工程師學會的會員。\n她曾於德州儀器、IBM、飛思卡爾等擔任工程和管理職位。 她在擔任IBM半導體研發中心（英語：Semiconductor Research and Development Center）副總裁期間參與研發出SOI、更有效率的半導體晶片等技術。 她也曾擔任思科系統的董事。\n\n\n== 早年經歷 ==\n蘇姿丰的父系家族屬於住在臺南的蘇姓閩南裔臺灣人。 她在3歲時隨父親蘇春槐和母親羅淑雅移民美國。 蘇春槐是一位統計學專家、現任民主進步黨美國東部黨部主任委員以及中華民國總統府資政。羅淑雅是一位會計師及企業家。\n她自小與兄弟被家人鼓勵學習數學與科學。在10歲時開始拆解和整修遙控車等機器，在就讀初級中學時獲得一臺Apple II電腦。1986年她从布朗克斯科學高中畢業。\n1986年秋季，她入學麻省理工學院，並選擇主修電機工程學。 她在1991年於麻省理工學院取得碩士學位。她自1990年起在麻省理工學院就讀於博士班，並在Dimitri Antoniadis指導下進行研究。 她在當時即率先投入於研究SOI等技術。 她後來於1994年取得電機工程學博士學位。\n\n\n== 生涯 ==\n\n\n=== 1994年至1999年：德州仪器和IBM研发 ===\n1994年6月，蘇姿丰成为德州仪器技术人员，她在公司的半导体工艺与器件中心（SPDC）工作，直至1995年2月。在那个月，IBM聘请蘇姿丰作为一名专攻器件物理的研究人员，并被任命为IBM半导体研发中心的副总裁。\n在IBM的任职期间，蘇姿丰在开发使铜连接与半导体芯片协同工作的“配方”上发挥了“关键作用”，解决了在生产过程中防止铜杂质污染器件的问题。她与IBM的各种设计团队合作，解决了设备细节的问题，蘇姿丰解释道：“我的专业不是铜，但我迁移到问题所在的地方。”铜技术于1998年推出，带来了新的行业标准和比传统版本快高达20%的芯片。\n\n\n=== 2000年至2007年：IBM新兴产品部 ===\n在2000年，蘇姿丰被任命为IBM行政總裁Lou Gerstner的技术助手，担任了一年的工作任务。随后，她承担了新兴项目总监的角色，表示“我基本上是自己的总监 - 组里没有其他人”。作为IBM新兴产品部的负责人和创始人，蘇姿丰领导了一家初创公司 ，并很快聘请了10名员工，专注于生物芯片和“低功耗和宽带半导体”。他们的第一个产品是一款微处理器，改善了手机和其他手持设备的电池寿命。《麻省理工科技評論》在2001年将她列为“35岁以下的顶尖创新者”，部分原因是她在新兴产品方面的工作。\n通过她的部门，蘇姿丰代表IBM与索尼和Toshiba（東芝） 合作创建下一代芯片…",
+      "entity_url": "https://www.wikidata.org/wiki/Q18207172"
+    },
+    "ambiguous": false
+  },
+  "portrait_asset": "Q18207172",
+  "portrait_source": {
+    "file": "portrait_source_d2460e683d5286c5dbfb0d3784341232045270189b5d6c83f3ae81acb6b0cee9.jpg",
+    "sha256": "d2460e683d5286c5dbfb0d3784341232045270189b5d6c83f3ae81acb6b0cee9",
+    "credit": "画像来源：维基共享资源 SXSW-2024-alih-OB7A0861-Lisa Su.jpg（Fuzheado，CC BY 4.0）"
+  },
+  "copy_rule": "spoken_zh_v2",
+  "fact_review": {
+    "status": "passed",
+    "revised": true
+  }
+}

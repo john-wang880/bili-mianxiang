@@ -1,0 +1,162 @@
+{
+  "topic": "格蕾丝·霍珀",
+  "title": "霍珀怎样用磁带里的程序处理商业数据",
+  "cover_text": "格蕾丝·霍珀",
+  "scenes": [
+    {
+      "image_prompt": "",
+      "lines": [
+        "格蕾丝·霍珀（1906年—1992年）。",
+        "照片里，眼镜中间露出鼻梁的起点，老相书把两眼之间这个位置叫作山根。",
+        "编程序时，要用一段现成的小程序，写下它的编号，计算机就会到磁带上去找。",
+        "1952年，霍珀为 UNIVAC I 做成的 A-0 系统，就是这么用的。",
+        "磁带上的子程序是她事先收集起来的，存进去之前，她给每一段都编了号。",
+        "霍珀在1968年的一次口述访谈里回忆，在哈佛工作时，大家已经会互相借用子程序。",
+        "哪一段程序能反复用，具体怎么用，都记在本子里。",
+        "碰上用得着的，翻到那一段，还得把指令一行一行抄进自己的程序。",
+        "到了 UNIVAC，霍珀能自己安排机器怎么读入、怎么输出，这才有办法让机器从磁带上直接把子程序调进来。",
+        "霍珀在 UNIVAC 带着同事做自动编程，在 A-0 的基础上又做了 B-0。",
+        "这一次，程序员可以用接近英语的指令，写清楚库存一类的商业数据该怎么处理。",
+        "1957年4月1日，霍珀给 IBM 做程序设计研究的罗伯特·贝默写了封信。",
+        "销售部门已经把 B-0 改叫 FLOW-MATIC，可霍珀手头还没有手册。",
+        "她就寄去库存处理的流程图和伪代码，另外还有一份报告，讲怎么把三路数据合在一起。",
+        "合并的那份报告里，连文件怎么设计、最后的程序怎么写，也都附上了。",
+        "第一次培训课用的讲义，她也一并寄了过去。",
+        "信里说，他们一直在用这套系统，正着手再添十一个生成代码的模块，也在想办法让程序跑得快一点。",
+        "霍珀在1957年的一份报告里举了个库存例子，程序员可以这么写：比较现有库存和库存限额，超了就转到第十九步，",
+        "没超就转到第十三步。",
+        "这是程序要做的操作，至于库存和限额这两项数据在文件里怎么记，要另外写一份说明。",
+        "编译系统读到这条比较指令，就从磁带库里调出一段专门为比较操作生成代码的程序。",
+        "这段程序照着那两项数据的说明生成机器指令，等编好的程序跑起来，机器才真正去比较库存和限额。",
+        "操作和数据说明分开写，业务条件有了变化，改动其中一部分，不用把另一部分重写。",
+        "改完再编译一遍，就能生成新的机器指令。",
+        "同一份报告还记了一次工资试算。",
+        "两名写 FLOW-MATIC 程序的人，拿到薪资规则、工资登记表和空白的工资支票。",
+        "他们先画流程图，把每一步要做的事写成伪代码，再编译程序，拿样本试跑。",
+        "从动手画图到试跑，一共用了两周。",
+        "样本里四千个人，每个人该拿多少实发工资，程序都算对了。"
+      ]
+    }
+  ],
+  "desc": "格蕾丝·霍珀（1906年—1992年）。1952年，霍珀把可以复用的小程序编上号，存进磁带。后来，她和同事开发了 FLOW-MATIC，让程序员用接近英语的指令处理商业数据。从一条比较库存的指令，到四千人的工资试算，磁带里的程序又派上了用场。",
+  "tags": [
+    "格蕾丝·霍珀",
+    "一日一面相",
+    "计算机史",
+    "编译器",
+    "UNIVAC",
+    "FLOW-MATIC",
+    "磁带"
+  ],
+  "portrait_prompt": "Paint an elderly woman around eighty with a long, angular face, pronounced cheekbones, deep-set eyes behind thin rounded rectangular glasses, fine gray eyebrows, and a prominent nose with a straight bridge and rounded tip. She has no facial hair, and her silver-gray hair is brushed back at the temples. She wears a late twentieth-century U.S. Navy officer's dark service dress jacket with gold buttons and sleeve braid, a white shirt, a black neck tab, and a rack of service ribbons. Her white-topped naval combination cap has a black visor with gold embroidery and an officer's insignia.",
+  "fact_review": {
+    "status": "passed",
+    "revised": false
+  },
+  "copy_rule": "spoken_zh_v4",
+  "research": {
+    "as_of": "2026-12-03",
+    "mode": "web_search",
+    "name": "格蕾丝·霍珀",
+    "display_name": "格蕾丝·霍珀",
+    "name_source": "https://president.yale.edu/biography-grace-murray-hopper",
+    "identity_check": {
+      "input": "格蕾丝·霍珀",
+      "qid": "Q11641",
+      "reason": "同一人物条目"
+    },
+    "lifespan": "1906年—1992年",
+    "status": "deceased",
+    "facts": [
+      {
+        "subject": "格蕾丝·霍珀",
+        "claim": "1952年，格蕾丝·霍珀完成了用于 UNIVAC I 的 A-0 系统。她把收集来的小程序存到磁带上，分别编上号码。编程的人写下所需的编号，计算机就能从磁带上找出相应的子程序，不必再把整段指令抄一遍。",
+        "url": "https://news.yale.edu/2015/12/09/happy-109th-birthday-yale-alumna-grace-hopper-pioneer-computer-science"
+      },
+      {
+        "subject": "格蕾丝·霍珀",
+        "claim": "格蕾丝·霍珀在1968年的口述访谈中回忆，在哈佛工作时，大家把能复用的子程序连同说明记在本子里，彼此借用，但用的时候仍得抄写。到了 UNIVAC，她能自己控制输入和输出，才可以把子程序存到磁带上，直接调回程序里。",
+        "url": "https://mads.si.edu/mads/id/NMAH-AC0196_hopp681100#page=1"
+      },
+      {
+        "subject": "格蕾丝·霍珀",
+        "claim": "在 UNIVAC 部门负责自动程序设计开发时，格蕾丝·霍珀和团队在 A-0 工作的基础上开发了 B-0，也就是后来的 FLOW-MATIC，用接近英语的指令处理商业数据。",
+        "url": "https://archive.computerhistory.org/resources/text/Oral_History/Hopper_Grace/102702026.05.01.pdf#page=10"
+      },
+      {
+        "subject": "格蕾丝·霍珀",
+        "claim": "1957年4月1日，格蕾丝·霍珀写信给 IBM 程序设计研究部门的罗伯特·W·贝默。销售部门已把 B-0 改称 FLOW-MATIC，但她手头还没有手册，就寄去一份库存处理的流程图和伪代码、一份附有文件设计和最终程序的三路合并报告，以及首次培训课的讲义。她还说，团队已在持续使用这套系统，正着手增加11个代码生成模块并缩短运行时间。",
+        "url": "https://archive.computerhistory.org/resources/access/text/2019/02/102785427-05-01-acc.pdf#page=151"
+      },
+      {
+        "subject": "格蕾丝·霍珀",
+        "claim": "格蕾丝·霍珀在1957年的报告里用库存举例：一条指令可以写成比较现有库存与库存限额，超过就转到第19步，否则转到第13步。编译系统从磁带库里找出负责比较的代码生成模块，再根据两个字段的说明生成机器指令。",
+        "url": "https://bitsavers.trailing-edge.com/magazines/Computers_And_Automation/195802.pdf#page=14"
+      },
+      {
+        "subject": "格蕾丝·霍珀",
+        "claim": "格蕾丝·霍珀团队开发的 FLOW-MATIC 把操作指令和数据说明分开写。1957年的产品册说明，两部分可以各自修改；业务条件变了，可以重新编译，生成新的机器代码。",
+        "url": "https://s3data.computerhistory.org/brochures/univac.flowmatic.1957.102646140.pdf#page=1"
+      },
+      {
+        "subject": "格蕾丝·霍珀",
+        "claim": "格蕾丝·霍珀在1957年的报告里记录了一次工资试算：两名 FLOW-MATIC 程序员拿到薪资规则、工资登记表和空白工资支票，用两周画流程图、写伪代码、编译并试跑，正确算出了4000名样本人员的实发工资。",
+        "url": "https://bitsavers.trailing-edge.com/magazines/Computers_And_Automation/195802.pdf#page=14"
+      },
+      {
+        "subject": "格蕾丝·霍珀",
+        "claim": "格蕾丝·霍珀在1980年的口述访谈中把 B-0，也就是 FLOW-MATIC，称为商业编程语言 COBOL 的前身之一。",
+        "url": "https://archive.computerhistory.org/resources/text/Oral_History/Hopper_Grace/102702026.05.01.pdf#page=10"
+      }
+    ],
+    "sources": [
+      "https://president.yale.edu/biography-grace-murray-hopper",
+      "https://www.history.navy.mil/research/library/biographical-files/modern-biographical-files-ndl/modern-bios-h/hopper-grace-murray-text.html",
+      "https://news.yale.edu/2015/12/09/happy-109th-birthday-yale-alumna-grace-hopper-pioneer-computer-science",
+      "https://mads.si.edu/mads/id/NMAH-AC0196_hopp681100#page=1",
+      "https://archive.computerhistory.org/resources/text/Oral_History/Hopper_Grace/102702026.05.01.pdf#page=10",
+      "https://archive.computerhistory.org/resources/access/text/2019/02/102785427-05-01-acc.pdf#page=151",
+      "https://bitsavers.trailing-edge.com/magazines/Computers_And_Automation/195802.pdf#page=14",
+      "https://s3data.computerhistory.org/brochures/univac.flowmatic.1957.102646140.pdf#page=1",
+      "https://en.wikipedia.org/wiki/Grace_Hopper",
+      "https://www.wikidata.org/wiki/Q11641"
+    ],
+    "birth_source": "https://www.history.navy.mil/research/library/biographical-files/modern-biographical-files-ndl/modern-bios-h/hopper-grace-murray-text.html",
+    "status_source": "https://news.yale.edu/2015/12/09/happy-109th-birthday-yale-alumna-grace-hopper-pioneer-computer-science",
+    "wiki": {
+      "qid": "Q11641",
+      "title": "Grace Hopper",
+      "names": [
+        "Grace Hopper",
+        "葛麗絲·霍普",
+        "Grace Murray Hopper",
+        "Grace M. Hopper",
+        "Admiral Hopper",
+        "Grace Brewster Murray",
+        "Grace Brewster Murray Hopper",
+        "Rear Admiral Grace Hopper",
+        "Grace Murray",
+        "Grace Brewster Hopper"
+      ],
+      "descriptions": [
+        "美国的计算机科学家和美国海军军官",
+        "美國電腦科學家與海軍軍官",
+        "American computer scientist and United States Navy officer (1906–1992)"
+      ],
+      "name": "葛麗絲·霍普",
+      "birth": "1906",
+      "death": "1992",
+      "status": "deceased",
+      "url": "https://en.wikipedia.org/wiki/Grace_Hopper",
+      "extract": "Grace Brewster Hopper (née Murray; December 9, 1906 – January 1, 1992) was an American computer scientist, mathematician, and United States Navy rear admiral. She was a pioneer of computer programming. Hopper was the first to devise the theory of machine-independent programming languages, and used this theory to develop the FLOW-MATIC programming language, which was a major influence on COBOL, an early high-level programming language still in use today. She was also one of the first programmers on the Harvard Mark I computer. She is credited with writing the first computer manual, \"A Manual of Operation for the Automatic Sequence Controlled Calculator\", and is often credited with creating the first compiler.\nBefore joining the Navy, Hopper earned a Ph.D. in mathematics from Yale University and was a professor of mathematics at Vassar College. She left her position at Vassar to join the United States Navy Reserve during World War II. Hopper began her computing career in 1944 as a member of the Harvard Mark I team, led by Howard H. Aiken. In 1949, she joined the Eckert–Mauchly Computer Corporation and was part of the team that developed the UNIVAC I computer. \nAt Eckert–Mauchly she managed...",
+      "entity_url": "https://www.wikidata.org/wiki/Q11641"
+    },
+    "ambiguous": false
+  },
+  "portrait_asset": "selected-photo",
+  "portrait_source": {
+    "file": "portrait_source_198babb1067fc623a57ec8955b5b7025ff2fb652cedb2d21eec65b8733a89cb4.jpg",
+    "sha256": "198babb1067fc623a57ec8955b5b7025ff2fb652cedb2d21eec65b8733a89cb4",
+    "credit": "画像来源：维基共享资源 Commodore Grace M. Hopper, USN (covered).jpg（美国海军，Public domain）"
+  }
+}

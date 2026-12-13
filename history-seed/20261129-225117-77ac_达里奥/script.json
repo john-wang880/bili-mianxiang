@@ -1,0 +1,150 @@
+{
+  "topic": "瑞·达利欧",
+  "title": "桥水创始人的额相、鼻相与真实履历",
+  "cover_text": "瑞·达利欧",
+  "scenes": [
+    {
+      "image_prompt": "",
+      "lines": [
+        "瑞·达利欧（1949年—至今）。",
+        "美国投资人，桥水投资公司创始人。",
+        "他曾入选《时代》全球最具影响力百人榜。",
+        "照片里，他灰发侧分，额头显得开阔。",
+        "他抬着眉，额上横纹清楚。",
+        "传统相学把额头归入上停，用来看早年。",
+        "上停开阔，旧相法多断早年有机遇。",
+        "再看鼻相，他的鼻梁轮廓清楚，鼻头偏圆。",
+        "旧相法以鼻为财帛宫，认为鼻头圆润主聚财。",
+        "据桥水记载，他十二岁时买了第一只股票。",
+        "他用当高尔夫球童攒的钱买入东北航空股票。",
+        "拿上停的说法对照，最贴近的是他入市早。",
+        "1973年，他获哈佛商学院工商管理硕士学位。",
+        "1975年，他在纽约自己的两居室公寓创办桥水。",
+        "但创办桥水，并不能验证鼻相的断语。",
+        "2017年，他卸任桥水首席执行官。",
+        "同年，他的《原则》英文版出版。",
+        "次年，他与伙伴宣布启动海洋探索项目OceanX。",
+        "项目旨在通过媒体向公众呈现探索成果。",
+        "这张脸可以和履历对读，却解释不了他的选择。"
+      ]
+    }
+  ],
+  "desc": "瑞·达利欧（1949年—至今）。美国投资人、桥水投资公司创始人。本期依据桥水官网等资料，回顾他从十二岁买股票、在纽约公寓创办桥水，到卸任后参与海洋探索项目的经历。相貌只取本期照片所见，上停与财帛宫是传统相学解读，不是解释事业成败的证据。",
+  "tags": [
+    "瑞·达利欧",
+    "桥水投资",
+    "一日一面相",
+    "投资史",
+    "原则",
+    "上停",
+    "财帛宫"
+  ],
+  "portrait_prompt": "Paint an older man as seen in the reference photograph. He has a long oval face, a gently tapered jaw, and a broad forehead with visible horizontal creases. His slightly hooded eyes look to one side beneath raised gray-brown brows. He has a prominent nose with a rounded tip and a clean-shaven face. His fine silver-gray hair is parted on the side and swept over one temple. He wears a light blue collared shirt under a dark ribbed knit cardigan, with no headwear.",
+  "fact_review": {
+    "status": "passed",
+    "revised": false,
+    "checked_sources": [
+      "https://www.bridgewater.cn/culture",
+      "https://www.bridgewater.com/our-founder",
+      "https://www.hbs.edu/about/annualreport/2021/",
+      "https://parents.simonandschuster.com/9781501124020",
+      "https://oceanx.org/press-room/announcing-the-launch-of-oceanx/"
+    ]
+  },
+  "research": {
+    "as_of": "2026-11-29",
+    "mode": "web_search",
+    "name": "瑞·达利欧",
+    "identity_check": {
+      "input": "达里奥",
+      "qid": "Q7297378",
+      "reason": "同一人物条目"
+    },
+    "lifespan": "1949年—至今",
+    "status": "living",
+    "facts": [
+      {
+        "subject": "Ray Dalio",
+        "claim": "12岁时，他用当高尔夫球童攒下的钱买入东北航空公司的股票，这是他买的第一只股票。",
+        "url": "https://www.bridgewater.com/our-founder"
+      },
+      {
+        "subject": "Ray Dalio",
+        "claim": "1973年，他获得哈佛商学院工商管理硕士学位；2021年，哈佛商学院授予他校友成就奖。",
+        "url": "https://www.hbs.edu/about/annualreport/2021/"
+      },
+      {
+        "subject": "Ray Dalio",
+        "claim": "1975年，他在纽约市自己的两居室公寓里创立了桥水投资公司。",
+        "url": "https://www.bridgewater.com/our-founder"
+      },
+      {
+        "subject": "Ray Dalio",
+        "claim": "2012年，他入选《时代》杂志全球最具影响力的100人榜单。",
+        "url": "https://content.time.com/time/specials/packages/article/0%2C28804%2C2111975_2111976_2112006%2C00.html"
+      },
+      {
+        "subject": "Ray Dalio",
+        "claim": "2017年，他卸任桥水投资公司首席执行官。",
+        "url": "https://www.bridgewater.com/our-founder"
+      },
+      {
+        "subject": "Ray Dalio",
+        "claim": "2017年9月19日，他的著作《原则：生活和工作》出版，书中分享了他在生活和工作中逐步形成的行事原则。",
+        "url": "https://parents.simonandschuster.com/9781501124020"
+      },
+      {
+        "subject": "Ray Dalio",
+        "claim": "2018年6月5日，他与马克·达利欧、詹姆斯·卡梅隆及其他合作伙伴宣布启动海洋探索项目 OceanX，旨在通过媒体向公众呈现海洋探索成果。",
+        "url": "https://oceanx.org/press-room/announcing-the-launch-of-oceanx/"
+      }
+    ],
+    "sources": [
+      "https://www.bridgewater.cn/culture",
+      "https://www.sem.tsinghua.edu.cn/info/1154/11465.htm",
+      "https://www.sourcery.vc/p/breaking-ray-dalio",
+      "https://www.bridgewater.com/our-founder",
+      "https://www.hbs.edu/about/annualreport/2021/",
+      "https://content.time.com/time/specials/packages/article/0%2C28804%2C2111975_2111976_2112006%2C00.html",
+      "https://parents.simonandschuster.com/9781501124020",
+      "https://oceanx.org/press-room/announcing-the-launch-of-oceanx/",
+      "https://en.wikipedia.org/wiki/Ray_Dalio",
+      "https://www.wikidata.org/wiki/Q7297378"
+    ],
+    "birth_source": "https://www.sem.tsinghua.edu.cn/info/1154/11465.htm",
+    "status_source": "https://www.sourcery.vc/p/breaking-ray-dalio",
+    "wiki": {
+      "qid": "Q7297378",
+      "title": "Ray Dalio",
+      "names": [
+        "Ray Dalio",
+        "雷·达里奧",
+        "雷·達利奧",
+        "Raymond Dalio",
+        "Raymond Thomas Dalio",
+        "瑞·達利奧",
+        "瑞·达利欧"
+      ],
+      "descriptions": [
+        "American billionaire hedge fund manager",
+        "美國商人"
+      ],
+      "name": "雷·达里奧",
+      "birth": "1949",
+      "death": "",
+      "status": "living",
+      "url": "https://en.wikipedia.org/wiki/Ray_Dalio",
+      "extract": "Raymond Thomas Dalio (born August 8, 1949) is an American billionaire investor and founder of Bridgewater Associates, one of the world's largest hedge funds.\nDalio is the author of the 2017 book, Principles: Life & Work, about corporate management and investment philosophy and The Changing World Order on why nations succeed and fail. As of June 2026, he has a net worth of $21.5 billion, and ranks 126th on the Bloomberg Billionaire Index.\n\n\n== Early life and education ==\nDalio was born in the Jackson Heights neighborhood of New York City's Queens Borough. He is the son of the Italian-American parents, jazz musician Marino Dallolio (1911–2002), and Ann, a homemaker.  When he was 8, his family moved from Jackson Heights to Manhasset in Nassau County, Long Island, New York.\nHe attended Herricks High School. He then received a bachelor's degree in finance from C.W. Post College of Long Island University. After graduating from C.W. Post College, Dalio worked as a clerk on the New York Stock Exchange.\nHe received an MBA from Harvard Business School in 1973.\n\n\n== Investment career ==\nDuring his time at Harvard, Dalio and his friends created the company that later became Bridgewater Associates....",
+      "entity_url": "https://www.wikidata.org/wiki/Q7297378"
+    },
+    "ambiguous": false,
+    "display_name": "瑞·达利欧",
+    "name_source": "https://www.bridgewater.cn/culture"
+  },
+  "portrait_asset": "Q7297378",
+  "portrait_source": {
+    "file": "portrait_source_4ef424b250f875cee1dfb692d114d81d07da7e355136716785cfffbecb11ce5b.jpg",
+    "sha256": "4ef424b250f875cee1dfb692d114d81d07da7e355136716785cfffbecb11ce5b",
+    "credit": "画像来源：维基共享资源 Web Summit 2018 - Forum - Day 2, November 7 HM1 7481 (44858045925).jpg（Web Summit，CC BY 2.0）"
+  }
+}

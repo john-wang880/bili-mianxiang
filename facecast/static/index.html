@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一日一面相 · 工作台</title>
+<style>
+  :root {
+    --bg: #f6f4ef; --card: #ffffff; --text: #1f1b16; --muted: #7a7166; --line: #e7e1d6;
+    --accent: #b8862b; --accent-ink: #ffffff; --ok: #2f8a4c; --warn: #b7791f; --bad: #c0392b; --run: #2f6fb7;
+    --shadow: 0 1px 2px rgba(0,0,0,.04), 0 4px 16px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #15130f; --card: #1f1c17; --text: #eee7db; --muted: #a39a8c; --line: #332e26;
+      --accent: #d9a441; --accent-ink: #1b1508; --ok: #5cc07c; --warn: #e0a84a; --bad: #e46a5c; --run: #6aa5e8;
+      --shadow: none;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 15px/1.6 "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; }
+  header { display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+           padding: 18px 24px; border-bottom: 1px solid var(--line); background: var(--card); }
+  header h1 { margin: 0; font-size: 20px; letter-spacing: 1px; }
+  header h1 span { color: var(--accent); }
+  .chips { display: flex; gap: 8px; flex-wrap: wrap; margin-left: auto; }
+  .chip { font-size: 12px; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+  .chip.ok { color: var(--ok); border-color: color-mix(in srgb, var(--ok) 40%, transparent); }
+  .chip.bad { color: var(--bad); border-color: color-mix(in srgb, var(--bad) 40%, transparent); }
+  main { display: grid; grid-template-columns: 380px 1fr; gap: 20px; padding: 20px 24px; max-width: 1400px; margin: 0 auto; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; padding: 16px; } header { padding: 14px 16px; } }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px; box-shadow: var(--shadow); }
+  .card + .card { margin-top: 16px; }
+  .card h2 { margin: 0 0 12px; font-size: 16px; }
+  label { display: block; font-size: 13px; color: var(--muted); margin: 10px 0 4px; }
+  input[type=text], input[type=datetime-local], input[type=password] {
+    width: 100%; padding: 9px 11px; border: 1px solid var(--line); border-radius: 8px;
+    background: var(--bg); color: var(--text); font: inherit; }
+  input.big { font-size: 20px; padding: 11px 13px; }
+  input:focus { outline: 2px solid color-mix(in srgb, var(--accent) 50%, transparent); border-color: var(--accent); }
+  .row { display: flex; gap: 8px; align-items: center; }
+  .check { display: flex; gap: 8px; align-items: center; margin-top: 12px; font-size: 14px; color: var(--text); }
+  button { font: inherit; cursor: pointer; border-radius: 8px; border: 1px solid var(--line);
+           background: var(--card); color: var(--text); padding: 7px 14px; }
+  button:hover { border-color: var(--accent); }
+  button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent);
+                   width: 100%; padding: 11px; font-size: 16px; margin-top: 16px; font-weight: 600; }
+  button.small { padding: 3px 10px; font-size: 13px; }
+  button:disabled { opacity: .5; cursor: default; }
+  .hint { font-size: 12px; color: var(--muted); margin-top: 6px; }
+  .queue-item { display: flex; align-items: center; gap: 8px; padding: 8px 0; border-bottom: 1px dashed var(--line); }
+  .queue-item:last-child { border-bottom: none; }
+  .queue-item .name { font-weight: 600; }
+  .queue-item .note { color: var(--muted); font-size: 13px; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .tag { font-size: 11px; padding: 1px 6px; border-radius: 4px; background: var(--bg); color: var(--muted); }
+  .jobs { display: grid; gap: 14px; }
+  .job { display: grid; grid-template-columns: 1fr auto; gap: 10px 16px; }
+  .job .who { font-size: 18px; font-weight: 700; }
+  .job .title { color: var(--muted); font-size: 13px; }
+  .pill { font-size: 12px; padding: 2px 10px; border-radius: 999px; white-space: nowrap; align-self: start;
+          background: color-mix(in srgb, var(--muted) 15%, transparent); color: var(--muted); }
+  .pill.running, .pill.queued, .pill.uploading { color: var(--run); background: color-mix(in srgb, var(--run) 14%, transparent); }
+  .pill.generated { color: var(--warn); background: color-mix(in srgb, var(--warn) 14%, transparent); }
+  .pill.uploaded, .pill.scheduled { color: var(--ok); background: color-mix(in srgb, var(--ok) 14%, transparent); }
+  .pill.failed, .pill.upload_failed { color: var(--bad); background: color-mix(in srgb, var(--bad) 14%, transparent); }
+  .steps { grid-column: 1 / -1; display: flex; gap: 4px; }
+  .steps div { flex: 1; height: 5px; border-radius: 3px; background: var(--line); }
+  .steps div.done { background: var(--accent); }
+  .steps div.now { background: var(--run); animation: pulse 1s ease-in-out infinite alternate; }
+  @keyframes pulse { from { opacity: .45; } to { opacity: 1; } }
+  .media { grid-column: 1 / -1; display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-start; }
+  .media video { width: 200px; max-width: 45%; border-radius: 8px; background: #000; }
+  .media img { width: 320px; max-width: 50%; border-radius: 8px; border: 1px solid var(--line); }
+  .actions { grid-column: 1 / -1; display: flex; gap: 8px; flex-wrap: wrap; }
+  .err { grid-column: 1 / -1; color: var(--bad); font-size: 13px; white-space: pre-wrap; }
+  details { grid-column: 1 / -1; }
+  details pre { white-space: pre-wrap; font: 12px/1.5 Consolas, monospace; background: var(--bg);
+                padding: 10px; border-radius: 8px; max-height: 260px; overflow: auto; margin: 6px 0 0; }
+  .lines { font-size: 14px; background: var(--bg); padding: 10px 12px; border-radius: 8px; margin-top: 6px; }
+  .empty { color: var(--muted); text-align: center; padding: 30px 0; }
+  .toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--text); color: var(--bg);
+           padding: 9px 16px; border-radius: 8px; font-size: 14px; opacity: 0; transition: opacity .2s; pointer-events: none; }
+  .toast.show { opacity: .92; }
+  [hidden] { display: none !important; }
+  body.no-portraits [data-pick] { display: none; }
+  main > section { min-width: 0; }
+  .photo-picker { min-width: 0; border: 0; padding: 0; margin: 18px 0; }
+  .photo-picker legend { font-weight: 600; margin-bottom: 7px; padding: 0; }
+  .photo-modes { display: flex; gap: 3px; padding: 3px; border: 1px solid var(--line); background: var(--bg); border-radius: 9px; }
+  .photo-modes button { flex: 1; padding: 6px 2px; font-size: 13px; border: 1px solid transparent; background: transparent; }
+  .photo-modes button[aria-pressed=true] { background: var(--card); color: var(--text); border-color: var(--line); font-weight: 600; }
+  .photo-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; margin-top: 8px; }
+  .photo-option { padding: 3px; display: block; overflow: hidden; width: 100%; text-align: left; position: relative; }
+  .photo-option img { width: 100%; aspect-ratio: 4/5; object-fit: cover; display: block; border-radius: 5px; }
+  .photo-option[aria-pressed=true] { border-color: var(--accent); outline: 2px solid var(--accent); }
+  .photo-option[aria-pressed=true]::after { content: "✓"; position: absolute; right: 5px; top: 5px; padding: 0 5px; background: var(--accent); color: var(--accent-ink); border-radius: 50%; }
+  .photo-picker input[type=file] { display: block; width: 100%; margin: 8px 0; font: inherit; font-size: 13px; }
+  .photo-picker input::file-selector-button { padding: 5px 10px; margin-right: 8px; color: var(--text); background: var(--card); border: 1px solid var(--line); border-radius: 6px; cursor: pointer; }
+  .photo-preview { width: 82px; height: 92px; object-fit: contain; border: 1px solid var(--line); background: var(--bg); border-radius: 6px; }
+  .photo-picker a { color: var(--text); }
+  .photo-picker button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+</style>
+</head>
+<body>
+<header>
+  <h1><span>一日一面相</span> · 工作台</h1>
+  <div class="chips" id="chips"></div>
+</header>
+
+<main id="app">
+  <section>
+    <div class="card">
+      <h2>新的一期</h2>
+      <label for="person">人物</label>
+      <input type="text" id="person" class="big" placeholder="例如：曾国藩" autocomplete="off">
+      <label for="note">本期角度（可选）</label>
+      <input type="text" id="note" placeholder="例如：结合《冰鉴》讲他的眼神">
+      <fieldset class="photo-picker" id="picker">
+        <legend>本期照片</legend>
+        <div class="photo-modes" role="group" aria-label="选择照片方式">
+          <button type="button" data-mode="auto" aria-pressed="true">自动配图</button>
+          <button type="button" data-mode="gallery" aria-pressed="false">挑选照片</button>
+          <button type="button" data-mode="local" aria-pressed="false">本地上传</button>
+        </div>
+        <div id="photoAuto" class="hint">制作时自动匹配人物照片。</div>
+        <div id="photoGallery" hidden>
+          <div id="photoGrid" class="photo-grid"></div>
+          <button class="small" type="button" id="photoReload" hidden>重新加载</button>
+          <a class="hint" id="photoSource" target="_blank" rel="noopener noreferrer" hidden>查看所选照片来源</a>
+        </div>
+        <div id="photoLocal" hidden>
+          <input type="file" id="portrait" aria-label="本期使用的本地照片" accept="image/jpeg,image/png,image/webp,image/bmp">
+          <img id="photoPreview" class="photo-preview" alt="所选本地照片预览" hidden>
+        </div>
+        <div id="photoStatus" class="hint" role="status"></div>
+      </fieldset>
+      <div class="check"><input type="checkbox" id="doUpload"><span>做完直接投稿到 B站</span></div>
+      <div id="whenBox" hidden>
+        <label>定时发布（可选，4 小时后~14 天内；留空 = 立即发布）</label>
+        <input type="datetime-local" id="when">
+      </div>
+      <button class="primary" id="go">开始制作</button>
+      <div class="hint">目标片长 2 分 30 秒至 3 分钟，任务按顺序制作。</div>
+    </div>
+
+    <div class="card">
+      <h2>人物队列 <span class="hint">（优先选题）</span></h2>
+      <div id="queue"></div>
+      <div class="row" style="margin-top:10px">
+        <input type="text" id="qName" placeholder="人名">
+        <input type="text" id="qNote" placeholder="角度（可选）">
+        <button id="qAdd">加入</button>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="card">
+      <h2>作品</h2>
+      <div class="jobs" id="jobs"><div class="empty">还没有作品，在左边输入人物开始吧</div></div>
+    </div>
+  </section>
+</main>
+<div class="toast" id="toast"></div>
+
+<script>
+const STAGES = ["script", "portrait", "tts", "render", "cover"];
+const $ = (id) => document.getElementById(id);
+const open = new Set();
+
+// 清理旧版浏览器保存的工作台凭据及旧快捷链接。
+try { localStorage.removeItem("facecast_token"); } catch {}
+if (location.hash.startsWith("#token=")) history.replaceState(null, "", location.pathname + location.search);
+
+function toast(msg) {
+  const t = $("toast"); t.textContent = msg; t.classList.add("show");
+  clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove("show"), 2600);
+}
+
+async function api(path, opts = {}) {
+  const headers = { ...opts.headers };
+  if (opts.json !== undefined) { headers["Content-Type"] = "application/json"; opts.body = JSON.stringify(opts.json); }
+  const r = await fetch(path, Object.assign({}, opts, { headers }));
+  const data = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(data.detail || ("请求失败 " + r.status));
+  return data;
+}
+
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+
+async function loadStatus() {
+  try {
+    const s = await api("/api/status");
+    $("picker").hidden = s.photo_picker_enabled === false;
+    document.body.classList.toggle("no-portraits", $("picker").hidden);
+    if ($("picker").hidden && photoMode !== "auto") setPhotoMode("auto");
+    $("chips").innerHTML = [
+      `<span class="chip">文案 ${esc(s.text_model)}${s.reasoning_effort ? " · " + esc(s.reasoning_effort) : ""}</span>`,
+      `<span class="chip">画像 ${esc(s.image_model)}</span>`,
+      `<span class="chip">配音 ${esc(s.tts)}</span>`,
+      `<span class="chip ${s.upload_ready ? "ok" : "bad"}" title="${esc(s.upload_message)}">B站投稿 ${s.upload_ready ? "已就绪" : "未就绪"}</span>`,
+    ].join("");
+    if (!loadStatus._init) {  // 默认是否自动投稿，跟随 config.yaml
+      loadStatus._init = true;
+      $("doUpload").checked = !!s.auto_upload_enabled;
+      $("whenBox").hidden = !s.auto_upload_enabled;
+    }
+  } catch (e) {}
+}
+
+async function loadQueue() {
+  try {
+    const q = await api("/api/queue");
+    $("queue").innerHTML = q.length ? q.map(it => `
+      <div class="queue-item">
+        <span class="name">${esc(it.name)}</span>
+        ${it.has_portrait ? '<span class="tag">有画像</span>' : ""}
+        <span class="note">${esc(it.note)}</span>
+        <button class="small" data-pick="${esc(it.name)}" data-note="${esc(it.note)}">选图</button>
+        <button class="small" data-make="${esc(it.name)}" data-note="${esc(it.note)}">制作</button>
+        <button class="small" data-del="${esc(it.name)}">删除</button>
+      </div>`).join("") : '<div class="hint">队列为空时自动从 AI、商业、游戏等领域选人。每天北京时间 19:00 投稿。</div>';
+  } catch (e) {}
+}
+
+function stepsHtml(j) {
+  const doneAll = ["generated", "uploading", "uploaded", "scheduled", "upload_failed"].includes(j.status);
+  const idx = STAGES.indexOf(j.stage);
+  return '<div class="steps">' + STAGES.map((s, i) => {
+    let c = "";
+    if (doneAll || (idx >= 0 && i < idx)) c = "done";
+    else if (i === idx && j.status === "running") c = "now";
+    return `<div class="${c}"></div>`;
+  }).join("") + "</div>";
+}
+
+function jobHtml(j) {
+  let label = j.status_label;
+  if (j.status === "running" && j.stage_label) label = "制作中 · " + j.stage_label;
+  if (j.status === "queued" && j.queue_position) label = `排队中 · 第 ${j.queue_position} 位`;
+  const canPublish = ["generated", "upload_failed"].includes(j.status);
+  const media_ = (j.video_url || j.cover_url) ? `<div class="media">
+      ${j.video_url ? `<video controls preload="metadata" src="${esc(j.video_url)}"></video>` : ""}
+      ${j.cover_url ? `<img src="${esc(j.cover_url)}" alt="封面">` : ""}
+    </div>` : "";
+  return `<div class="card job" data-id="${esc(j.id)}">
+    <div><div class="who">${esc(j.person)}</div>
+      <div class="title">${esc(j.title || j.note || "")}${j.publish_at ? " · 定时（本机时间）" + esc(j.publish_at) : ""}</div></div>
+    <span class="pill ${esc(j.status)}">${esc(label)}</span>
+    ${["queued", "running", "generated", "uploading", "uploaded", "scheduled"].includes(j.status) ? stepsHtml(j) : ""}
+    ${j.error ? `<div class="err">${esc(j.error.slice(0, 400))}</div>` : ""}
+    ${media_}
+    <div class="actions">
+      ${canPublish ? `<button class="small" data-pub="${esc(j.id)}">立即投稿</button>
+                      <button class="small" data-pubat="${esc(j.id)}">定时投稿</button>` : ""}
+      ${j.bilibili_url ? `<a href="${esc(j.bilibili_url)}" target="_blank" rel="noopener"><button class="small">打开 B站</button></a>` : ""}
+      ${j.status === "failed" ? `<button class="small" data-retry="${esc(j.person)}" data-note="${esc(j.note)}">重新制作</button>` : ""}
+    </div>
+    <details data-detail="${esc(j.id)}" ${open.has(j.id) ? "open" : ""}><summary class="hint">文案与日志</summary><div class="detail-body"></div></details>
+  </div>`;
+}
+
+async function loadJobs() {
+  try {
+    const jobs = await api("/api/episodes?limit=30");
+    if (!jobs.length) return;
+    const box = $("jobs");
+    // 只在内容变化时重绘，避免视频播放被打断
+    const sig = JSON.stringify(jobs.map(j => [j.id, j.status, j.stage, j.title, j.error, j.video_url, j.queue_position]));
+    if (box.dataset.sig !== sig) { box.innerHTML = jobs.map(jobHtml).join(""); box.dataset.sig = sig; }
+    for (const id of open) loadDetail(id);
+  } catch (e) {}
+}
+
+async function loadDetail(id) {
+  const el = document.querySelector(`details[data-detail="${CSS.escape(id)}"] .detail-body`);
+  if (!el) return;
+  try {
+    const d = await api("/api/episodes/" + encodeURIComponent(id));
+    el.innerHTML = (d.script_lines?.length ? `<div class="lines">${d.script_lines.map(esc).join("<br>")}</div>` : "")
+      + (d.tags?.length ? `<div class="hint">标签：${d.tags.map(esc).join("、")}</div>` : "")
+      + (d.logs?.length ? `<pre>${d.logs.map(esc).join("\n")}</pre>` : "");
+  } catch (e) {}
+}
+
+function localToApi(v) { return v ? v.replace("T", " ").slice(0, 16) : null; }
+
+let photoMode = "auto", photoId = null, photoRequest = 0, previewUrl = "";
+function clearPhotos() {
+  photoRequest++;
+  photoId = null;
+  $("photoGrid").replaceChildren();
+  $("photoSource").hidden = $("photoReload").hidden = $("photoPreview").hidden = true;
+  $("portrait").value = "";
+  $("photoPreview").removeAttribute("src");
+  if (previewUrl) URL.revokeObjectURL(previewUrl);
+  previewUrl = "";
+  $("photoStatus").textContent = "";
+}
+function setPhotoMode(mode) {
+  clearTimeout(photoTimer);
+  clearPhotos();
+  photoMode = mode;
+  for (const btn of $("picker").querySelectorAll("[data-mode]"))
+    btn.setAttribute("aria-pressed", String(btn.dataset.mode === mode));
+  $("photoAuto").hidden = mode !== "auto";
+  $("photoGallery").hidden = mode !== "gallery";
+  $("photoLocal").hidden = mode !== "local";
+  if (mode === "gallery") loadPhotos();
+  if (mode === "local") $("photoStatus").textContent = "可选 JPG、PNG、WebP 或 BMP，最大 25 MB；留空自动配图。";
+}
+async function loadPhotos() {
+  const person = $("person").value.trim();
+  const request = ++photoRequest;
+  $("photoReload").hidden = true;
+  if (!person) { $("photoStatus").textContent = "输入人物姓名后查看候选照片。"; return; }
+  $("photoStatus").textContent = "正在查找人物照片…";
+  try {
+    const result = await api("/api/photo-options?person=" + encodeURIComponent(person));
+    if (request !== photoRequest) return;
+    $("photoGrid").replaceChildren();
+    $("photoStatus").textContent = result.photos.length ? "点选一张用于本期；留空自动配图。" : "没有匹配的候选照片，可以自动配图或本地上传。";
+    result.photos.forEach((item, index) => {
+      const button = document.createElement("button");
+      button.type = "button"; button.className = "photo-option";
+      button.title = item.file; button.setAttribute("aria-label", result.name + " · " + item.file);
+      button.setAttribute("aria-pressed", "false");
+      const img = document.createElement("img"); img.alt = result.name + "候选照片 " + (index + 1);
+      img.referrerPolicy = "no-referrer"; img.src = item.url;
+      button.append(img);
+      button.onclick = () => {
+        photoId = item.id;
+        for (const other of $("photoGrid").children) other.setAttribute("aria-pressed", String(other === button));
+        $("photoStatus").textContent = "本期已选第 " + (index + 1) + " 张 · " + (item.artist || result.name) + " · " + item.license;
+        $("photoSource").href = item.page; $("photoSource").hidden = !item.page;
+      };
+      $("photoGrid").append(button);
+    });
+  } catch (e) {
+    if (request !== photoRequest) return;
+    $("photoStatus").textContent = e.message;
+    $("photoReload").hidden = false;
+  }
+}
+$("picker").querySelectorAll("[data-mode]").forEach(btn => btn.onclick = () => setPhotoMode(btn.dataset.mode));
+$("photoReload").onclick = loadPhotos;
+let photoTimer;
+$("person").addEventListener("input", () => {
+  clearTimeout(photoTimer);
+  clearPhotos();
+  if (photoMode === "gallery") photoTimer = setTimeout(() => { if (photoMode === "gallery") loadPhotos(); }, 550);
+});
+$("portrait").onchange = () => {
+  if (previewUrl) URL.revokeObjectURL(previewUrl);
+  const file = $("portrait").files[0];
+  if (file && file.size > 25 * 1024 * 1024) { $("portrait").value = ""; toast("图片不能超过 25 MB"); }
+  const selected = $("portrait").files[0];
+  previewUrl = selected ? URL.createObjectURL(selected) : "";
+  $("photoPreview").hidden = !selected;
+  if (selected) $("photoPreview").src = previewUrl;
+  $("photoStatus").textContent = selected ? "本期已选：" + selected.name : "留空自动配图。";
+};
+async function submit(person, note, doUpload, when, photoId = null, file = null) {
+  const body = { person, note, upload: doUpload, publish_at: when };
+  if (file) {
+    const form = new FormData(); form.append("episode", JSON.stringify(body)); form.append("file", file);
+    return api("/api/episodes/with-photo", {method: "POST", body: form});
+  }
+  if (photoId) body.photo_id = photoId;
+  return api("/api/episodes", { method: "POST", json: body });
+}
+
+$("doUpload").addEventListener("change", e => $("whenBox").hidden = !e.target.checked);
+
+$("go").addEventListener("click", async () => {
+  const person = $("person").value.trim();
+  if (!person) { toast("先输入人物"); $("person").focus(); return; }
+  $("go").disabled = true;
+  try {
+    const doUpload = $("doUpload").checked;
+    await submit(person, $("note").value.trim(), doUpload, doUpload ? localToApi($("when").value) : null,
+                 photoId, photoMode === "local" ? $("portrait").files[0] : null);
+    toast(`已开始制作：${person}`);
+    $("person").value = ""; $("note").value = ""; setPhotoMode("auto");
+    loadJobs();
+  } catch (e) { toast(e.message); }
+  $("go").disabled = false;
+});
+$("person").addEventListener("keydown", e => { if (e.key === "Enter") $("go").click(); });
+
+$("qAdd").addEventListener("click", async () => {
+  const name = $("qName").value.trim();
+  if (!name) return;
+  try { await api("/api/queue", { method: "POST", json: { name, note: $("qNote").value.trim() } });
+        $("qName").value = ""; $("qNote").value = ""; loadQueue(); toast("已加入队列"); }
+  catch (e) { toast(e.message); }
+});
+
+document.addEventListener("click", async (e) => {
+  const b = e.target.closest("button"); if (!b) return;
+  try {
+    if (b.dataset.pick !== undefined) {
+      $("person").value = b.dataset.pick; $("note").value = b.dataset.note || "";
+      setPhotoMode("gallery"); $("picker").scrollIntoView({block:"nearest"});
+      $("picker").querySelector('[data-mode="gallery"]').focus();
+    }
+    if (b.dataset.make !== undefined) { await submit(b.dataset.make, b.dataset.note || "", $("doUpload").checked, null); toast("已开始制作"); loadJobs(); }
+    if (b.dataset.del !== undefined) { await api("/api/queue/" + encodeURIComponent(b.dataset.del), { method: "DELETE" }); loadQueue(); }
+    if (b.dataset.retry !== undefined) { await submit(b.dataset.retry, b.dataset.note || "", false, null); toast("已重新开始"); loadJobs(); }
+    if (b.dataset.pub !== undefined) {
+      if (!confirm("确定现在投稿到 B站？投稿后会公开发布（需审核）。")) return;
+      await api(`/api/episodes/${encodeURIComponent(b.dataset.pub)}/publish`, { method: "POST", json: {} }); toast("已加入投稿"); loadJobs();
+    }
+    if (b.dataset.pubat !== undefined) {
+      const v = prompt("定时发布时间（YYYY-MM-DD HH:MM，4 小时后~14 天内）");
+      if (!v) return;
+      await api(`/api/episodes/${encodeURIComponent(b.dataset.pubat)}/publish`, { method: "POST", json: { publish_at: v } }); toast("已加入定时投稿"); loadJobs();
+    }
+  } catch (err) { toast(err.message); }
+});
+
+document.addEventListener("toggle", (e) => {
+  const d = e.target; if (!d.dataset || !d.dataset.detail) return;
+  if (d.open) { open.add(d.dataset.detail); loadDetail(d.dataset.detail); } else open.delete(d.dataset.detail);
+}, true);
+
+async function start() {
+  await Promise.all([loadStatus(), loadQueue(), loadJobs()]);
+  setInterval(() => { loadJobs(); loadQueue(); }, 2500);
+  setInterval(loadStatus, 30000);
+}
+start();
+</script>
+</body>
+</html>

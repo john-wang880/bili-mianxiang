@@ -1,0 +1,42 @@
+{
+  "day": 30,
+  "day_in_video": false,
+  "topic": "吴恩达",
+  "pool_topic": "吴恩达",
+  "headline": "吴恩达：眉眼斜得明显，鼻梁怎么看着这么直？",
+  "title": "30.一日一面相：吴恩达",
+  "desc": "吴恩达，1976-今。吴恩达的头微微往画面右边偏，鼻梁看着却几乎是竖直的。\n传统相书作为文化与图像比较的参考。本视频由AI辅助创作，含合成配音。\n参考资料\nhttps://engineering100.stanford.edu/stories/designing-for-the-future\n《神相水镜集》上册卷一·《论眉》·扫描第49页（上海文明书局印行本）\n《神相全编》卷一·《十二宫诀·一命宫》·扫描第67页（上海文明书局印行本）\n《神相水镜集》上册卷一·五岳、四渎及《五岳论》·扫描第17页（上海文明书局印行本）\nhttps://ai.stanford.edu/~ang/papers/mooc14-OriginsOfModernMOOC.pdf\nhttps://en.wikipedia.org/wiki/Andrew_Ng\nhttps://www.wikidata.org/wiki/Q2846695\n画像来源：维基共享资源 Andrew Ng at TechCrunch Disrupt SF 2017.jpg（TechCrunch / Steve Jennings，CC BY 2.0） https://commons.wikimedia.org/wiki/File:Andrew_Ng_at_TechCrunch_Disrupt_SF_2017.jpg https://creativecommons.org/licenses/by/2.0/\n照片经裁剪、缩放。\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "吴恩达",
+    "一日一面相",
+    "斯坦福大学",
+    "机器学习"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "ai_generated": true,
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.7601626016260162,
+      "life": 0.23983739837398374
+    },
+    "audio_share": {
+      "portrait": 0.7572303043614814,
+      "life": 0.24276969563851863
+    },
+    "seconds": 162.384,
+    "on_target": true
+  },
+  "caption_count": 62,
+  "book_excerpts": [
+    "quan-67",
+    "shui1-17"
+  ],
+  "day_locked": true
+}

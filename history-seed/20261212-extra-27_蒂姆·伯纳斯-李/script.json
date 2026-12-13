@@ -1,0 +1,208 @@
+{
+  "topic": "蒂姆·伯纳斯-李",
+  "title": "眼角比嘴角更像在笑：蒂姆·伯纳斯-李",
+  "cover_text": "蒂姆·伯纳斯-李",
+  "scenes": [
+    {
+      "section": "identity",
+      "image_prompt": "",
+      "lines": [
+        "蒂姆·伯纳斯-李，一九五五年至今。"
+      ]
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "他是万维网的发明者。"
+      ],
+      "section": "intro",
+      "source_url": "https://home.cern/world-wide-web-35"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "从面相上来看，他的眼睛比嘴巴更像在笑。",
+        "嘴角没怎么往上翘，两边眼角的细纹却像两把小扇子，一左一右地展开了。",
+        "《神相水镜集》里有篇《论眉》，讲到眉毛的长短，就拿眉梢跟眼尾比。",
+        "画面左边，眼角有一道深色的线，一直伸到眉梢底下，乍看眉毛和眼睛差不多长。",
+        "可顺着眼白往外看，眼白收成了一个小尖儿，上下眼皮在这里就合到了一起。",
+        "从这个尖儿往上看，眉梢还往外多出一小截。",
+        "接着眼尾一直伸到眉梢底下的，其实是眼角的一道褶子。",
+        "它几乎是横着走的，底下几道浅一些的纹路，一道比一道斜。"
+      ],
+      "section": "portrait",
+      "feature": "眉梢下方呈扇形散开的眼角细纹",
+      "classic_source": "《神相水镜集》上册卷一·《论眉》·扫描第49页",
+      "book_basis": "《神相水镜集》里有篇《论眉》，讲到眉毛的长短，就拿眉梢跟眼尾比。",
+      "photo_detail": "画面左边，眼角有一道深色的线，一直伸到眉梢底下，乍看眉毛和眼睛差不多长。可顺着眼白往外看，眼白收成了一个小尖儿，上下眼皮在这里就合到了一起。从这个尖儿往上看，眉梢还往外多出一小截。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "画面右边，那把小扇子底下，有一小片脸颊特别亮。",
+        "《神相水镜集》讲五岳，东岳和西岳指的就是左右两边的颧部。",
+        "这片亮光就在颧骨上方，沿着它的上沿，能看见一道浅红色的弧线。",
+        "弧线从内眼角下方起，斜斜地往外走，跟下眼皮之间隔着一条窄窄的亮边。",
+        "画面右边的眼睛比左边略窄，眼下这道弧线倒比左边清楚。",
+        "上眼皮落在眉骨的阴影里，下面的脸颊却迎着光，显得圆鼓鼓的。",
+        "看上去就像脸颊轻轻往上一抬，眼睛也跟着眯起来了。"
+      ],
+      "section": "portrait",
+      "feature": "右侧眼下的弧线和迎光的脸颊",
+      "classic_source": "《神相水镜集》上册卷一·五岳、四渎及《五岳论》·扫描第17页",
+      "book_basis": "《神相水镜集》讲五岳，东岳和西岳指的就是左右两边的颧部。",
+      "photo_detail": "这片亮光就在颧骨上方，沿着它的上沿，能看见一道浅红色的弧线。弧线从内眼角下方起，斜斜地往外走，跟下眼皮之间隔着一条窄窄的亮边。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "顺着脸颊往下，嘴角旁边也能看见两道挺深的弧线。",
+        "《麻衣相法》的口形图里，四字口和仰月口画在同一页上，画的都是合拢的唇线。",
+        "照片里，上下嘴唇微微分开，中间露出一道暗缝。",
+        "下唇正中有一小段被光照得发亮，衬得上面那道缝格外清楚。",
+        "这道缝往两头越收越细，快到嘴角才稍稍往上弯。",
+        "画面左边，脸颊上那道深纹弯得更明显，过了嘴角还往下走了一截。",
+        "眼角那几道细纹是从眼尾散开的，嘴边这道深纹跟嘴角之间，却还隔着一小块亮亮的皮肤。"
+      ],
+      "section": "portrait",
+      "feature": "微微分开的唇线和嘴角外侧的深纹",
+      "classic_source": "《麻衣相法》上册卷二·口形图·扫描第87页",
+      "book_basis": "《麻衣相法》的口形图里，四字口和仰月口画在同一页上，画的都是合拢的唇线。",
+      "photo_detail": "照片里，上下嘴唇微微分开，中间露出一道暗缝。下唇正中有一小段被光照得发亮，衬得上面那道缝格外清楚。这道缝往两头越收越细，快到嘴角才稍稍往上弯。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "一九九〇年十一月，伯纳斯-李和同事罗伯特·卡约在欧洲核子研究中心正式提出了万维网项目方案。"
+      ],
+      "section": "life",
+      "source_url": "https://home.cern/world-wide-web-35"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "到年底，他办公室里那台写程序用的电脑，就成了世界上第一台万维网服务器。"
+      ],
+      "section": "life",
+      "source_url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "他写的第一款浏览器还能编辑网页。",
+        "做链接时，先打开目标网页，按快捷键记下地址。",
+        "再回到文稿里，选中几个字，按另一组快捷键，这几个字就连到了那一页。",
+        "要是一开始只标记了网页上的一段话，链接还能直接指向那一段。"
+      ],
+      "section": "life",
+      "source_url": "https://www.w3.org/People/Berners-Lee/WorldWideWeb.html"
+    }
+  ],
+  "visual_argument": {
+    "impression": "他的眼睛比嘴巴更像在笑。",
+    "contrast": "画面右边的眼睛比左边略窄，眼下这道弧线倒比左边清楚。",
+    "closing": "眼角那几道细纹是从眼尾散开的，嘴边这道深纹跟嘴角之间，却还隔着一小块亮亮的皮肤。"
+  },
+  "desc": "蒂姆·伯纳斯-李，一九五五年至今。第27期｜眼角的细纹从哪儿散开，嘴边的弧线又在哪儿收住？再看第一款浏览器怎样制作链接。相书据上海文明书局印行本《神相水镜集》上册扫描第17、49页、《麻衣相法》上册扫描第87页。生平据欧洲核子研究中心（S4、S6）及万维网联盟（S5）。",
+  "tags": [
+    "蒂姆·伯纳斯-李",
+    "一日一面相",
+    "万维网",
+    "计算机史",
+    "欧洲核子研究中心",
+    "人物肖像",
+    "神相水镜集",
+    "麻衣相法"
+  ],
+  "portrait_prompt": "A realistic painted portrait of Tim Berners-Lee as he appears in the reference photograph, a man appearing to be in his fifties, shown nearly frontally from the chest up. He has a long oval face, a high broad forehead with faint horizontal lines, a gently squared chin, fair skin and slightly rosy cheeks. His blue-gray eyes are slightly narrowed, particularly the eye on the viewer's right, with fine radiating creases at the outer corners. His gray-brown eyebrows arch gently and taper toward the temples. He has a relatively straight nose with a rounded tip, slightly parted pink lips and a subtle smile more apparent around the eyes than at the mouth. Clean-shaven, with no beard or mustache. His receding salt-and-pepper hair is silver at the temples, with a loose wispy tuft swept upward at the front. He wears a dark charcoal suit jacket with notched lapels, a pale blue spread-collar shirt and a patterned royal blue tie. No headwear or glasses. Soft frontal lighting illuminates the upper cheeks beneath the shadowed brow ridges. Warm, softly blurred brown architectural background.",
+  "fact_review": {
+    "status": "skipped",
+    "revised": false
+  },
+  "copy_rule": "portrait_classics_short_v5",
+  "research": {
+    "as_of": "2026-12-12",
+    "mode": "web_search",
+    "name": "蒂姆·伯纳斯-李",
+    "display_name": "蒂姆·伯纳斯-李",
+    "name_source": "https://en.wikipedia.org/wiki/Tim_Berners-Lee",
+    "identity_check": {
+      "input": "蒂姆·伯纳斯-李",
+      "qid": "Q80",
+      "reason": "与指定人物编号一致"
+    },
+    "lifespan": "1955年—至今",
+    "status": "living",
+    "facts": [
+      {
+        "subject": "蒂姆·伯纳斯-李",
+        "claim": "1990年11月，蒂姆·伯纳斯-李与CERN同事罗伯特·卡约（Robert Cailliau）共同提出正式的万维网项目方案。到当年圣诞节前，伯纳斯-李已经实现了HTML、HTTP和URL，并开发出第一台万维网服务器和兼具浏览、编辑功能的WorldWideWeb程序。",
+        "url": "https://home.cern/world-wide-web-35"
+      },
+      {
+        "subject": "蒂姆·伯纳斯-李",
+        "claim": "伯纳斯-李回忆，开发第一款浏览器时，他选用了NeXT计算机，用Objective-C编程。系统已有制作菜单的工具和所见即所得的文字处理组件，他通过派生系统的Text对象来增加超文本功能，把在其他平台上可能需要一年的工作缩短到几个月。",
+        "url": "https://www.w3.org/People/Berners-Lee/WorldWideWeb.html"
+      },
+      {
+        "subject": "蒂姆·伯纳斯-李",
+        "claim": "伯纳斯-李设计的浏览器允许用户直接制作链接：先浏览到目标页面，按Command+M记下地址，再回到正在撰写的文档，选中文字并按Command+L，就能把文字链接到目标页面。若只标记目标页面中的一段文字，程序还会为这段文字创建锚点、分配标识符并记住其地址。",
+        "url": "https://www.w3.org/People/Berners-Lee/WorldWideWeb.html"
+      },
+      {
+        "subject": "蒂姆·伯纳斯-李",
+        "claim": "1990年底，伯纳斯-李在CERN办公室里直接用一台NeXT计算机编写代码，并让它运行世界上第一台万维网服务器。为防止有人误关机器，计算机上贴着用红墨水手写的警告，说明这是服务器，切勿断电。第一个网站的地址是info.cern.ch，网页介绍了万维网项目、超文本和搭建服务器的方法。",
+        "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
+      },
+      {
+        "subject": "蒂姆·伯纳斯-李",
+        "claim": "最初的图形浏览器只能在NeXT计算机上运行。为让其他平台的用户也能访问万维网，在CERN实习的学生妮可拉·佩洛（Nicola Pellow）编写了行模式浏览器。1991年3月，伯纳斯-李向CERN同事提供包括这款浏览器、服务器软件和开发程序库在内的软件包，同年8月又在互联网新闻组公布了万维网软件。",
+        "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tim_Berners-Lee",
+      "https://lemelson.mit.edu/resources/tim-berners",
+      "https://apnews.com/article/5f2f92509d12c167bd21d9f0964b2625",
+      "https://home.cern/world-wide-web-35",
+      "https://www.w3.org/People/Berners-Lee/WorldWideWeb.html",
+      "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/",
+      "https://zh.wikipedia.org/wiki/%E8%92%82%E5%A7%86%C2%B7%E4%BC%AF%E7%BA%B3%E6%96%AF-%E6%9D%8E",
+      "https://www.wikidata.org/wiki/Q80"
+    ],
+    "birth_source": "https://lemelson.mit.edu/resources/tim-berners",
+    "status_source": "https://apnews.com/article/5f2f92509d12c167bd21d9f0964b2625",
+    "wiki": {
+      "qid": "Q80",
+      "title": "蒂姆·伯纳斯-李",
+      "names": [
+        "蒂姆·伯纳斯-李",
+        "Tim Berners-Lee",
+        "提姆·柏納-李",
+        "Sir Timothy John Berners-Lee",
+        "Timothy John Berners-Lee",
+        "TimBL"
+      ],
+      "descriptions": [
+        "English computer scientist (born 1955)",
+        "英国计算机科学家",
+        "英國電腦科學家",
+        "英國電腦科學家，全球資訊網的發明者"
+      ],
+      "name": "蒂姆·伯纳斯-李",
+      "birth": "1955",
+      "death": "",
+      "status": "living",
+      "url": "https://zh.wikipedia.org/wiki/%E8%92%82%E5%A7%86%C2%B7%E4%BC%AF%E7%BA%B3%E6%96%AF-%E6%9D%8E",
+      "extract": "蒂莫西·约翰·伯纳斯-李爵士，OM KBE FRS FREng FRSA FBCS（英語：Sir Timothy John Berners-Lee，1955年6月8日—），暱稱為蒂姆·伯纳斯-李（Tim Berners-Lee），英国计算机科学家。他是万维网的发明者，開發了世界上第一个网站和第一个网页浏览器，让普通用户能够访问和浏览网页。1990年12月25日，他成功利用網際網路实现了超文本传输协议客戶端与服务器的第一次通讯。\n伯纳斯-李是万维网联盟的主席，1994年创立了万维网联盟，为关注万维网发展而创办的组织。他也是万维网基金会的创办人。伯纳斯-李曾任麻省理工学院计算机科学及人工智能实验室创办主席及高级研究员。同时，伯纳斯-李是网页科学研究倡议会的总监，也是麻省理工学院集體智慧中心咨询委员会成员。2011年，他被任命為福特基金會的董事會成員。2004年，英女皇伊丽莎白二世向伯纳斯-李颁发大英帝国爵級司令勋章。2009年4月，他获选为美国国家科学院外籍院士。2017年，他因“发明了万维网、第一个浏览器，以及使万维网得以扩展的基础协议及算法”而获得2016年度的图灵奖。他被《時代》雜誌列為時代100人：本世紀最重要的人物。\n\n\n== 早期生活和教育 ==\n伯纳斯-李出生於英國倫敦，父母分別為瑪麗·李·柏內茲-李（Mary Lee Berners-Lee，1924–2017）與康韋·柏內茲-李（Conway Berners-Lee，1921–2019），兩人皆為數學家與電腦科學家。他的父母均來自伯明罕，並曾參與首款商用電腦曼切斯特1型的開發工作。他有三名弟妹，其中一位弟弟麥克是生態學與氣候變遷管理教授。\n柏內茲-李曾就讀希恩山小學，隨後於1969年至1973年間就讀伊曼紐爾學校。他在童年時期是一名熱衷的鐵道迷，並在擺弄模型鐵路過程中學習電子學知識。1976年，柏內茲-李畢業於牛津大學王后學院，並獲得物理學一級榮譽學位。在校期間，他曾利用從維修店購買的舊電視機組裝成一部電腦。\n\n\n== 職業與研究 ==\n\n畢業後，柏內茲-李在位於多塞特郡普爾的Plessey電信公司擔任工程師。1978年，他加入位於多塞特郡費恩當的D. G. Nash公司，並在那裡協助開發了用於印表機的排版軟體。\n1980年6月至12月期間，柏內茲-李以獨立承包人的身分在歐洲核子研究組織（CERN）工作。在日內瓦期間，他提出了一個基於超文本概念的專案，旨在促進研究人員之間資訊的分享與更新。為了進行演示，他建構了一個名為ENQUIRE的雛型系統。\n1980年底離開CERN後，他前往位於多塞特郡伯恩茅斯的John Poole's Image Computer Systems, Ltd任職。他負責掌管該公司的技術部門長達三年。他所參與的專案是一個远程过程调用，這賦予了他计算机网络方面的經驗。1984年，他以研究員的身分重返CERN…",
+      "entity_url": "https://www.wikidata.org/wiki/Q80"
+    },
+    "ambiguous": false
+  },
+  "portrait_asset": "selected-photo",
+  "portrait_source": {
+    "file": "portrait_source_82d65393cb289d1dd7f6ad4c51f0015a705c14c3d7b5b5814a5d4051f5c53f9f.jpg",
+    "sha256": "82d65393cb289d1dd7f6ad4c51f0015a705c14c3d7b5b5814a5d4051f5c53f9f",
+    "credit": "画像来源：维基共享资源 Sir Tim Berners-Lee (cropped).jpg（Paul Clarke，CC BY-SA 4.0） https://commons.wikimedia.org/wiki/File:Sir_Tim_Berners-Lee_(cropped).jpg https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

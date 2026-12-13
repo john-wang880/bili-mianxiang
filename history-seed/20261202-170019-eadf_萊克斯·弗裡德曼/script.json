@@ -1,0 +1,155 @@
+{
+  "topic": "萊克斯·弗裡德曼",
+  "title": "他让两套系统在同一辆车里算转向",
+  "cover_text": "萊克斯·弗裡德曼",
+  "scenes": [
+    {
+      "image_prompt": "",
+      "lines": [
+        "萊克斯·弗裡德曼（1983年—至今）。",
+        "照片里，他穿着黑西装，领带旁夹着麦克风，身后的黑板上写着算式。",
+        "他两道眉毛颜色深，靠鼻梁的一端略粗，往外走得比较平，到眉尾才收细。",
+        "《麻衣相法》的图把两眉之间标作命宫，按传统相法的讲法，他眉势平顺，眉头又不挤，主性子稳，做事有自己的章法。",
+        "2014年，弗裡德曼在德雷塞尔大学完成博士论文，研究一件很具体的事：登录之后，怎么知道接着用电脑的还是同一个人？",
+        "他拿打字的节奏、移动鼠标的方式，还有平时怎么用应用程序当线索，持续核验用户身份。",
+        "他用67名桌面电脑用户和200名移动设备用户的数据测试了这套系统。",
+        "到了麻省理工学院，他和团队给23辆特斯拉和6辆其他品牌的车装上采集设备。",
+        "他们把日常开车时录到的视频，和当时的车辆状态、驾驶员的反馈对起来，看人们平常怎么用辅助驾驶。",
+        "他和合作者还研究过，能不能从眼睛看出驾驶员手头的任务有多费神。",
+        "2018年发表的一篇论文里，92名受试者做了三档难度的任务，团队用两种办法分析视频。",
+        "一种追踪瞳孔的位置，另一种让神经网络直接看眼部画面。",
+        "单凭视频来分辨任务属于哪一档，后一种办法的准确率是86.1%。",
+        "同年8月，他发布了和物理学教授马克斯·泰格马克的对谈《生命3.0》，那场对谈原本是麻省理工一门通用人工智能课的一部分。",
+        "2019年，弗裡德曼和合作者用一辆特斯拉 Model S 做演示，仪表台上架着一只罗技 C920 摄像头，专拍车前的路。",
+        "车里加装的一台小电脑用这些画面来算该怎么打方向，再跟特斯拉辅助驾驶系统给出的转向建议做比较。",
+        "两边差得太多，中控屏就显示警告。",
+        "他们把这套原型写进论文《Arguing Machines》，题目说的就是两套系统在车里争论。",
+        "同年，他在一份未经同行评审的报告里提出，使用特斯拉辅助驾驶时，驾驶员仍能保持专注。",
+        "杜克大学教授米西·卡明斯质疑这份报告的研究方法，报告后来也从麻省理工的网站撤了下来。",
+        "那年4月12日，他发布播客第18期，来宾是埃隆·马斯克。",
+        "弗裡德曼把团队对驾驶员警觉性的研究带进访谈，问马斯克，特斯拉怎么监测驾驶员的注意力。"
+      ]
+    }
+  ],
+  "desc": "萊克斯·弗裡德曼（1983年—至今）。他和合作者在一辆特斯拉上比较两套系统的转向建议，差得太多，中控屏就显示警告。他也研究能不能从眼部视频看出一项任务有多费神，后来在播客里问马斯克，特斯拉怎样监测驾驶员的注意力。",
+  "tags": [
+    "萊克斯·弗裡德曼",
+    "人工智能",
+    "辅助驾驶",
+    "驾驶员监测",
+    "科技播客",
+    "麻省理工",
+    "一日一面相"
+  ],
+  "portrait_prompt": "Naturalistic portrait painting based on the supplied photograph. Show a youthful adult man with a slightly elongated oval face, a tapered jaw, dark-looking eyes, and dark, mostly straight eyebrows that narrow toward the outer ends. He has a straight-looking nose, no visible beard or mustache, and short dark hair clipped closer at the sides. Dress him in the contemporary black suit, white collared shirt, and black necktie shown in the photograph, with a small clip-on microphone beside the tie. No glasses or headwear. Place him in front of a chalkboard with handwritten formulas.",
+  "fact_review": {
+    "status": "passed",
+    "revised": false
+  },
+  "copy_rule": "spoken_zh_v4",
+  "research": {
+    "as_of": "2026-12-03",
+    "mode": "web_search",
+    "name": "萊克斯·弗裡德曼",
+    "display_name": "萊克斯·弗裡德曼",
+    "name_source": "https://zh.wikipedia.org/wiki/%E8%8E%B1%E5%85%8B%E6%96%AF%C2%B7%E5%BC%97%E9%87%8C%E5%BE%B7%E6%9B%BC",
+    "identity_check": {
+      "input": "萊克斯·弗裡德曼",
+      "qid": "Q76448707",
+      "reason": "同一人物条目"
+    },
+    "lifespan": "1983年—至今",
+    "status": "living",
+    "facts": [
+      {
+        "subject": "莱克斯·弗里德曼",
+        "claim": "2014年，莱克斯·弗里德曼在德雷塞尔大学完成博士论文，研究如何利用打字节奏、鼠标移动和应用使用习惯等行为信号持续核验用户身份，并用67名桌面电脑用户和200名移动设备用户的数据测试了系统。",
+        "url": "https://researchdiscovery.drexel.edu/esploro/outputs/doctoral/Learning-of-Identity-from-Behavioral-Biometrics/991014632249004721"
+      },
+      {
+        "subject": "莱克斯·弗里德曼",
+        "claim": "莱克斯·弗里德曼是麻省理工学院先进车辆技术研究报告的第一作者。团队给23辆特斯拉和6辆其他品牌汽车安装采集设备，把真实道路上的视频与车辆状态、驾驶员特征和使用反馈结合起来，研究驾驶员如何使用辅助驾驶功能。",
+        "url": "https://arxiv.org/abs/1711.06976"
+      },
+      {
+        "subject": "莱克斯·弗里德曼",
+        "claim": "2018年，莱克斯·弗里德曼与杰克·特威利格、贝内迪克特·耶尼克发表了 DeepTraffic 项目论文。他们让参赛者在密集交通模拟器里调整深度强化学习模型的超参数；当时竞赛已收到超过2.4万份提交，团队用这些提交比较不同设置的表现。",
+        "url": "https://arxiv.org/abs/1801.02805"
+      },
+      {
+        "subject": "莱克斯·弗里德曼",
+        "claim": "2018年，莱克斯·弗里德曼与合作者比较了两种从驾驶视频估计认知负荷的方法：一种追踪瞳孔位置，另一种让三维卷积神经网络直接读取眼部画面。在92名受试者的三档任务测试中，后一种方法仅凭视频就达到86.1%的分类准确率。论文获当年 CHI 会议荣誉提名。",
+        "url": "https://artefacts-discovery.researcher.life/full_text/DA-2/fe/fe4cbb22653e3959bbc52715f7329236/full_text/513429a9a4ddc95c44dad54d5680aa23.pdf#page=1"
+      },
+      {
+        "subject": "莱克斯·弗里德曼",
+        "claim": "2018年8月26日，莱克斯·弗里德曼发布了与麻省理工学院物理学教授马克斯·泰格马克的对谈《生命3.0》。这场对谈原是麻省理工学院通用人工智能课程的一部分。",
+        "url": "https://lexfridman.com/max-tegmark/"
+      },
+      {
+        "subject": "莱克斯·弗里德曼",
+        "claim": "2019年4月12日，莱克斯·弗里德曼发布了对埃隆·马斯克的第18期播客访谈。弗里德曼把自己团队对驾驶员警觉性的研究带进访谈，并向马斯克询问了特斯拉如何监测驾驶员注意力。",
+        "url": "https://www.youtube.com/watch?v=dEv99vxKjVI"
+      },
+      {
+        "subject": "莱克斯·弗里德曼",
+        "claim": "2019年，莱克斯·弗里德曼与合作者在一辆特斯拉 Model S 上演示了《Arguing Machines》论文中的原型：仪表台上的罗技 C920 拍摄前方道路，英伟达 Jetson TX2 运行转向预测模型；当模型与 Autopilot 的转向建议相差过大时，中控屏就会显示警告。",
+        "url": "https://openaccess.thecvf.com/content_CVPRW_2019/papers/Autonomous%20Driving/Fridman_Arguing_Machines_Human_Supervision_of_Black_Box_AI_Systems_That_CVPRW_2019_paper.pdf#page=1"
+      },
+      {
+        "subject": "莱克斯·弗里德曼",
+        "claim": "2026年，莱克斯·弗里德曼在播客第494期追问英伟达首席执行官黄仁勋，为何明知成本会上升，仍决定把 CUDA 加进 GeForce 显卡。黄仁勋回忆，英伟达想借每年售出的数百万块显卡扩大 CUDA 的装机基础，同时通过到大学推广、写书和开课来吸引开发者。",
+        "url": "https://lexfridman.com/jensen-huang-transcript"
+      },
+      {
+        "subject": "莱克斯·弗里德曼",
+        "claim": "2026年12月1日，莱克斯·弗里德曼发布播客第506期，采访 AI Futures Project 执行主任丹尼尔·科科塔伊洛，讨论超级人工智能可能带来的风险、AI 对就业的影响，以及科科塔伊洛离开 OpenAI 的经过。",
+        "url": "https://lexfridman.com/daniel-kokotajlo"
+      }
+    ],
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E8%8E%B1%E5%85%8B%E6%96%AF%C2%B7%E5%BC%97%E9%87%8C%E5%BE%B7%E6%9B%BC",
+      "https://lexfridman.com/daniel-kokotajlo",
+      "https://researchdiscovery.drexel.edu/esploro/outputs/doctoral/Learning-of-Identity-from-Behavioral-Biometrics/991014632249004721",
+      "https://arxiv.org/abs/1711.06976",
+      "https://arxiv.org/abs/1801.02805",
+      "https://artefacts-discovery.researcher.life/full_text/DA-2/fe/fe4cbb22653e3959bbc52715f7329236/full_text/513429a9a4ddc95c44dad54d5680aa23.pdf#page=1",
+      "https://lexfridman.com/max-tegmark/",
+      "https://www.youtube.com/watch?v=dEv99vxKjVI",
+      "https://openaccess.thecvf.com/content_CVPRW_2019/papers/Autonomous%20Driving/Fridman_Arguing_Machines_Human_Supervision_of_Black_Box_AI_Systems_That_CVPRW_2019_paper.pdf#page=1",
+      "https://lexfridman.com/jensen-huang-transcript",
+      "https://www.wikidata.org/wiki/Q76448707"
+    ],
+    "birth_source": "https://zh.wikipedia.org/wiki/%E8%8E%B1%E5%85%8B%E6%96%AF%C2%B7%E5%BC%97%E9%87%8C%E5%BE%B7%E6%9B%BC",
+    "status_source": "https://lexfridman.com/daniel-kokotajlo",
+    "wiki": {
+      "qid": "Q76448707",
+      "title": "莱克斯·弗里德曼",
+      "names": [
+        "莱克斯·弗里德曼",
+        "Lex Fridman",
+        "萊克斯·弗裡德曼",
+        "Alexei \"Lex\" Fridman",
+        "Alexei Fridman"
+      ],
+      "descriptions": [
+        "American computer scientist and podcaster",
+        "研究者"
+      ],
+      "name": "萊克斯·弗裡德曼",
+      "birth": "1983",
+      "death": "",
+      "status": "living",
+      "url": "https://zh.wikipedia.org/wiki/%E8%8E%B1%E5%85%8B%E6%96%AF%C2%B7%E5%BC%97%E9%87%8C%E5%BE%B7%E6%9B%BC",
+      "extract": "萊克斯·弗裡德曼（英語：Lex Fridman /ˈfriːdmən/；1983年8月15日—）是美國計算機科學家與播客節目主持人。其主持的《萊克斯·弗裡德曼播客》自2018年開播至今，專訪對象涵蓋科學界、科技產業、體育界及政壇等多元領域的領軍人物。\n弗裡德曼在2019年因伊隆·馬斯克公開讚許其任職麻省理工學院期間的研究成果而廣受關注，該研究主張駕駛者使用特斯拉半自動駕駛系統時仍能維持注意力。此結論引發人工智慧領域專家質疑，且研究未經同儕審查程序。 同年弗裡德曼轉任麻省理工學院AgeLab榮譽研究員（無給職），並自2023年起出任麻省理工學院信息與決策系統實驗室（LIDS）專任研究科學家。\n\n\n== 早年生活與教育 ==\n阿列克謝·亞歷山德羅維奇·弗裡德曼出生於塔吉克蘇維埃社會主義共和國契卡洛夫斯克，成長於莫斯科。 其家族具有猶太血統。 父親亞歷山大·弗裡德曼為電漿物理學家，現任德雷克塞爾大學教授。兄長格里高利亦曾於該校任教。\n1994年前後，適逢蘇聯解體後社會動盪時期，11歲的弗裡德曼舉家自俄羅斯遷居美國芝加哥地區。 他就讀於伊利諾州內珀維爾的紐瓦克谷高中。 2010年於德雷克塞爾大學取得計算機科學學士與碩士學位， 2014年再獲該校電機工程與計算機工程博士學位。 博士論文《基於行為生物特徵的主動身份認證系統研究》由摩西·卡姆與史蒂文·韋伯共同指導，主要探討「桌面電腦與移動設備的主動身份認證機制」。\n\n\n== 職業生涯 ==\n\n\n=== 麻省理工時期 ===\n2014年，弗裡德曼受聘於谷歌繼續其博士論文關於人工智慧身份認證的研究，但僅任職六個月便離職，坦言更鍾情「學術環境中自由探索的研究模式」。 2015年轉赴麻省理工AgeLab，專注「運用心理學與大數據分析解構駕駛行為」。\n2019年，弗裡德曼發表未經同儕審查的特斯拉自動駕駛系统研究報告，主張半自動駕駛系統使用者仍能保持專注，此結論與既有的人機互動研究相左。研究發表後，弗裡德曼受邀至特斯拉總部專訪伊隆·馬斯克。該研究遭杜克大學教授、美國國家公路交通安全管理局顧問米西·卡明斯質疑方法論存在重大缺陷，人工智慧專家阿尼瑪·阿南德庫瑪建議應先進行同儕審查再尋求媒體曝光。 馬斯克專訪播出後，其播客流量顯著攀升，惟該研究最終從麻省理工官網撤下。\n此後弗裡德曼離開AgeLab，轉任麻省理工航空航天系榮譽研究員（無給職）。 2023年起，出任麻省理工學院信息與決策系統實驗室（LIDS）專任研究科學家。\n\n\n=== 《萊克斯·弗裡德曼播客》 ===\n弗裡德曼於2018年創立該播客節目，原名《人工智慧播客》，2020年更名為現稱。 節目嘉賓涵蓋伊隆·馬斯克、亞馬遜公司創辦人傑夫·貝佐斯、唐納·川普、Facebook共同創始人馬克·祖克柏、弗拉基米爾·澤倫斯基、維基百科聯合創始人吉米·威爾斯、演員馬修·麥康納、饒舌歌手肯伊·威斯特、導演奧利佛·史東…",
+      "entity_url": "https://www.wikidata.org/wiki/Q76448707"
+    },
+    "ambiguous": false
+  },
+  "portrait_asset": "selected-photo",
+  "portrait_source": {
+    "file": "portrait_source_eec66cfc606fe9c0363b93214a9c6a0adcc7c567561b6bad90c3c0671d20a1b4.png",
+    "sha256": "eec66cfc606fe9c0363b93214a9c6a0adcc7c567561b6bad90c3c0671d20a1b4",
+    "credit": "画像来源：维基共享资源 Lex Fridman teaching at MIT in 2018.png（lexfridman，CC0）"
+  }
+}

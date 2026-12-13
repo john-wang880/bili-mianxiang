@@ -1,0 +1,198 @@
+{
+  "topic": "李飞飞",
+  "title": "李飞飞让图像识别模型有了共同标尺",
+  "cover_text": "李飞飞",
+  "scenes": [
+    {
+      "image_prompt": "",
+      "lines": [
+        "李飞飞（1976年—至今）。",
+        "斯坦福大学计算机科学系首任红杉讲席教授。",
+        "她是ImageNet项目的首席研究员。",
+        "她与团队发起了图像识别挑战赛。",
+        "不同团队由此能在同一基准上比较模型。",
+        "照片中，她的双眉微弯，眉尾渐细。",
+        "传统相学把舒展的眉形解作性情平和。",
+        "她双眼朝前，视线集中。",
+        "传统相学称目光清定为有神。",
+        "在相学里，有神主心志坚定。",
+        "2007年，她在普林斯顿大学任助理教授。",
+        "她在那里着手建设ImageNet。",
+        "她想让计算机识别现实世界里的物体。",
+        "为此，她要建立大规模的标注图像库。",
+        "团队先请普林斯顿本科生标注和核验图像。",
+        "这项工作进展缓慢。",
+        "团队转用亚马逊的众包平台。",
+        "平台名为Mechanical Turk。",
+        "她与合作者后来回顾了这段众包工作。",
+        "2007至2009年，约五万人参与。",
+        "他们来自167个国家。",
+        "2009年，她与邓嘉等人发表项目论文。",
+        "团队借用WordNet的语义层级组织图像。",
+        "同一概念的不同叫法归入一个同义词集。",
+        "团队按这些概念给图像分组。",
+        "论文中的版本已有约320万张图像。",
+        "这些图像覆盖了5247个同义词集。",
+        "官网的完整索引覆盖约1420万张图像。",
+        "其中有21841个同义词集。",
+        "2010年，她和团队发起大规模视觉识别挑战赛。",
+        "分类赛没有把整个图像库用作赛题。",
+        "比赛数据覆盖一千个物体类别。",
+        "带标签的训练图像向各队公开。",
+        "测试图像也发给各队，但不公开标准答案。",
+        "各队用自己的模型预测测试图像的类别。",
+        "他们把预测结果提交给评测服务器。",
+        "服务器按标准答案统一打分。",
+        "从2012年起，分类赛统一用Top-5错误率。",
+        "这个指标也叫前五错误率。",
+        "模型对每张图像最多给出五个候选类别。",
+        "正确类别不必排在第一位。",
+        "只要一个候选符合标准标签，就不算错。",
+        "没有候选命中，这张图就算识别错误。",
+        "错图占全部测试图像的比例，就是错误率。",
+        "各队做同一套题，按同一规则计分。",
+        "这样，各队成绩就能直接比较。",
+        "2012年，夺冠模型是深度卷积神经网络。",
+        "获胜模型的前五错误率是15.3%。",
+        "第二名的前五错误率是26.2%。",
+        "同一场测试中，两队相差10.9个百分点。",
+        "2025年，她获伊丽莎白女王工程奖。",
+        "这项荣誉由她与另外六人共享。",
+        "颁奖机构特别提到她创建的ImageNet。",
+        "数百万张标注图像用于视觉算法训练和评估。"
+      ]
+    }
+  ],
+  "desc": "李飞飞（1976年—至今）。斯坦福大学计算机科学系首任红杉讲席教授。她与团队用众包标注ImageNet图像。分类赛覆盖一千个物体类别，各队使用同一批测试图像。自2012年起，分类赛统一按前五错误率计分。2012年，前两名相差10.9个百分点。",
+  "tags": [
+    "李飞飞",
+    "Fei-Fei Li",
+    "ImageNet",
+    "图像识别",
+    "计算机视觉",
+    "众包标注",
+    "模型评测",
+    "前五错误率"
+  ],
+  "portrait_prompt": "Paint a portrait of a woman in early middle age as she appears in the supplied photograph. She has an oval face with a softly tapered chin, dark almond-shaped eyes, gently arched brows, and a straight nose with a rounded tip. Her shoulder-length dark brown hair is side-parted and lightly layered around her face. She wears a contemporary deep-blue buttoned top beneath a dark jacket with blue trim. She has no facial hair and wears no headwear.",
+  "fact_review": {
+    "status": "passed",
+    "revised": true
+  },
+  "copy_rule": "direct_narration_v1",
+  "research": {
+    "as_of": "2026-11-30",
+    "mode": "web_search",
+    "name": "李飞飞",
+    "display_name": null,
+    "name_source": null,
+    "identity_check": {
+      "input": "李飞飞",
+      "qid": "Q18686107",
+      "reason": "同一人物条目"
+    },
+    "lifespan": "1976年—至今",
+    "status": "living",
+    "facts": [
+      {
+        "subject": "李飞飞",
+        "claim": "李飞飞是斯坦福大学计算机科学系首任红杉讲席教授，也是斯坦福以人为本人工智能研究院（HAI）的创始联席主任之一。",
+        "url": "https://profiles.stanford.edu/fei-fei-li"
+      },
+      {
+        "subject": "李飞飞",
+        "claim": "2007年，李飞飞在普林斯顿大学任助理教授期间着手建设 ImageNet，希望用大规模标注图像推动计算机识别现实世界中的物体。",
+        "url": "https://alumni.princeton.edu/stories/fei-fei-li-woodrow-wilson-award?itid=lk_inline_enhanced-template"
+      },
+      {
+        "subject": "李飞飞",
+        "claim": "李飞飞团队起初请普林斯顿大学本科生标注和核验图像，发现进度太慢后改用亚马逊 Mechanical Turk 众包平台。她与合作者回顾称，2007至2009年间，约5万名来自167个国家的众包工作者参与了标注和核验。",
+        "url": "https://www.amacad.org/publication/daedalus/searching-computer-vision-north-stars"
+      },
+      {
+        "subject": "李飞飞",
+        "claim": "2009年，李飞飞与邓嘉等人发表 ImageNet 论文。团队借用 WordNet 的语义层级组织图像；论文报告的版本有约320万张图像，覆盖5247个同义词集，每个同义词集代表一个概念。",
+        "url": "https://www.image-net.org/static_files/papers/imagenet_cvpr09.pdf"
+      },
+      {
+        "subject": "李飞飞",
+        "claim": "李飞飞担任 ImageNet 项目的首席研究员。项目官网列出的完整图像库索引包含14,197,122张图像和21,841个同义词集；挑战赛并未把整个图像库用作分类赛题。",
+        "url": "https://www.image-net.org/about.php/"
+      },
+      {
+        "subject": "李飞飞",
+        "claim": "2010年，李飞飞和团队发起 ImageNet 大规模视觉识别挑战赛（ILSVRC），让不同团队在同一个基准上比较各自模型的识别表现。",
+        "url": "https://www.princeton.edu/news/2025/10/03/hallways-princeton-fascination-human-mind-unlocked-power-deep-learning"
+      },
+      {
+        "subject": "李飞飞",
+        "claim": "李飞飞与合作者在挑战赛论文中说明，图像分类赛使用的是覆盖1000个物体类别的比赛数据，而不是整个 ImageNet。赛事公开带标注的训练图像；测试图像也发给参赛者，但评分时不公开答案，团队须将模型预测提交给评测服务器。",
+        "url": "https://arxiv.org/html/1409.0575"
+      },
+      {
+        "subject": "李飞飞",
+        "claim": "李飞飞与合作者在挑战赛论文中解释了分类赛的 Top-5 错误率：模型对每张图像最多给出五个候选类别，只要其中一个与标准标签相符就不算错；五个都未命中的图像所占比例就是错误率。自2012年起，分类比赛统一采用这一指标。",
+        "url": "https://arxiv.org/html/1409.0575"
+      },
+      {
+        "subject": "李飞飞",
+        "claim": "在李飞飞团队发起的挑战赛中，2012年获胜的深度卷积神经网络在同一分类测试上的 Top-5 错误率为15.3%，第二名为26.2%，相差10.9个百分点。",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf"
+      },
+      {
+        "subject": "李飞飞",
+        "claim": "2025年，李飞飞与另外六人共同获得伊丽莎白女王工程奖。颁奖机构特别指出，她创建的 ImageNet 为训练和评估计算机视觉算法提供了数以百万计的标注图像。",
+        "url": "https://qeprize.org/news/2025-queen-elizabeth-prize-for-engineering-awarded-for-modern-machine-learning"
+      }
+    ],
+    "sources": [
+      "https://interfaces.che.wisc.edu/fei-fei-li/",
+      "https://profiles.stanford.edu/fei-fei-li",
+      "https://alumni.princeton.edu/stories/fei-fei-li-woodrow-wilson-award?itid=lk_inline_enhanced-template",
+      "https://www.amacad.org/publication/daedalus/searching-computer-vision-north-stars",
+      "https://www.image-net.org/static_files/papers/imagenet_cvpr09.pdf",
+      "https://www.image-net.org/about.php/",
+      "https://www.princeton.edu/news/2025/10/03/hallways-princeton-fascination-human-mind-unlocked-power-deep-learning",
+      "https://arxiv.org/html/1409.0575",
+      "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+      "https://qeprize.org/news/2025-queen-elizabeth-prize-for-engineering-awarded-for-modern-machine-learning",
+      "https://zh.wikipedia.org/wiki/%E6%9D%8E%E9%A3%9B%E9%A3%9B",
+      "https://www.wikidata.org/wiki/Q18686107"
+    ],
+    "birth_source": "https://interfaces.che.wisc.edu/fei-fei-li/",
+    "status_source": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E9%A3%9B%E9%A3%9B",
+    "wiki": {
+      "qid": "Q18686107",
+      "title": "李飛飛",
+      "names": [
+        "李飛飛",
+        "Fei-Fei Li",
+        "李飞飞",
+        "Fei Fei Li",
+        "L. Fei-Fei",
+        "Li Fei-Fei",
+        "Feifei Li"
+      ],
+      "descriptions": [
+        "American computer scientist",
+        "美國計算機科學家",
+        "美国计算机科学家",
+        "美國計算機科學家"
+      ],
+      "name": "李飞飞",
+      "birth": "1976",
+      "death": "",
+      "status": "living",
+      "url": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E9%A3%9B%E9%A3%9B",
+      "extract": "李飛飛（1976年7月3日—），斯坦福大學首位红杉讲席教授，美國国家工程院院士，美国国家医学院院士，\n美国文理科学院（美国艺术与科学院）院士。曾任職於斯坦福大學人工智能實驗室（SAIL） 、斯坦福視覺實驗室。现为ImageNet的首席科學家和首席研究員、斯坦福以人为本人工智能研究院（HAI）院长、AI4ALL联合创始人及主席。她的研究领域涉及计算机视觉、机器学习、深度学习、認知神經科學等。\n\n\n== 生平 ==\n李飛飛1976年出生於中國大陸北京，在四川成都長大，12歲時，父親远赴美國。四年后1992年，15岁的李飞飞隨母親一起赴美国新澤西州帕西帕尼-特洛伊山，与父亲团聚并移民定居。刚到美国的最初两年，家庭生活拮据，她曾到餐馆打工，做过家庭清洁工；父母後來跟親友借錢，开了一家干洗店经营。初到美国的她需从头开始学习英语，就讀位於新澤西的帕西帕尼高中，1995年以全班第六名的成績畢業，SAT取得1250分，其中數學得滿分800分，獲得了普林斯頓大學的獎學金，进入普林斯顿大学学习；在大學期間，大多數週末她都回家到父母的干洗店幫忙工作，在校学习时课余时间也常通过电话帮助父母接待干洗店的顾客。她日后的成就令她在2017年被帕西帕尼高中列入该校的名人堂。\n1999年，她在普林斯顿大学取得物理學高级荣誉學士學位。毕业后曾赢得奖学金前往西藏研究西藏傳統藥物。2001年，她在加州理工學院開始研究生的学习和工作，师从计算机视觉业内专家Pietro Perona教授和克里斯托夫·科赫教授，主要从事神經科學和計算機科學的交叉学科研究，2003年获电機工程科学硕士学位，2005年獲同一专业的博士（PhD）学位，博士论文为\"视觉识别：计算模型与人类心理物理学（Visual Recognition: Computational Models and Human Psychophysics）\"，其博士研究獲得了美國國家科學基金會研究生獎學金和保羅與黛西新美國人獎學金的支持。\n2005年8月至2009年6月，她先后在伊利诺伊大学厄巴纳-香槟分校电气与计算机工程系和普林斯顿大学计算机科学系擔任助理教授，在这两所院校还同时兼任过心理学系的助理教授；2009年她在史丹佛大學计算机科学系擔任助理教授，並在2012年晋升為終身職的副教授、2018年晋升为终身职正教授、2019年被聘为斯坦福大学首任终身红杉讲席教授。2013年至2018年，李飞飞曾任斯坦福大学人工智能实验室主任。\n2016年，李飛飛利用她在史丹佛的學術假期，加入Google雲端人工智慧暨機器學習的中國中心團隊。2017年1月至2018年9月，出任Google副总裁，并兼任Google Cloud AI/ML首席科学家。2018年9月，她宣布返回史丹佛任教，持續參與史丹佛大學的AI議題研究，并任斯坦福以人为本人工智能研究院（HAI）院长。2020年2月…",
+      "entity_url": "https://www.wikidata.org/wiki/Q18686107"
+    },
+    "ambiguous": false
+  },
+  "portrait_asset": "Q18686107",
+  "portrait_source": {
+    "file": "portrait_source_462704e2846a40cc5002020250a755a4c9215a2979acbf738c85f3d65f91772e.jpg",
+    "sha256": "462704e2846a40cc5002020250a755a4c9215a2979acbf738c85f3d65f91772e",
+    "credit": "画像来源：维基共享资源 Fei-Fei Li at AI for Good 2017.jpg（ITU Pictures，CC BY 2.0）"
+  }
+}

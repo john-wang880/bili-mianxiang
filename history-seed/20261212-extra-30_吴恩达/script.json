@@ -1,0 +1,178 @@
+{
+  "topic": "吴恩达",
+  "title": "吴恩达：眉眼斜得明显，鼻梁怎么看着这么直？",
+  "cover_text": "吴恩达",
+  "scenes": [
+    {
+      "section": "identity",
+      "image_prompt": "",
+      "lines": [
+        "吴恩达，一九七六年至今。"
+      ]
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "他在斯坦福大学教计算机科学，把机器学习课搬到了网上。"
+      ],
+      "section": "intro",
+      "source_url": "https://engineering100.stanford.edu/stories/designing-for-the-future"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "从面相上来看，吴恩达的头微微往画面右边偏，鼻梁看着却几乎是竖直的。",
+        "画面左边那只眼睛的下眼皮，差不多跟右边那只眼睛的上眼皮齐平。",
+        "《神相水镜集》里有篇《论眉》，讲到了眉毛的起伏。",
+        "照片里，画面左边这道眉毛起伏更明显，从眉头往外先往上挑，过了黑眼珠上方，就往下弯了。",
+        "右边那道眉毛，从眉头到黑眼珠上方，几乎是平的。",
+        "两道眉毛弯得不一样，可把中间挨得最近的两个眉头一比，还是左高右低。"
+      ],
+      "section": "portrait",
+      "feature": "两眼的高低差和两道眉毛的起伏",
+      "classic_source": "《神相水镜集》上册卷一·《论眉》·扫描第49页",
+      "book_basis": "《神相水镜集》里有篇《论眉》，讲到了眉毛的起伏。",
+      "photo_detail": "照片里，画面左边这道眉毛起伏更明显，从眉头往外先往上挑，过了黑眼珠上方，就往下弯了。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "《神相全编》的《十二宫诀》说，命宫在两眉之间，山根之上。",
+        "照片里，两个眉头之间那一小块亮处，就在书里说的命宫位置。",
+        "这块亮处往上跟额头连成一片，往下就到了山根，也就是鼻梁的上端。",
+        "到了两个内眼角之间，两旁的颜色深了，中间的亮处也就收窄了。",
+        "鼻尖上也有一小块亮光，就在这条窄窄的亮带正下方。",
+        "两只眼睛连起来是斜的，夹在两眼之间的这道亮光，却几乎直上直下。"
+      ],
+      "section": "portrait",
+      "feature": "从眉间到鼻梁逐渐收窄的亮面",
+      "classic_source": "《神相全编》卷一·《十二宫诀·一命宫》·扫描第67页",
+      "book_basis": "《神相全编》的《十二宫诀》说，命宫在两眉之间，山根之上。",
+      "photo_detail": "照片里，两个眉头之间那一小块亮处，就在书里说的命宫位置。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "这道亮光，右边的边界比左边清楚。",
+        "《神相水镜集》讲五岳，把鼻子叫作中岳，两边的颧部分别叫东岳和西岳。",
+        "对照照片上这三个位置，画面左边的颧部跟鼻梁差不多一样亮，右边的颧部就暗一些。",
+        "左边脸颊和鼻梁之间，只隔着一道很浅的阴影，鼻梁的边儿就显得有点模糊。",
+        "右边从内眼角往下，紧挨着鼻梁有一道深色的影子，一直延伸到鼻翼上方。",
+        "乍看像是鼻梁上画了条直线，细看，那条线其实是右边这道阴影的边缘。",
+        "到了鼻尖，这道阴影才顺着鼻尖的弧度拐了个弯。",
+        "吴恩达微微仰着脸，从这个角度，圆圆的鼻尖底下，两个鼻孔都看得见。",
+        "就在那条直线底下，两个鼻孔跟上面那双眼睛一样，也是左边高一点，右边低一点。"
+      ],
+      "section": "portrait",
+      "feature": "两侧颧部与鼻梁的明暗差和鼻尖下方的高低差",
+      "classic_source": "《神相水镜集》上册卷一·五岳、四渎及《五岳论》·扫描第17页",
+      "book_basis": "《神相水镜集》讲五岳，把鼻子叫作中岳，两边的颧部分别叫东岳和西岳。",
+      "photo_detail": "对照照片上这三个位置，画面左边的颧部跟鼻梁差不多一样亮，右边的颧部就暗一些。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "二〇一一年，斯坦福大学在网上向公众免费开放了三门课，吴恩达的机器学习课就是其中一门。",
+        "学员可以在网上看视频、交作业，作业由电脑自动批改。",
+        "通过考核，还能拿到一份结课证明。"
+      ],
+      "section": "life",
+      "source_url": "https://ai.stanford.edu/~ang/papers/mooc14-OriginsOfModernMOOC.pdf"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "这门课用的教学平台，学生也参与了开发。",
+        "詹妮弗·威多姆教数据库，用的也是这个平台。"
+      ],
+      "section": "life",
+      "source_url": "https://engineering100.stanford.edu/stories/designing-for-the-future"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "二〇一二年，吴恩达和达芙妮·科勒一起创办了在线教育平台Coursera。"
+      ],
+      "section": "life",
+      "source_url": "https://en.wikipedia.org/wiki/Andrew_Ng"
+    }
+  ],
+  "visual_argument": {
+    "impression": "吴恩达的头微微往画面右边偏，鼻梁看着却几乎是竖直的。",
+    "contrast": "两只眼睛连起来是斜的，夹在两眼之间的这道亮光，却几乎直上直下。",
+    "closing": "就在那条直线底下，两个鼻孔跟上面那双眼睛一样，也是左边高一点，右边低一点。"
+  },
+  "desc": "吴恩达，一九七六年至今。第30期｜吴恩达的眉眼左高右低，鼻梁上的亮带却几乎竖直。再从二〇一一年的机器学习网课讲到次年创办Coursera。相书据上海文明书局印行本《神相水镜集》上册扫描第17、49页，《神相全编》卷一扫描第67页。人物资料：S1、S2、S3、S4。",
+  "tags": [
+    "吴恩达",
+    "一日一面相",
+    "斯坦福大学",
+    "机器学习",
+    "Coursera",
+    "人工智能",
+    "人物肖像"
+  ],
+  "portrait_prompt": "Paint a realistic portrait of Andrew Ng as he appears in the supplied photograph, an East Asian man appearing around forty years old. He has a moderately long oval face, gently tapering cheeks, a softly defined jaw and a broad rounded chin. His dark eyes are narrow and almond-shaped, with dark eyebrows that arch more distinctly on the viewer's left. His nose has a relatively long bridge, a rounded tip and gently spreading nostrils. His lips are slightly parted, revealing a small glimpse of his upper teeth. He is clean-shaven with a faint natural stubble shadow. His short black hair is loosely swept back, slightly tousled at the crown and shorter around the ears. His head tilts slightly toward the viewer's right, with his chin gently raised. The eye on the viewer's left sits higher than the other. Soft light illuminates the viewer's left side of his face, leaving a narrow, nearly vertical shadow along the opposite side of his nose. He wears a contemporary pale gray long-sleeved button-down shirt with an open collar, no tie and no headwear. Include a discreet skin-toned headset microphone, a seated posture and loosely interlaced hands. Use a softly blurred pale background.",
+  "fact_review": {
+    "status": "skipped",
+    "revised": true
+  },
+  "copy_rule": "portrait_classics_short_v5",
+  "research": {
+    "mode": "verified_web",
+    "name": "吴恩达",
+    "display_name": "吴恩达",
+    "ambiguous": false,
+    "as_of": "2026-12-12",
+    "identity_check": {
+      "qid": "Q2846695",
+      "input": "吴恩达"
+    },
+    "wiki": {
+      "name": "吴恩达",
+      "names": [
+        "吴恩达",
+        "Andrew Ng"
+      ],
+      "title": "Andrew Ng",
+      "qid": "Q2846695",
+      "birth": "1976",
+      "status": "living",
+      "url": "https://en.wikipedia.org/wiki/Andrew_Ng",
+      "entity_url": "https://www.wikidata.org/wiki/Q2846695"
+    },
+    "status": "living",
+    "birth_source": "https://www.wikidata.org/wiki/Q2846695",
+    "status_source": "https://en.wikipedia.org/wiki/Andrew_Ng",
+    "lifespan": "1976年—至今",
+    "sources": [
+      "https://engineering100.stanford.edu/stories/designing-for-the-future",
+      "https://ai.stanford.edu/~ang/papers/mooc14-OriginsOfModernMOOC.pdf",
+      "https://en.wikipedia.org/wiki/Andrew_Ng",
+      "https://www.wikidata.org/wiki/Q2846695"
+    ],
+    "facts": [
+      {
+        "subject": "吴恩达",
+        "claim": "斯坦福大学教师吴恩达和达芙妮·科勒共同创办了在线教育平台Coursera。吴恩达的机器学习课与詹妮弗·威多姆的数据库课都用到了学生参与开发的平台。",
+        "url": "https://engineering100.stanford.edu/stories/designing-for-the-future"
+      },
+      {
+        "subject": "吴恩达",
+        "claim": "2011年斯坦福对公众免费开放三门在线课，包括吴恩达的机器学习。学生可以看视频、做由机器批改的作业，通过考核可拿到完成课程的证明。",
+        "url": "https://ai.stanford.edu/~ang/papers/mooc14-OriginsOfModernMOOC.pdf"
+      },
+      {
+        "subject": "吴恩达",
+        "claim": "2012年，吴恩达与科勒共同创办Coursera。",
+        "url": "https://en.wikipedia.org/wiki/Andrew_Ng"
+      }
+    ]
+  },
+  "portrait_asset": "selected-photo",
+  "portrait_source": {
+    "file": "portrait_source_15cb38f55065ed1d7506b2c08bea9e128bdba7d574bead1d823f72d2a229c7d5.jpg",
+    "sha256": "15cb38f55065ed1d7506b2c08bea9e128bdba7d574bead1d823f72d2a229c7d5",
+    "credit": "画像来源：维基共享资源 Andrew Ng at TechCrunch Disrupt SF 2017.jpg（TechCrunch / Steve Jennings，CC BY 2.0） https://commons.wikimedia.org/wiki/File:Andrew_Ng_at_TechCrunch_Disrupt_SF_2017.jpg https://creativecommons.org/licenses/by/2.0/"
+  }
+}

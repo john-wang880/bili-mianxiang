@@ -1,0 +1,135 @@
+{
+  "topic": "约书亚·本吉奥",
+  "title": "本吉奥笑起来，哪几条线跟着动了？",
+  "cover_text": "约书亚·本吉奥",
+  "scenes": [
+    {
+      "image_prompt": "",
+      "lines": [
+        "看本吉奥的眉毛。头发已经带了不少银灰色，眉毛却还很深。照片缩小了，眼睛快要看不清，两道眉还在。",
+        "《神相水镜集》有一篇《论眉》，讲眉毛的疏密、长短，也拿眉尾和眼尾的位置作比较。顺着这两个位置看，眼角旁边还有别的线。",
+        "画面左边的眉毛先向上拱，过了眼睛中央再往下收；它下面的眼尾旁边，还有几道更细的纹。",
+        "这几道纹跟眉毛的方向很不一样。眉稍稍往下走，细纹从同一点往外散开。远看连成一片，放大才看出上下有一小块皮肤隔着。",
+        "再对照另一边，那只眼睛也笑得眯起来了。两眼上方的眉线仍各有各的走向，笑容里的变化，到眼睛这里已经看得很清楚。"
+      ],
+      "section": "portrait",
+      "feature": "眉线和笑起来的眼尾",
+      "classic_source": "《神相水镜集》上册卷一·《论眉》·扫描第49页",
+      "book_basis": "《神相水镜集》有一篇《论眉》，讲眉毛的疏密、长短，也拿眉尾和眼尾的位置作比较。顺着这两个位置看，眼角旁边还有别的线。",
+      "photo_detail": "画面左边的眉毛先向上拱，过了眼睛中央再往下收；它下面的眼尾旁边，还有几道更细的纹。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "再往下看，嘴边有三种颜色挨在一起。唇上的胡子深，牙齿亮，下面还露着一小段粉色。",
+        "翻到《麻衣相法》的口形图，方口、仰月口和弯弓口并排画着。那些小图都让上下唇合到一起，再用一笔交代中间的缝。",
+        "本吉奥笑得露了上排牙齿，两边嘴角还各留着一小块暗处。沿着牙齿的边缘走，走不到嘴角就得停。",
+        "书页上，一支笔可以从嘴的一端画到另一端。这张笑照有意思的地方，恰恰是中间亮、两端暗，视线到半路得换一条边。",
+        "看上唇，胡子几乎贴着唇边。下唇的轮廓却好找一些：上面衬着明亮的牙齿，下面接着灰白的短须，同一条唇边有了两种不同的衬色。"
+      ],
+      "section": "portrait",
+      "feature": "胡子之间露出的笑口",
+      "classic_source": "《麻衣相法》上册卷二·口形图·扫描第87页",
+      "book_basis": "翻到《麻衣相法》的口形图，方口、仰月口和弯弓口并排画着。那些小图都让上下唇合到一起，再用一笔交代中间的缝。",
+      "photo_detail": "本吉奥笑得露了上排牙齿，两边嘴角还各留着一小块暗处。沿着牙齿的边缘走，走不到嘴角就得停。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "这些短须越往下颜色越浅，到下巴附近，白色就比嘴边显眼多了。",
+        "《神相水镜集》讲三停，额头属上停，鼻子属中停，下颏属下停。翻到那张图，最下面的记号点在下巴上，和脖子隔得很清楚。",
+        "照片里，下巴边缘那圈浅色胡须贴着暗红衣领，一段亮，一段暗，轮廓在这里转了个弯。",
+        "顺着衣领往上找，先碰到的是下巴底下的阴影，再过去才是胡须受光的一面。要是只盯着最白的一撮，很容易把下巴底的位置看高了。",
+        "下巴正中靠前的胡须还能看出一根根的方向，到了靠近脖子的地方，就渐渐合成一片灰。图上用一道墨线勾出下颏，照片里这一道边，",
+        "却是许多短须的末端凑出来的。",
+        "再看整张脸，目光从深色的眉毛，经过笑起来露出的牙齿，最后落到发白的下巴。三处的亮暗分得开，这一笑也就有了层次。"
+      ],
+      "section": "portrait",
+      "feature": "短须下的下颏和衣领",
+      "classic_source": "《神相水镜集》上册卷一·《三停者》·扫描第40页",
+      "book_basis": "《神相水镜集》讲三停，额头属上停，鼻子属中停，下颏属下停。翻到那张图，最下面的记号点在下巴上，和脖子隔得很清楚。",
+      "photo_detail": "照片里，下巴边缘那圈浅色胡须贴着暗红衣领，一段亮，一段暗，轮廓在这里转了个弯。"
+    },
+    {
+      "section": "identity",
+      "image_prompt": "",
+      "lines": [
+        "约书亚·本吉奥（1964年—至今）。"
+      ]
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "二〇〇三年，本吉奥和三位合作者发表了一篇神经概率语言模型论文。他们想解决一个具体的问题：有些词能放在相似的位置，",
+        "可完整的一串词，在训练材料里往往一次也没出现过。",
+        "他们让模型一边学每个词的一组数，一边学词串出现的概率。这样，从一句话里学到的东西，也有机会用到词语搭配相近的另一句话里。"
+      ],
+      "section": "life",
+      "source_url": "https://jmlr.csail.mit.edu/papers/v3/bengio03a"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "二〇一八年度图灵奖由本吉奥、杰弗里·辛顿和扬·勒昆共同获得。授奖所说的贡献，是三人在概念和工程上的突破，",
+        "让深度神经网络成为计算领域的重要工具。"
+      ],
+      "section": "life",
+      "source_url": "https://www.heidelberg-laureate-forum.org/laureate/yoshua-bengio/"
+    }
+  ],
+  "desc": "约书亚·本吉奥（1964年—至今）。沿着这张笑照，从眉毛、眼尾看到上唇的胡子与下颏。古籍图文用作肖像的视觉与文化比较。",
+  "tags": [
+    "约书亚·本吉奥",
+    "人工智能",
+    "深度学习",
+    "图灵奖"
+  ],
+  "portrait_prompt": "",
+  "copy_rule": "portrait_classics_neutral_v2",
+  "research": {
+    "name": "约书亚·本吉奥",
+    "display_name": "约书亚·本吉奥",
+    "lifespan": "1964年—至今",
+    "status": "living",
+    "mode": "manual_primary_sources",
+    "as_of": "2026-12-07",
+    "birth_source": "https://www.heidelberg-laureate-forum.org/laureate/yoshua-bengio/",
+    "status_source": "https://www.wikidata.org/wiki/Q3572699",
+    "sources": [
+      "https://jmlr.csail.mit.edu/papers/v3/bengio03a",
+      "https://www.heidelberg-laureate-forum.org/laureate/yoshua-bengio/",
+      "https://www.heidelberg-laureate-forum.org/laureate/yoshua-bengio/",
+      "https://www.wikidata.org/wiki/Q3572699"
+    ],
+    "facts": [
+      {
+        "subject": "约书亚·本吉奥",
+        "claim": "二〇〇三年，本吉奥和三位合作者发表了一篇神经概率语言模型论文。他们想解决一个具体的问题：有些词能放在相似的位置，可完整的一串词，在训练材料里往往一次也没出现过。 他们让模型一边学每个词的一组数，一边学词串出现的概率。这样，从一句话里学到的东西，也有机会用到词语搭配相近的另一句话里。",
+        "url": "https://jmlr.csail.mit.edu/papers/v3/bengio03a"
+      },
+      {
+        "subject": "约书亚·本吉奥",
+        "claim": "二〇一八年度图灵奖由本吉奥、杰弗里·辛顿和扬·勒昆共同获得。授奖所说的贡献，是三人在概念和工程上的突破，让深度神经网络成为计算领域的重要工具。",
+        "url": "https://www.heidelberg-laureate-forum.org/laureate/yoshua-bengio/"
+      }
+    ],
+    "wiki": {
+      "qid": "Q3572699",
+      "names": [
+        "约书亚·本吉奥",
+        "Yoshua Bengio"
+      ],
+      "url": "https://www.wikidata.org/wiki/Q3572699"
+    }
+  },
+  "portrait_asset": "selected-photo",
+  "portrait_source": {
+    "file": "portrait_source_e7f8137984f5f71627302ea6378791b6e4db4ce6e68aea244749bf43532c4974.png",
+    "sha256": "e7f8137984f5f71627302ea6378791b6e4db4ce6e68aea244749bf43532c4974",
+    "credit": "画像来源：维基共享资源 Yoshua_Bengio_2019.jpg（Maryse Boyce，CC BY 4.0）。照片已裁剪、缩放。原图：https://commons.wikimedia.org/wiki/File:Yoshua_Bengio_2019.jpg 许可：https://creativecommons.org/licenses/by/4.0/"
+  },
+  "fact_review": {
+    "status": "passed",
+    "method": "已比对授权原图、上海文明书局印行本扫描页、人物资料和一手出版或机构记录。"
+  }
+}

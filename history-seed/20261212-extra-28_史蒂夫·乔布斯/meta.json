@@ -1,0 +1,42 @@
+{
+  "day": 28,
+  "day_in_video": false,
+  "topic": "史蒂夫·乔布斯",
+  "pool_topic": "史蒂夫·乔布斯",
+  "headline": "乔布斯的脸，上头圆，下巴却有点方",
+  "title": "28.一日一面相：史蒂夫·乔布斯",
+  "desc": "史蒂夫·乔布斯，1955-2011。乔布斯这张脸，上头又宽又圆，下巴窄了不少，倒有点方。\n传统相书作为文化与图像比较的参考。本视频由AI辅助创作，含合成配音。\n参考资料\nhttps://www.apple.com/stevejobs/\n《神相水镜集》上册卷一·《三停者》·扫描第40页（上海文明书局印行本）\n《神相水镜集》上册卷一·五岳、四渎及《五岳论》·扫描第17页（上海文明书局印行本）\nhttps://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/\nhttps://www.apple.com/newsroom/2007/06/28iPhone-Premieres-This-Friday-Night-at-Apple-Retail-Stores/\nhttps://www.wikidata.org/wiki/Q19837\n画像来源：维基共享资源 Steve Jobs Headshot 2010-CROP (cropped 2).jpg（Matthew Yohe，CC BY-SA 3.0） https://commons.wikimedia.org/wiki/File:Steve_Jobs_Headshot_2010-CROP_(cropped_2).jpg https://creativecommons.org/licenses/by-sa/3.0/\n照片经裁剪、缩放。改编照片及封面照片沿用 CC BY-SA 3.0 许可。\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "史蒂夫·乔布斯",
+    "一日一面相",
+    "苹果公司",
+    "初代iPhone"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "ai_generated": true,
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.7617765814266487,
+      "life": 0.23822341857335128
+    },
+    "audio_share": {
+      "portrait": 0.7669501633497087,
+      "life": 0.2330498366502913
+    },
+    "seconds": 163.313,
+    "on_target": true
+  },
+  "caption_count": 53,
+  "book_excerpts": [
+    "shui1-40",
+    "shui1-17"
+  ],
+  "day_locked": true
+}

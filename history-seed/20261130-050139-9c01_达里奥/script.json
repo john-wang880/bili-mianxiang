@@ -1,0 +1,163 @@
+{
+  "topic": "瑞·达利欧",
+  "title": "瑞·达利欧押错了哪一步",
+  "cover_text": "瑞·达利欧",
+  "scenes": [
+    {
+      "image_prompt": "",
+      "lines": [
+        "瑞·达利欧（1949年—至今）。",
+        "瑞·达利欧创办桥水时，办公室就在他纽约那套两居室的公寓里。那是1975年。六年后，",
+        "公司搬到康涅狄格州的威尔顿。这回办公的地方是一座谷仓，桥水留有一张老照片，",
+        "白色的大门上钉着交叉的斜撑。",
+        "再看达利欧本人的这张照片。他正侧着脸说话，眉毛略微抬起，额头上几道横纹也跟着显了出来。",
+        "往下看，他的鼻尖较圆，两侧各有一道纹路，从鼻翼朝嘴角延伸。相书里把鼻尖叫作准头，",
+        "鼻翼旁的这两道纹叫法令纹。老相法说法令分明的人有威仪，看的就是纹路从哪儿起、往哪儿走。",
+        "达利欧自己讲起桥水的早年经历，常会提到一次让他几乎干不下去的误判。",
+        "1980年前后，达利欧估算，美国银行贷给一些国家的钱，远远超过了这些国家的偿还能力。",
+        "他为此公开警告，可能发生债务违约危机。",
+        "1982年8月，墨西哥发生债务违约。他先前担心的那种风险确实出现了，接下来股市怎么走，",
+        "他却押错了。他看空美股，偏偏就在那个月，美国股市触底，随后开始往上走。",
+        "到了10月20日，他还以桥水总裁的身份去美国国会作证，",
+        "向联合经济委员会解释自己为什么担心经济萧条。他当时讲得很具体：在他看来，",
+        "一轮衰退如果伴随着市场上能用的钱持续减少，后果会严重得多。",
+        "达利欧在后来的访谈里说，那次押错方向，他自己亏了钱，客户也跟着亏了。",
+        "桥水最后只剩他一个人，他还向父亲借了四千美元，用来维持家里的日常开销。",
+        "后来再做投资判断，他开始特意找那些懂行、又跟他意见不同的人。他请人家把理由讲一遍，",
+        "听听两个人究竟是从哪一步开始想岔的。他也开始研究自己没亲历过的经济事件。",
+        "一个人做投资的年头再长，总还有他没见过的事。",
+        "这次吃亏，还改变了他搭配投资的方式。他开始研究怎么把风险来源不同的几笔投资放在一起，",
+        "希望一笔出了问题，整个组合不至于都跟着受影响。",
+        "后来再做重要决定，他会把这一次用的标准记下来。下回碰到相似的局面，就能回头看看，",
+        "上次自己凭什么作出那个判断。有些投资原则被他和同事写成了算法。",
+        "他们拿过去的数据来跑这些算法，看看同一条规则放到不同年份，算出来的结果怎么样。"
+      ]
+    }
+  ],
+  "desc": "瑞·达利欧（1949年—至今）。他公开警告过债务违约的风险。1982年墨西哥发生违约，他却看错了接下来美股的走势。桥水一度只剩他一个人。",
+  "tags": [
+    "瑞·达利欧"
+  ],
+  "portrait_prompt": "",
+  "research": {
+    "as_of": "2026-11-30",
+    "mode": "web_search",
+    "name": "瑞·达利欧",
+    "display_name": "瑞·达利欧",
+    "name_source": "https://www.bridgewater.cn/culture",
+    "identity_check": {
+      "input": "达里奥",
+      "qid": "Q7297378",
+      "reason": "同一人物条目"
+    },
+    "lifespan": "1949年—至今",
+    "status": "living",
+    "facts": [
+      {
+        "subject": "瑞·达利欧",
+        "claim": "1975年，瑞·达利欧在纽约一套两居室公寓里创办桥水。1981年，他把办公室搬到康涅狄格州威尔顿的一座谷仓；桥水官网刊出的照片里，白色谷仓的大门上有醒目的交叉斜撑。",
+        "url": "https://www.bridgewater.com/our-founder"
+      },
+      {
+        "subject": "瑞·达利欧",
+        "claim": "据瑞·达利欧回忆，1980年前后，他估算美国银行贷给外国的款项远超借款国的偿还能力，于是公开警告可能发生债务违约危机。",
+        "url": "https://www.leadersmag.com/issues/2022.4_Oct/Purpose/LEADERS-Ray-Dalio-Bridgewater-Associates.html"
+      },
+      {
+        "subject": "瑞·达利欧",
+        "claim": "1982年8月，墨西哥发生债务违约。瑞·达利欧判断违约会引发经济危机，因此看空股市；但美股反而在当月触底回升。他看对了违约风险，却看错了市场反应。",
+        "url": "https://www.leadersmag.com/issues/2022.4_Oct/Purpose/LEADERS-Ray-Dalio-Bridgewater-Associates.html"
+      },
+      {
+        "subject": "瑞·达利欧",
+        "claim": "1982年10月20日，瑞·达利欧以桥水总裁身份在美国国会联合经济委员会作证。他警告美国经济面临萧条风险，并解释他所说的萧条并不只是更严重的衰退，而是流动性持续收缩的过程。",
+        "url": "https://www.jec.senate.gov/reports/97th%20Congress/The%20Unemployment%20Crisis%20and%20Policies%20for%20Economic%20Recovery%20%281188%29.pdf"
+      },
+      {
+        "subject": "瑞·达利欧",
+        "claim": "瑞·达利欧回忆，这次误判让桥水缩减到只剩他一人，他还不得不向父亲借4,000美元维持家用。",
+        "url": "https://inv.institutionalinvestor.com/article/2bsvvqs6ph9xpipo69jb4/portfolio/the-education-of-ray-dalio"
+      },
+      {
+        "subject": "瑞·达利欧",
+        "claim": "这次失误后，瑞·达利欧不再把自己深信某个判断当成判断正确的证据。他开始主动找有见识、又不同意他的人，请他们讲清理由，检验自己的推理。",
+        "url": "https://inv.institutionalinvestor.com/article/2bsvvqs6ph9xpipo69jb4/portfolio/the-education-of-ray-dalio"
+      },
+      {
+        "subject": "瑞·达利欧",
+        "claim": "瑞·达利欧把分散投资列为这次失误带来的另一项改进：他开始研究怎样搭配风险来源不同的头寸，在不降低预期回报的前提下减小组合风险。",
+        "url": "https://inv.institutionalinvestor.com/article/2bsvvqs6ph9xpipo69jb4/portfolio/the-education-of-ray-dalio"
+      },
+      {
+        "subject": "瑞·达利欧",
+        "claim": "瑞·达利欧还把研究范围扩展到自己没有亲历过的经济事件；他从这次失误中意识到，没在自己有生之年发生过，并不意味着某种情况不会再出现。",
+        "url": "https://inv.institutionalinvestor.com/article/2bsvvqs6ph9xpipo69jb4/portfolio/the-education-of-ray-dalio"
+      },
+      {
+        "subject": "瑞·达利欧",
+        "claim": "瑞·达利欧后来把复盘变成固定做法：出错后先想下次遇到同类情形该怎么做，再把答案写成可重复使用的规则。他还把部分投资判断标准写成算法，让程序按同一套规则处理数据。",
+        "url": "https://www.youtube.com/watch?v=psNlDie1_GI"
+      },
+      {
+        "subject": "瑞·达利欧",
+        "claim": "达利欧在2022年的访谈中说，1982年对市场的误判让他自己和客户都赔了钱。",
+        "url": "https://www.leadersmag.com/issues/2022.4_Oct/Purpose/LEADERS-Ray-Dalio-Bridgewater-Associates.html"
+      },
+      {
+        "subject": "瑞·达利欧",
+        "claim": "达利欧回忆，做重要决定时，他会记下那次决定使用的标准；团队把一些投资原则写成算法，用过去的数据检验。",
+        "url": "https://www.leadersmag.com/issues/2022.4_Oct/Purpose/LEADERS-Ray-Dalio-Bridgewater-Associates.html"
+      }
+    ],
+    "sources": [
+      "https://www.bridgewater.cn/culture",
+      "https://www.sem.tsinghua.edu.cn/info/1154/11465.htm",
+      "https://www.sourcery.vc/p/breaking-ray-dalio?action=share",
+      "https://www.bridgewater.com/our-founder",
+      "https://www.leadersmag.com/issues/2022.4_Oct/Purpose/LEADERS-Ray-Dalio-Bridgewater-Associates.html",
+      "https://www.jec.senate.gov/reports/97th%20Congress/The%20Unemployment%20Crisis%20and%20Policies%20for%20Economic%20Recovery%20%281188%29.pdf",
+      "https://inv.institutionalinvestor.com/article/2bsvvqs6ph9xpipo69jb4/portfolio/the-education-of-ray-dalio",
+      "https://www.youtube.com/watch?v=psNlDie1_GI",
+      "https://en.wikipedia.org/wiki/Ray_Dalio",
+      "https://www.wikidata.org/wiki/Q7297378"
+    ],
+    "birth_source": "https://www.sem.tsinghua.edu.cn/info/1154/11465.htm",
+    "status_source": "https://www.sourcery.vc/p/breaking-ray-dalio?action=share",
+    "wiki": {
+      "qid": "Q7297378",
+      "title": "Ray Dalio",
+      "names": [
+        "Ray Dalio",
+        "雷·达里奧",
+        "雷·達利奧",
+        "Raymond Dalio",
+        "Raymond Thomas Dalio",
+        "瑞·達利奧",
+        "瑞·达利欧"
+      ],
+      "descriptions": [
+        "American billionaire hedge fund manager",
+        "美國商人"
+      ],
+      "name": "雷·达里奧",
+      "birth": "1949",
+      "death": "",
+      "status": "living",
+      "url": "https://en.wikipedia.org/wiki/Ray_Dalio",
+      "extract": "Raymond Thomas Dalio (born August 8, 1949) is an American billionaire investor and founder of Bridgewater Associates, one of the world's largest hedge funds.\nDalio is the author of the 2017 book, Principles: Life & Work, about corporate management and investment philosophy and The Changing World Order on why nations succeed and fail. As of June 2026, he has a net worth of $21.5 billion, and ranks 126th on the Bloomberg Billionaire Index.\n\n\n== Early life and education ==\nDalio was born in the Jackson Heights neighborhood of New York City's Queens Borough. He is the son of the Italian-American parents, jazz musician Marino Dallolio (1911–2002), and Ann, a homemaker.  When he was 8, his family moved from Jackson Heights to Manhasset in Nassau County, Long Island, New York.\nHe attended Herricks High School. He then received a bachelor's degree in finance from C.W. Post College of Long Island University. After graduating from C.W. Post College, Dalio worked as a clerk on the New York Stock Exchange.\nHe received an MBA from Harvard Business School in 1973.\n\n\n== Investment career ==\nDuring his time at Harvard, Dalio and his friends created the company that later became Bridgewater Associates....",
+      "entity_url": "https://www.wikidata.org/wiki/Q7297378"
+    },
+    "ambiguous": false
+  },
+  "portrait_asset": "Q7297378",
+  "portrait_source": {
+    "file": "portrait_source_4ef424b250f875cee1dfb692d114d81d07da7e355136716785cfffbecb11ce5b.jpg",
+    "sha256": "4ef424b250f875cee1dfb692d114d81d07da7e355136716785cfffbecb11ce5b",
+    "credit": "画像来源：维基共享资源 Web Summit 2018 - Forum - Day 2, November 7 HM1 7481 (44858045925).jpg（Web Summit，CC BY 2.0）"
+  },
+  "copy_rule": "spoken_zh_v2",
+  "fact_review": {
+    "status": "passed",
+    "revised": true
+  }
+}

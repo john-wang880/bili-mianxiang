@@ -1,0 +1,35 @@
+{
+  "day": 20,
+  "day_in_video": false,
+  "topic": "扬·勒昆",
+  "pool_topic": "扬·勒昆",
+  "headline": "扬·勒昆的眼镜把视线留在哪儿",
+  "title": "20.一日一面相：扬·勒昆",
+  "desc": "扬·勒昆，一九六零年至今。扬·勒昆的眼镜把视线留在哪儿。以古籍图文作肖像的视觉与文化比较。\n本视频由AI辅助创作。\n参考资料\nhttps://awards.acm.org/binaries/content/assets/press-releases/2019/march/turing-award-2018.pdf\n《神相全编》卷一·《十二宫诀·一命宫》·扫描第67页（上海文明书局印行本）\n《神相水镜集》上册卷一·五岳、四渎及《五岳论》·扫描第17页（上海文明书局印行本）\n《神相水镜集》上册卷一·《论唇》·扫描第55–56页（上海文明书局印行本）\nhttps://cs.nyu.edu/~yann/2006f-G22-2565-001/diglib/lecun-98.pdf\n画像来源：维基共享资源 Yann_LeCun_-_2018_(cropped).jpg（Jérémy Barande / École polytechnique Université Paris-Saclay，CC BY-SA 2.0）。照片经裁剪、缩放。改编的照片及封面照片沿用 CC BY-SA 2.0。原图：https://commons.wikimedia.org/wiki/File:Yann_LeCun_-_2018_(cropped).jpg 许可：https://creativecommons.org/licenses/by-sa/2.0/\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "扬·勒昆",
+    "人工智能",
+    "图灵奖",
+    "计算机视觉"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "ai_generated": true,
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.7311212814645309,
+      "life": 0.26887871853546913
+    },
+    "audio_share": {
+      "portrait": 0.7373095852864807,
+      "life": 0.26269041471351917
+    }
+  },
+  "day_locked": true
+}

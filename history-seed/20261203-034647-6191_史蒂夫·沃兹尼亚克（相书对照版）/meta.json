@@ -1,0 +1,32 @@
+{
+  "day": 13,
+  "day_in_video": false,
+  "topic": "史蒂夫·沃兹尼亚克",
+  "pool_topic": "史蒂夫·沃兹尼亚克",
+  "headline": "从嘴角、鼻尖看到眉间",
+  "title": "13.一日一面相：史蒂夫·沃兹尼亚克｜相书对照版",
+  "desc": "史蒂夫·沃兹尼亚克（1950年—至今）。从张开的嘴角、鼻尖和两颧，看到两眉之间，再讲他设计的苹果一号和苹果二号。\n片中传统相术词汇仅作民俗文化参考，不能用来推断当事人的性格、能力、健康或命运。本视频使用 AI 辅助写稿及合成配音。\n\n相书出处（三种均为上海文明书局印行本，扫描页从 PDF 首页起算）\n《麻衣相法》上册卷二，口形图，扫描第87页。\n《神相水镜集》上册卷一，五岳、四渎及《五岳论》，扫描第17页。\n《神相全编》卷一《十二宫诀》“一命宫”，扫描第67页。\n\n生平资料：计算机历史博物馆 https://computerhistory.org/profile/steve-wozniak/\n美国国家发明家名人堂 https://www.invent.org/inductees/steve-wozniak\n\n照片：Steve Wozniak by Gage Skidmore，摄影 Gage Skidmore。原图 https://commons.wikimedia.org/wiki/File:Steve_Wozniak_by_Gage_Skidmore.jpg\n照片经裁剪、缩放；处理后的照片沿用 CC BY-SA 3.0。https://creativecommons.org/licenses/by-sa/3.0/\n\n配乐：《Sakuya》，PeriTune（节选、混音）。曲目 https://peritune.com/blog/2015/11/21/sakuya/\n授权 CC BY 4.0：https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "沃兹尼亚克",
+    "计算机史",
+    "肖像"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.7229219143576826,
+      "life": 0.2770780856423174
+    },
+    "audio_share": {
+      "portrait": 0.7294224924012158,
+      "life": 0.2705775075987842
+    }
+  }
+}

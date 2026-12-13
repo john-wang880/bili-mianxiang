@@ -1,0 +1,42 @@
+{
+  "day": 29,
+  "day_in_video": false,
+  "topic": "加布·纽维尔",
+  "pool_topic": "加布·纽维尔",
+  "headline": "嘴只张开了一点，怎么比眼睛还显眼？",
+  "title": "29.一日一面相：加布·纽维尔",
+  "desc": "加布·纽维尔，1962-今。纽维尔的嘴只张开了一点儿，倒比两只眼睛都显眼。\n传统相书作为文化与图像比较的参考。本视频由AI辅助创作，含合成配音。\n参考资料\nhttps://en.wikipedia.org/wiki/Gabe_Newell\n《神相全编》卷一·《十二宫诀·一命宫》·扫描第67页（上海文明书局印行本）\n《神相水镜集》上册卷一·《论眉》·扫描第49页（上海文明书局印行本）\n《神相水镜集》上册卷一·《论唇》·扫描第55–56页（上海文明书局印行本）\nhttps://www.valvesoftware.com/en/about/history\nhttps://www.wikidata.org/wiki/Q347418\n画像来源：维基共享资源 Gabe Newell GDC 2010 (cropped).jpg（Official GDC，CC BY 2.0） https://commons.wikimedia.org/wiki/File:Gabe_Newell_GDC_2010_(cropped).jpg https://creativecommons.org/licenses/by/2.0/\n照片经裁剪、缩放。\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "加布·纽维尔",
+    "一日一面相",
+    "Valve",
+    "半衰期"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "ai_generated": true,
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.7843406593406593,
+      "life": 0.21565934065934067
+    },
+    "audio_share": {
+      "portrait": 0.7956222187678664,
+      "life": 0.2043777812321336
+    },
+    "seconds": 158.147,
+    "on_target": true
+  },
+  "caption_count": 61,
+  "book_excerpts": [
+    "quan-67",
+    "shui1-56"
+  ],
+  "day_locked": true
+}

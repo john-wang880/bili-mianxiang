@@ -1,0 +1,160 @@
+{
+  "topic": "宫本茂",
+  "title": "宮本茂用一个按钮让马力欧跳起来",
+  "cover_text": "宮本茂",
+  "scenes": [
+    {
+      "image_prompt": "",
+      "lines": [
+        "宫本茂（1952年—至今）。",
+        "在街机版《大金刚》里，木桶朝马力欧滚过来，玩家按下机柜上唯一的按钮，马力欧就会跳起来。",
+        "时机对了，就能越过木桶。",
+        "可任天堂的游戏设计师宫本茂，最初没打算让马力欧跳。",
+        "看这张照片，从两眼之间的鼻根往下，鼻梁的线条比较直，到了鼻尖才宽起来。",
+        "鼻尖是圆的，两侧鼻翼各有一道短弧，先往外鼓，再往鼻底收。",
+        "相书把鼻子看作财帛宫，鼻尖叫准头。",
+        "准头圆、鼻翼饱满，按传统相法，是能攒钱、守得住家底的相。",
+        "宫本茂在金泽美术工艺大学学的是工业设计，1977年4月加入任天堂。",
+        "刚进公司那几年，他主要给街机游戏做美术。",
+        "轮到《大金刚》，这是他头一回负责整款游戏的设计。",
+        "他既要画出屏幕里的东西，也要想清楚，站在机柜前的玩家该怎么操作。",
+        "他后来在任天堂的一次访谈里回忆，开发这款游戏时，公司在美国还有不少街机没卖出去。",
+        "不用另造机器，只要换上新程序，原来的机柜和电路板就能接着用。",
+        "宫本茂原想让画面滚动，但指定使用的电路板不支持，团队就改用四个独立的画面来呈现关卡。",
+        "再看机柜上的操作件，一根摇杆，一个按钮。",
+        "宫本茂起初只打算用摇杆，把按钮空着。",
+        "他原本想做的是一个逃迷宫的游戏，玩家得自己找出口，前面有危险，就得另外找路绕过去。",
+        "他担心，要是碰到危险一按按钮就能越过去，玩家就不用费心想该从哪边绕了。",
+        "后来他换了个想法：木桶迎面滚过来，马力欧也可以从木桶上方跳过去。",
+        "他和团队就把原本没打算用的那个按钮设成了跳跃键。",
+        "宫本茂在任天堂的《社长问》里回忆，把跳跃加进原型里一试，效果很好。",
+        "他在另一场《社长问》里还讲过木桶是怎么画的。",
+        "木桶不能只在画面上往前挪，还得看得出桶身在转。",
+        "为此，他得一帧一帧地画像素图，画出木桶转动时的不同样子，接着放才有滚动的效果。",
+        "宫本茂说，单是往上爬，或者单是躲木桶，都不难。",
+        "难的是一边往上爬，一边判断木桶会滚到哪儿，还得找最短的路线。",
+        "1981年，任天堂推出《大金刚》的街机版。",
+        "1983年，任天堂又把这款游戏搬上了自家的家用游戏机，也就是红白机。",
+        "从街机的摇杆换到家里的手柄，木桶朝你滚过来时，还是得看准时机，按一下跳跃键。"
+      ]
+    }
+  ],
+  "desc": "宫本茂（1952年—至今）。宫本茂在任天堂的一次访谈里回忆，开发《大金刚》时，公司在美国还有不少街机没卖出去。只要换上新程序，原来的机柜和电路板就能接着用。他和团队后来把机柜上唯一的按钮设成跳跃键，让马力欧能跳过迎面滚来的木桶。",
+  "tags": [
+    "宮本茂",
+    "任天堂",
+    "大金刚",
+    "马力欧",
+    "游戏设计",
+    "街机",
+    "一日一面相"
+  ],
+  "portrait_prompt": "Paint a formal chest-up portrait based on the supplied photograph. The man appears to be around seventy, with a broad forehead and cheeks and a face that tapers gently to a rounded chin. He has slightly hooded dark brown eyes, softly arched gray-black brows, and a fairly straight nose bridge with a rounded tip and gently curved nostril wings. He is clean-shaven. His thick salt-and-pepper hair is parted to the side and swept across the top, with silver strands at the temples. He wears a charcoal pinstriped suit, a white collared shirt, and a patterned tie with burgundy, purple, and muted gold. No headwear. Use a pale cool-gray background.",
+  "research": {
+    "as_of": "2026-11-30",
+    "mode": "web_search",
+    "name": "宫本茂",
+    "display_name": null,
+    "name_source": null,
+    "identity_check": {
+      "input": "宫本茂",
+      "qid": "Q12382",
+      "reason": "同一人物条目"
+    },
+    "lifespan": "1952年—至今",
+    "status": "living",
+    "facts": [
+      {
+        "subject": "宫本茂",
+        "claim": "宫本茂于1977年4月加入任天堂。",
+        "url": "https://www.nintendo.co.jp/ir/pdf/2016/convocation_notice1606e.pdf"
+      },
+      {
+        "subject": "宫本茂",
+        "claim": "《大金刚》是宫本茂设计的第一款游戏，1981年推出街机版，1983年登陆任天堂红白机（Famicom）。",
+        "url": "https://iwataasks.nintendo.com/interviews/wii/nsmb/1/0/"
+      },
+      {
+        "subject": "宫本茂",
+        "claim": "宫本茂回忆，开发《大金刚》时，任天堂在美国有不少未售出的街机；换上新游戏程序，就能沿用原有的机柜和电路板。",
+        "url": "https://www.nintendo.com/en-gb/News/2016/November/Nintendo-Classic-Mini-NES-special-interview-Volume-1-Donkey-Kong-1152552.html"
+      },
+      {
+        "subject": "宫本茂",
+        "claim": "宫本茂原想让《大金刚》的画面滚动，但指定使用的街机电路板不支持这一功能，于是团队改用四个独立画面来呈现关卡。",
+        "url": "https://iwataasks.nintendo.com/interviews/wii/nsmb/0/0/"
+      },
+      {
+        "subject": "宫本茂",
+        "claim": "《大金刚》的机柜有一根摇杆和一个按钮。宫本茂起初打算只用摇杆，因为游戏原本是逃出迷宫，他担心玩家能跳过危险会削弱绕路避险的策略性。",
+        "url": "https://iwataasks.nintendo.com/interviews/wii/nsmb/0/0/"
+      },
+      {
+        "subject": "宫本茂",
+        "claim": "想到迎面滚来的木桶可以跳过去，宫本茂和团队把机柜上唯一的按钮设成跳跃键：玩家按下按钮，马力欧就会跳起，时机合适便能越过木桶。宫本茂说，原型试起来效果很好。",
+        "url": "https://iwataasks.nintendo.com/interviews/wii/nsmb/0/0/"
+      },
+      {
+        "subject": "宫本茂",
+        "claim": "宫本茂解释，《大金刚》里往上爬和躲木桶，单独做都不难；玩家一边向上走，一边预判木桶会滚到哪里，还要找最短路线，挑战就出现了。",
+        "url": "https://iwataasks.nintendo.com/interviews/wii/nsmb/0/0/"
+      },
+      {
+        "subject": "宫本茂",
+        "claim": "宫本茂回忆，为了表现《大金刚》里木桶滚动的动画，他得逐帧绘制像素图。",
+        "url": "https://iwataasks.nintendo.com/interviews/wii/punchout/0/0/"
+      },
+      {
+        "subject": "宫本茂",
+        "claim": "宫本茂获颁日本2026年度文化勋章，表彰领域为媒体艺术（游戏）。",
+        "url": "https://www8.cao.go.jp/shokun/hatsurei/r08aki/r08bunkakunsho.pdf"
+      }
+    ],
+    "sources": [
+      "https://www.nintendo.co.jp/ir/pdf/2016/convocation_notice1606e.pdf",
+      "https://www.famitsu.com/article/202611/95194?page=1",
+      "https://iwataasks.nintendo.com/interviews/wii/nsmb/1/0/",
+      "https://www.nintendo.com/en-gb/News/2016/November/Nintendo-Classic-Mini-NES-special-interview-Volume-1-Donkey-Kong-1152552.html",
+      "https://iwataasks.nintendo.com/interviews/wii/nsmb/0/0/",
+      "https://iwataasks.nintendo.com/interviews/wii/punchout/0/0/",
+      "https://www8.cao.go.jp/shokun/hatsurei/r08aki/r08bunkakunsho.pdf",
+      "https://zh.wikipedia.org/wiki/%E5%AE%AB%E6%9C%AC%E8%8C%82",
+      "https://www.wikidata.org/wiki/Q12382"
+    ],
+    "birth_source": "https://www.nintendo.co.jp/ir/pdf/2016/convocation_notice1606e.pdf",
+    "status_source": "https://www.famitsu.com/article/202611/95194?page=1",
+    "wiki": {
+      "qid": "Q12382",
+      "title": "宫本茂",
+      "names": [
+        "宫本茂",
+        "Shigeru Miyamoto",
+        "宮本茂",
+        "Miyamoto Shigeru"
+      ],
+      "descriptions": [
+        "Japanese video game designer (born 1952)",
+        "日本遊戲設計師"
+      ],
+      "name": "宮本茂",
+      "birth": "1952",
+      "death": "",
+      "status": "living",
+      "url": "https://zh.wikipedia.org/wiki/%E5%AE%AB%E6%9C%AC%E8%8C%82",
+      "extract": "宮本茂（日語：宮本 茂／みやもと しげる，羅馬化：Miyamoto Shigeru，1952年11月16日—），日本遊戲設計師、企業家，生於京都府，為任天堂首席遊戲設計師及代表董事，曾於任天堂的情报开发本部（Entertainment Analysis and Development）總監兼总經理，在岩田聰於2015年7月11日逝世後與竹田玄洋一同代理任天堂高层事务，被称为“瑪利歐之父”，主導开发了瑪利歐系列、大金刚系列、薩爾達傳說系列、密特羅德系列、皮克敏系列等一系列任天堂經典的游戏。\n他的理念是“愉快的游戏”，所以他的作品不強調畫面觀感，而是在許多遊戲中運用異世界、虛空等元素和以玩家想不到的劇情創意取勝。\n\n\n== 人物 ==\n出生於京都府船井郡園部町（現今的南丹市）。幼年宮本茂經常到野外遊歷，曾有一次發現了郊外有一個神秘的洞穴，此後多次來訪，有一次還帶手電筒，獨自進入那個洞穴，最後自行找出離開洞穴的通道。這次經歷對宮本日後遊戲創作風格有極大的影響。\n1977年於金澤美術工藝大學工業設計系畢業。然而宮本在畢業後一直沒有適合工作，在父親的推薦函下拜訪了父親的好友，當時任職任天堂社長山內溥。那時任天堂以硬件開發遊戲為主，還沒導入遊戲程式的開發方式，所以內部沒有適合宮本茂的職務，但山內溥對宮本茂帶來的不少自製絨毛玩具頗感興趣，決定將宮本茂收編旗下，暫時擔任企劃一職，負責麻將標籤設計等小工作。\n1979年，宮本茂正式負責第一個遊戲設計工作，為街機遊戲《史立夫》，負責遊戲的美術設計。\n1980年，宮本茂參與美術設計的街機遊戲《雷达范围》雖然成為任天堂少有的慘敗，但是山內溥並未因此放棄這位才華洋溢的青年。\n1981年，在時任任天堂開發第一部部長橫井軍平協助下，宮本茂設計出《咚奇剛》遊戲，並取得巨大成功。\n1983年9月30日，山內溥成立了任天堂開發第四部，並指定宮本茂是這個研發部門領導者的不二人選，而部門成立後宮本茂開發出諸如《超級瑪利歐》系列和《薩爾達傳說》系列都取得輝煌佳績。\n2006年3月13日，法國文化部部長多納迪歐頒贈藝術文化騎士勳章給宮本茂，表彰他開發的《瑪利歐》對虛擬世界的貢獻。此外，初代寶可夢中主角的對手小茂也是以他的名字命名。\n2015年7月11日，任天堂社長岩田聰因膽管腫瘤病逝，終年55歲。隨後任天堂宣佈由宮本茂與竹田玄洋暫時代替高層事務。\n\n\n== 評價 ==\n湯姆·霍爾（MonkeyStone工作室）：他發明了平台遊戲、發明了橫向捲軸遊戲、為3D平台遊戲制定了標準，他是唯一懂得什麼是真正的樂趣的人。\n約翰·霍華德（微軟）：他是所有遊戲設計師的老師，《大金剛》、《瑪利歐》、《薩爾達傳說》、《銀河戰士系列》……即便再過25年，我們仍然能夠從宮本茂先生的作品裡汲取到養料。我從《超級瑪利歐64》裡學到的關於探索和奇迹的知識遠比其他遊戲、書籍和電影要多得多。\n比爾…",
+      "entity_url": "https://www.wikidata.org/wiki/Q12382"
+    },
+    "ambiguous": false
+  },
+  "portrait_asset": "Q12382",
+  "portrait_source": {
+    "file": "portrait_source_3f5f7777f313554cdcea08593eb7c3fe325b7ff4ed35dd2ef32a05e7e1fb0023.jpg",
+    "sha256": "3f5f7777f313554cdcea08593eb7c3fe325b7ff4ed35dd2ef32a05e7e1fb0023",
+    "credit": "画像来源：维基共享资源 Miyamoto Shigeru 2026.jpg（文部科学省，CC BY 4.0）"
+  },
+  "copy_rule": "spoken_zh_v2",
+  "fact_review": {
+    "status": "passed",
+    "revised": true
+  }
+}

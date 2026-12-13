@@ -1,0 +1,23 @@
+{
+  "day": 4,
+  "day_in_video": false,
+  "topic": "黄仁勋",
+  "pool_topic": "黄仁勋",
+  "headline": "黄仁勋把CUDA带进游戏显卡",
+  "title": "4.一日一面相：黄仁勋",
+  "desc": "黄仁勋（1963年—至今）。英伟达从游戏和多媒体的三维图形起步。黄仁勋推动把 CUDA 做进已有销量的 GeForce 游戏显卡，英伟达团队再把开发工具交给程序员。到2008年5月，支持 CUDA 的 GeForce 8 和 9 系列 GPU 出货超过七千万颗。\n本视频由AI辅助创作。\n画像来源：维基共享资源 Jensen Huang Stanford 2026-04-30 010 (cropped).jpg（Anderseidesvik，CC BY-SA 4.0）\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "黄仁勋",
+    "英伟达",
+    "CUDA",
+    "GPU"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg"
+}
