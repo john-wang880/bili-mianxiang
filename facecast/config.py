@@ -97,7 +97,13 @@ def load_config(path=None) -> dict:
     path = path or ROOT / "config.yaml"
     with open(path, encoding="utf-8") as f:
         user = yaml.safe_load(f) or {}
-    return _merge(DEFAULTS, user)
+    cfg = _merge(DEFAULTS, user)
+    if os.name == "posix":
+        if cfg["video"]["font"].startswith("C:/Windows/"):
+            cfg["video"]["font"] = "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"
+        if cfg["upload"]["biliup_path"] == "tools/biliup/biliup.exe":
+            cfg["upload"]["biliup_path"] = "tools/biliup/biliup"
+    return cfg
 
 
 def env(name: str, kind: str | None = None) -> str | None:

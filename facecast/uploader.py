@@ -77,9 +77,9 @@ def upload(cfg: dict, video: Path, cover: Path, title: str, desc: str, tags: lis
     proc = subprocess.run(cmd, capture_output=True, timeout=3 * 3600)
     output = (proc.stdout + proc.stderr).decode("utf-8", "replace")
     log_file = video.parent / "upload.log"
-    log_file.write_text(output, encoding="utf-8")
-    if proc.returncode != 0:
-        raise RuntimeError(f"投稿失败（返回码 {proc.returncode}），详见 {log_file}：\n{output[-1500:]}")
     bvid = re.search(r"BV[0-9A-Za-z]{10}", output)
-    log.info("投稿成功 %s", bvid.group(0) if bvid else "（未解析到 BV 号，见 upload.log）")
-    return {"bvid": bvid.group(0) if bvid else None}
+    log_file.write_text(f"exit={proc.returncode} bvid={bvid.group(0) if bvid else '-'}\n", encoding="utf-8")
+    if proc.returncode != 0 or not bvid:
+        raise RuntimeError(f"投稿回执待核对（返回码 {proc.returncode}），先查创作中心，禁止自动重投")
+    log.info("投稿成功 %s", bvid.group(0))
+    return {"bvid": bvid.group(0)}

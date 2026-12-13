@@ -14,7 +14,8 @@ FALLBACK_FONTS = [
 
 @lru_cache(maxsize=64)
 def _load(path: str, size: int):
-    return ImageFont.truetype(path, size)
+    # Debian fonts-noto-cjk collection: JP, KR, SC, TC, HK.
+    return ImageFont.truetype(path, size, index=2 if path.endswith("NotoSansCJK-Bold.ttc") else 0)
 
 
 def load_font(cfg: dict, size: int):

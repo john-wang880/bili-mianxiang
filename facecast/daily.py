@@ -4,7 +4,7 @@ import datetime as dt
 import hashlib
 import json
 import logging
-import msvcrt
+import os
 import sys
 from pathlib import Path
 from urllib.error import HTTPError
@@ -134,7 +134,12 @@ def run(cfg, now, directory=DAILY_DIR):
     with (directory / "runner.lock").open("a+b") as lock:
         lock.seek(0)
         try:
-            msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
+            if os.name == "nt":
+                import msvcrt
+                msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
+            else:
+                import fcntl
+                fcntl.flock(lock.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
         except OSError:
             log.info("已有日更任务在运行")
             return

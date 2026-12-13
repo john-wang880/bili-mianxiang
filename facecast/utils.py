@@ -1,11 +1,12 @@
 import datetime as _dt
 import logging
+import os
 import shutil
 import subprocess
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(os.environ["FACECAST_RUNTIME_ROOT"]).resolve() if os.getenv("FACECAST_RUNTIME_ROOT") else Path(__file__).resolve().parent.parent
 log = logging.getLogger("facecast")
 
 

@@ -84,7 +84,7 @@ video:
   ffmpeg_path: ""              # 留空自动查找（PATH 或 pip 自带的 ffmpeg）
 
 upload:
-  enabled: true                # true = 做完自动投稿（工作台/API/每日任务默认都会发）；false = 只生成不发
+  enabled: false               # 公开副本默认禁止自动投稿。私有日更入口经部署后单独启用。
   biliup_path: "tools/biliup/biliup.exe"
   cookie_file: "secrets/cookies.json"
   tid: 228                     # 分区 ID：228 = 知识·人文历史，21 = 生活·日常
