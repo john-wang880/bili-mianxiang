@@ -6,6 +6,35 @@ from pathlib import Path, PurePosixPath
 import zipfile
 
 PIN = "7ec3e47e868b075a896a4f5ef782497e3b9c15a67fc3ece86f348620c74e4886"
+EXTRA_PIN = "740c660fb72155b5e11398a154ff103d635842b8e6e8d45538bdc4b13a2ffffd"
+
+
+def restore_edits(source, output):
+    extra = source / "earlier-edits.zip"
+    if not extra.exists():
+        return 0
+    table = json.loads((source / "earlier-edits.json").read_text(encoding="utf-8"))
+    with extra.open("rb") as handle:
+        if file_digest(handle, "sha256").hexdigest() != EXTRA_PIN or table["sha256"] != EXTRA_PIN:
+            raise ValueError("补充卷校验失败")
+    target = output / "earlier-edits"
+    target.mkdir()
+    with zipfile.ZipFile(extra) as z:
+        if set(z.namelist()) != set(table["files"]) | {"CREDITS.md"}:
+            raise ValueError("补充卷文件列表不一致")
+        for name in z.namelist():
+            path = (target / name).resolve()
+            if target.resolve() not in path.parents:
+                raise ValueError("补充卷越界路径")
+            path.parent.mkdir(exist_ok=True, parents=True)
+            raw = z.read(name)
+            if name != "CREDITS.md" and [len(raw), sha256(raw).hexdigest()] != table["files"][name]:
+                raise ValueError("补充卷内容不一致")
+            with path.open("xb") as f:
+                f.write(raw)
+            if path.read_bytes() != raw:
+                raise ValueError("补充卷写入后校验失败")
+    return len(table["files"])
 
 
 def restore(source, output):
@@ -43,7 +72,8 @@ def restore(source, output):
                     found.add(key)
     if found != set(meta["files"]):
         raise ValueError("缺失文件")
-    print(f"已恢复并逐文件校验 {len(found)} 份文件。历史配置开启自动投稿，恢复副本只用于查阅。")
+    edits = restore_edits(source, output)
+    print(f"已恢复并逐文件校验主卷 {len(found)} 项、补充卷 {edits} 项。原始配置开启自动投稿，恢复副本只用于查阅。")
 
 
 if __name__ == "__main__":

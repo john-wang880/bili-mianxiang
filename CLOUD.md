@@ -7,11 +7,13 @@
 [2026-12-13 归档](https://github.com/john-wang880/bili-mianxiang/releases/tag/archive-20261213) 共 23 个独立 ZIP，另有 manifest.json。清单 SHA-256 为 7ec3e47e868b075a896a4f5ef782497e3b9c15a67fc3ece86f348620c74e4886。可用浏览器下载，也可在仓库根目录执行以下命令。恢复脚本仅用 Python 3.11+ 标准库，目标目录必须尚不存在。
 
 ```sh
-gh release download archive-20261213 -R john-wang880/bili-mianxiang --dir ../facecast-archive --pattern 'backup-*.zip' --pattern manifest.json
+gh release download archive-20261213 -R john-wang880/bili-mianxiang --dir ../facecast-archive --pattern 'backup-*.zip' --pattern manifest.json --pattern 'earlier-edits.*'
 python3 cloud/restore.py ../facecast-archive ../facecast-recovered
 ```
 
 恢复后 project/ 为原版，review/ 是试听、相书和审阅材料。脚本会检查固定清单、每卷摘要、路径、安全写入和每个文件写入后的摘要。原版配置开启自动投稿，勿直接接入凭据。历史登录状态、密钥、未经处理的日志、缓存、可重新安装的依赖和工具均不在归档中。历史记录包含已撤稿、加更与制作中任务，不代表目前公开可播的数量。原图、作者与音乐的具体使用条件见 [CREDITS.md](CREDITS.md) 和各期元数据。
+
+可选补充卷 earlier-edits.zip 和 earlier-edits.json 包含主归档之外的 297 项旧稿、制作记录、音轨和测试视频。与主卷放在同一文件夹时自动恢复到 earlier-edits/。其中有重复人物、早期字幕和无声中间视频，仅供核对版本，不能用于日更队列。
 
 ## 构建与离线验收
 
