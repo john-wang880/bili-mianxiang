@@ -1,0 +1,189 @@
+{
+  "topic": "米哈伊尔·莫伊谢耶维奇·博特温尼克",
+  "title": "博特温尼克的笑脸，为什么一边看着更鼓？",
+  "cover_text": "米哈伊尔·莫伊谢耶维奇·博特温尼克",
+  "scenes": [
+    {
+      "section": "identity",
+      "image_prompt": "",
+      "lines": [
+        "米哈伊尔·莫伊谢耶维奇·博特温尼克，一九一一年至一九九五年。"
+      ]
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "他带队研制的国际象棋程序，叫“先锋”。"
+      ],
+      "section": "intro",
+      "source_url": "https://is.ifmo.ru/books/2011/Odinets-Computer-History-part-1.pdf#page=149"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "从面相上来看，博特温尼克这一笑，画面左边的脸颊看着比右边鼓得多。",
+        "两边眼睛底下都有一块亮光，左边又宽又圆，右边窄得多，越往下就越暗。",
+        "《神相水镜集》讲五岳，把鼻子叫作中岳，东岳和西岳指的是两边的颧骨。",
+        "照片里，从画面左边的鼻翼到脸的外沿，差不多有两个鼻子那么宽。",
+        "右边这段，连一个鼻子的宽度都不到。",
+        "他的脸微微朝画面右边转，左边那只耳朵从上到下都露了出来，右边那只耳朵就藏在脸后头了。"
+      ],
+      "section": "portrait",
+      "feature": "鼻翼两侧脸颊的宽度和受光范围",
+      "classic_source": "《神相水镜集》上册卷一·五岳、四渎及《五岳论》·扫描第17页",
+      "book_basis": "《神相水镜集》讲五岳，把鼻子叫作中岳，东岳和西岳指的是两边的颧骨。",
+      "photo_detail": "照片里，从画面左边的鼻翼到脸的外沿，差不多有两个鼻子那么宽。右边这段，连一个鼻子的宽度都不到。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "画面左边，挨着眼角的几道细纹，正好勾出了这块亮面的上沿。",
+        "隔着镜片，能看见上下眼皮靠得很近，黑眼珠只露出一小截。",
+        "眼睛眯得这么窄，镜框外头的细纹却像把小扇子，张得挺开。",
+        "这几道纹挨着镜框的那一头，几乎碰在一块儿。",
+        "往耳朵那边去，最上面一道差不多横着走，底下几道往下斜，彼此越离越远。",
+        "画面右边，镜框几乎贴着脸的外沿，眼角外头的皮肤只露出窄窄的一条。"
+      ],
+      "section": "portrait",
+      "feature": "画面左侧眼尾向外散开的扇形细纹",
+      "classic_source": "",
+      "book_basis": "",
+      "photo_detail": "眼睛眯得这么窄，镜框外头的细纹却像把小扇子，张得挺开。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "顺着左边脸颊往下看，嘴角旁边也有一道弯，比眼角的纹路深得多。",
+        "《麻衣相法》的口形图里，仰月口和弯弓口都是用合拢的唇线，画出两边嘴角的走向。",
+        "博特温尼克笑起来，上下嘴唇分开了，中间露出一排上牙。",
+        "顺着这排牙的下沿往画面左边看，下嘴唇往上弯，跟上嘴唇合在一处，留下一个小小的黑尖。",
+        "嘴角就在这儿。",
+        "外头那道深纹是从鼻翼旁边斜下来的，跟嘴角之间还隔着一小条亮色。",
+        "画面右边也有这么一道深纹，纹路外头还是暗的。",
+        "左边这道深纹却从底下兜住了一大片亮光，跟眼角那把小扇子一上一下，正好勾出了脸颊的圆弧。"
+      ],
+      "section": "portrait",
+      "feature": "嘴角的小黑尖和鼻翼旁斜下来的深纹",
+      "classic_source": "《麻衣相法》上册卷二·口形图·扫描第87页",
+      "book_basis": "《麻衣相法》的口形图里，仰月口和弯弓口都是用合拢的唇线，画出两边嘴角的走向。",
+      "photo_detail": "顺着这排牙的下沿往画面左边看，下嘴唇往上弯，跟上嘴唇合在一处，留下一个小小的黑尖。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "1958年，博特温尼克启动“先锋”项目，想让计算机先挑出值得细算的走法，再往下推演。"
+      ],
+      "section": "life",
+      "source_url": "https://is.ifmo.ru/books/2011/Odinets-Computer-History-part-1.pdf#page=149"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "据他回忆，头一道残局就让程序越算越远。",
+        "团队添了一条判断王能不能追上兵的规则，搜索树就缩到了54个节点。"
+      ],
+      "section": "life",
+      "source_url": "https://djvu.online/file/x2dw0xszbQ2Wg"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "后来，团队把这套搜索方法用到了发电站的设备检修上。",
+        "1980年10月，“先锋二号”只用40秒，就给俄罗斯中部联合电力系统排出了一个月的检修计划。"
+      ],
+      "section": "life",
+      "source_url": "https://link.springer.com/book/10.1007/978-1-4612-5204-7"
+    }
+  ],
+  "visual_argument": {
+    "impression": "博特温尼克这一笑，画面左边的脸颊看着比右边鼓得多。",
+    "contrast": "眼睛眯得这么窄，镜框外头的细纹却像把小扇子，张得挺开。",
+    "closing": "左边这道深纹却从底下兜住了一大片亮光，跟眼角那把小扇子一上一下，正好勾出了脸颊的圆弧。"
+  },
+  "desc": "米哈伊尔·莫伊谢耶维奇·博特温尼克，一九一一年至一九九五年。一日一面相第32期。眼角散开的细纹和嘴边的深弧，怎样勾出笑脸的圆弧？再看“先锋”如何从算棋走到安排发电站检修。图文据上海文明书局印行本《神相水镜集》上册扫描第17页、《麻衣相法》上册扫描第87页。人物资料：S1、S2、S3、S5、S6。",
+  "tags": [
+    "博特温尼克",
+    "一日一面相",
+    "人工智能史",
+    "国际象棋",
+    "先锋程序",
+    "启发式搜索",
+    "肖像观察",
+    "麻衣相法"
+  ],
+  "portrait_prompt": "A realistic black-and-white painted portrait of a late-middle-aged man, shown from the chest up, with his face turned slightly toward the viewer's right. A broad oval face with a rounded chin, a high expansive forehead, a receding curved hairline, and short, thick, wavy gray hair brushed upward and back. Subtle vertical creases between the brows. Light, gently curved eyebrows partly obscured by thick dark browline eyeglasses with rounded lower rims and a broad bridge. Narrow smiling eyes with fine, fan-shaped wrinkles extending from the outer corner on the viewer's left. A prominent straight nose with a broad rounded tip and distinct nostrils. Full raised cheeks, particularly broad and illuminated on the viewer's left, with deep curved folds beside the nose. An open smile showing a row of upper teeth, clean-shaven cheeks and chin, no mustache or beard. A period-appropriate light-colored overcoat with broad folded lapels and a dark scarf wrapped around the neck, no headwear. Soft directional daylight, natural skin texture, restrained grayscale tones, and an unobtrusive background.",
+  "fact_review": {
+    "status": "skipped",
+    "revised": false
+  },
+  "copy_rule": "portrait_classics_short_v5",
+  "research": {
+    "as_of": "2026-12-15",
+    "mode": "web_search",
+    "name": "米哈伊尔·莫伊谢耶维奇·博特温尼克",
+    "display_name": "米哈伊尔·莫伊谢耶维奇·博特温尼克",
+    "name_source": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%93%88%E4%BC%8A%E7%88%BE%C2%B7%E5%8D%9A%E7%89%B9%E6%BA%AB%E5%B0%BC%E5%85%8B",
+    "identity_check": {
+      "input": "米哈伊尔·莫伊谢耶维奇·博特温尼克",
+      "qid": "Q178865",
+      "reason": "同一人物条目"
+    },
+    "lifespan": "1911年—1995年",
+    "status": "deceased",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%93%88%E4%BC%8A%E7%88%BE%C2%B7%E5%8D%9A%E7%89%B9%E6%BA%AB%E5%B0%BC%E5%85%8B",
+      "https://worldchesshof.org/program/open-files-celebrating-5-years-of-collecting/",
+      "https://is.ifmo.ru/books/2011/Odinets-Computer-History-part-1.pdf#page=149",
+      "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7AE044640F3DFC3FC4A18A37036CD808/S2058850X23000048a.pdf/soviet_scientific_programme_on_ai_if_a_machine_cannot_think_can_it_control.pdf#page=11",
+      "https://djvu.online/file/x2dw0xszbQ2Wg",
+      "https://link.springer.com/book/10.1007/978-1-4612-5204-7",
+      "https://www.wikidata.org/wiki/Q178865"
+    ],
+    "birth_source": "https://worldchesshof.org/program/open-files-celebrating-5-years-of-collecting/",
+    "status_source": "https://worldchesshof.org/program/open-files-celebrating-5-years-of-collecting/",
+    "ambiguous": false,
+    "wiki": {
+      "qid": "Q178865",
+      "title": "米哈伊爾·博特溫尼克",
+      "names": [
+        "米哈伊爾·博特溫尼克",
+        "Mikhail Botvinnik",
+        "米哈伊尔·莫伊谢耶维奇·博特温尼克",
+        "米哈伊爾·莫伊謝耶維奇·博特溫尼克",
+        "Mikhail Moiseyevich Botvinnik"
+      ],
+      "descriptions": [
+        "Soviet chess player"
+      ],
+      "name": "米哈伊尔·莫伊谢耶维奇·博特温尼克",
+      "birth": "1911",
+      "death": "1995",
+      "status": "deceased",
+      "url": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%93%88%E4%BC%8A%E7%88%BE%C2%B7%E5%8D%9A%E7%89%B9%E6%BA%AB%E5%B0%BC%E5%85%8B",
+      "entity_url": "https://www.wikidata.org/wiki/Q178865"
+    },
+    "facts": [
+      {
+        "subject": "米哈伊尔·莫伊谢耶维奇·博特温尼克",
+        "claim": "1958年，博特温尼克启动“先锋”项目，想让计算机先挑出值得细算的走法，再往下推演。",
+        "url": "https://is.ifmo.ru/books/2011/Odinets-Computer-History-part-1.pdf#page=149"
+      },
+      {
+        "subject": "米哈伊尔·莫伊谢耶维奇·博特温尼克",
+        "claim": "据他回忆，头一道残局就让程序越算越远。团队添了一条判断王能不能追上兵的规则，搜索树就缩到了54个节点。",
+        "url": "https://djvu.online/file/x2dw0xszbQ2Wg"
+      },
+      {
+        "subject": "米哈伊尔·莫伊谢耶维奇·博特温尼克",
+        "claim": "后来，团队把这套搜索方法用到了发电站的设备检修上。1980年10月，“先锋二号”只用40秒，就给俄罗斯中部联合电力系统排出了一个月的检修计划。",
+        "url": "https://link.springer.com/book/10.1007/978-1-4612-5204-7"
+      }
+    ]
+  },
+  "portrait_asset": "selected-photo",
+  "portrait_source": {
+    "file": "portrait_source_c2d6be85a32917f8a97b2a544e04ceda4034b7d1449c6a984aa3b93bd7be6b97.jpg",
+    "sha256": "c2d6be85a32917f8a97b2a544e04ceda4034b7d1449c6a984aa3b93bd7be6b97",
+    "credit": "画像来源：维基共享资源 Mikhail Botvinnik 1962.jpg（Harry Pot for Anefo ]]，CC BY-SA 3.0 nl） https://commons.wikimedia.org/wiki/File:Mikhail_Botvinnik_1962.jpg https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en"
+  }
+}

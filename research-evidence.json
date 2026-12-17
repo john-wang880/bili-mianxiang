@@ -1,0 +1,84 @@
+{
+  "as_of": "2026-12-15",
+  "mode": "web_search",
+  "name": "米哈伊尔·莫伊谢耶维奇·博特温尼克",
+  "display_name": "米哈伊尔·莫伊谢耶维奇·博特温尼克",
+  "name_source": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%93%88%E4%BC%8A%E7%88%BE%C2%B7%E5%8D%9A%E7%89%B9%E6%BA%AB%E5%B0%BC%E5%85%8B",
+  "identity_check": {
+    "input": "米哈伊尔·莫伊谢耶维奇·博特温尼克",
+    "qid": "Q178865",
+    "reason": "同一人物条目"
+  },
+  "lifespan": "1911年—1995年",
+  "status": "deceased",
+  "facts": [
+    {
+      "subject": "米哈伊尔·莫伊谢耶维奇·博特温尼克",
+      "claim": "1958年，博特温尼克公开提出研制“计算机国际象棋特级大师”的设想，并在自己领导的苏联电力研究所实验室启动“先锋”（PIONEER）项目，放弃简单穷举棋局的路线，转而采用启发式搜索方法。",
+      "url": "https://is.ifmo.ru/books/2011/Odinets-Computer-History-part-1.pdf#page=149"
+    },
+    {
+      "subject": "米哈伊尔·莫伊谢耶维奇·博特温尼克",
+      "claim": "20世纪60年代，博特温尼克将国际象棋大师的思考过程描述为一个三级控制系统，并为其设计算法。在政府支持下，博特温尼克与一批数学家合作，试图让计算机模拟棋手的思维方式。",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7AE044640F3DFC3FC4A18A37036CD808/S2058850X23000048a.pdf/soviet_scientific_programme_on_ai_if_a_machine_cannot_think_can_it_control.pdf#page=11"
+    },
+    {
+      "subject": "米哈伊尔·莫伊谢耶维奇·博特温尼克",
+      "claim": "博特温尼克在1979年的著作中回忆，团队为“先锋”准备了11道残局题，实际测试3道便获得了所需信息。第一道理查德·列蒂的残局就使程序不断扩大搜索范围，团队加入以兵的正方形法则为基础的判断规则后，搜索树缩减到54个节点。",
+      "url": "https://djvu.online/file/x2dw0xszbQ2Wg"
+    },
+    {
+      "subject": "米哈伊尔·莫伊谢耶维奇·博特温尼克",
+      "claim": "1925年，博特温尼克与谢尔盖·卡米纳合编一道残局，博特温尼克主张在g6格放兵，卡米纳坚持放象并说服了博特温尼克。1977年1月，博特温尼克凭记忆重摆棋局时误将象摆成了兵，结果“先锋”解出了博特温尼克当年最初设想的版本。",
+      "url": "https://djvu.online/file/x2dw0xszbQ2Wg"
+    },
+    {
+      "subject": "米哈伊尔·莫伊谢耶维奇·博特温尼克",
+      "claim": "据博特温尼克记述，测试纳达雷什维利的残局时，“先锋”最初需要的计算时间长到几乎无法完成求解。团队成员鲍里斯·施蒂尔曼关闭了疏通棋子行进路线的子程序，只保留兵的相关功能，将求解时间压缩到4小时以内，代价是漏掉了原作者设计的一条变化路线。",
+      "url": "https://djvu.online/file/x2dw0xszbQ2Wg"
+    },
+    {
+      "subject": "米哈伊尔·莫伊谢耶维奇·博特温尼克",
+      "claim": "博特温尼克团队将“先锋”的搜索方法用于发电站设备检修计划，在几个月内完成了PIONEER-2程序。1980年10月中旬，一台中等运算速度的计算机仅用40秒，就为俄罗斯中部联合电力系统编制出原本由技术人员手工安排的月度检修计划。",
+      "url": "https://link.springer.com/book/10.1007/978-1-4612-5204-7"
+    },
+    {
+      "subject": "米哈伊尔·莫伊谢耶维奇·博特温尼克",
+      "claim": "1984年，施普林格出版博特温尼克的英文著作《Computers in Chess: Solving Inexact Search Problems》。博特温尼克在书中坦承，国际象棋程序PIONEER-1历经十年仍未完成，原因包括问题本身困难、项目拖延使数学家失去热情，尤其是计算机使用时间不足，有时甚至完全无法上机。",
+      "url": "https://link.springer.com/book/10.1007/978-1-4612-5204-7"
+    }
+  ],
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%93%88%E4%BC%8A%E7%88%BE%C2%B7%E5%8D%9A%E7%89%B9%E6%BA%AB%E5%B0%BC%E5%85%8B",
+    "https://worldchesshof.org/program/open-files-celebrating-5-years-of-collecting/",
+    "https://is.ifmo.ru/books/2011/Odinets-Computer-History-part-1.pdf#page=149",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7AE044640F3DFC3FC4A18A37036CD808/S2058850X23000048a.pdf/soviet_scientific_programme_on_ai_if_a_machine_cannot_think_can_it_control.pdf#page=11",
+    "https://djvu.online/file/x2dw0xszbQ2Wg",
+    "https://link.springer.com/book/10.1007/978-1-4612-5204-7",
+    "https://www.wikidata.org/wiki/Q178865"
+  ],
+  "birth_source": "https://worldchesshof.org/program/open-files-celebrating-5-years-of-collecting/",
+  "status_source": "https://worldchesshof.org/program/open-files-celebrating-5-years-of-collecting/",
+  "wiki": {
+    "qid": "Q178865",
+    "title": "米哈伊爾·博特溫尼克",
+    "names": [
+      "米哈伊爾·博特溫尼克",
+      "Mikhail Botvinnik",
+      "米哈伊尔·莫伊谢耶维奇·博特温尼克",
+      "米哈伊爾·莫伊謝耶維奇·博特溫尼克",
+      "Mikhail Moiseyevich Botvinnik"
+    ],
+    "descriptions": [
+      "Soviet chess player"
+    ],
+    "name": "米哈伊尔·莫伊谢耶维奇·博特温尼克",
+    "birth": "1911",
+    "death": "1995",
+    "status": "deceased",
+    "url": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%93%88%E4%BC%8A%E7%88%BE%C2%B7%E5%8D%9A%E7%89%B9%E6%BA%AB%E5%B0%BC%E5%85%8B",
+    "extract": "米哈伊尔·莫伊谢耶维奇·博特温尼克（俄語：Михаи́л Моисе́евич Ботви́нник，1911年8月17日—1995年5月5日；大陆国际象棋界习惯译为鲍特维尼克），苏联国际象棋手，他被认为是国际象棋历史上最重要的人物之一。自1931年起，他7次获全苏国际象棋冠军，1935年又在世界国际象棋赛获得最高等级分，并且是苏联首个获得国际象棋特级大师称号的棋手。博特温尼克致力于在全国推广国际象棋运动，卡尔波夫、卡斯帕罗夫、克拉姆尼克等世界级棋手均是他的弟子。著有《半个世界的棋》、《冠军国际象棋》、《精选棋局一百例》等书。\n\n\n== 延伸阅读 ==\nChernev, Irving. Twelve Great Chess Players and Their Best Games. New York: Dover. 1995: 109–126. ISBN 0-486-28674-6. \nKirillov, Valentin. Team Tal: An Inside Story. Moscow: Elk and Ruby Publishing House. 2017. ISBN 978-5-950-04330-7. \nHurst, Sarah. Curse of Kirsan: Adventures in the Chess Underworld. Russell Enterprises. 2002. ISBN 1-888690-15-1. \nBotvinnik, Mikhail (translated from the Russian by Stephen Garry). One Hundred Selected Games. Dover. 1981 [1961]. ISBN 0-486-20620-3. \nBotvinnik, Mikhail. Botvinnik's Best Games 1947–1970 (translated from the Russian by Bernard Cafferty). Batsford. 1972. ISBN 978-0-7134-0537-8. \nKasparov, Garry. My Great Predecessors, part II. Everyman Chess. 2003. ISBN 1-85744-342-X. \nSosonko, Genna. The Rise and Fall of David Bronstein. Elk and Ruby Publishing House. 2017. ISBN 978-5-950-04331-4. \nThomas, R.M. Mikhail Botvinnik, Chess Champion and Teacher of Champions, Dies at 83…",
+    "entity_url": "https://www.wikidata.org/wiki/Q178865"
+  },
+  "ambiguous": false
+}
