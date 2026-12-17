@@ -1,0 +1,50 @@
+{
+  "day": 34,
+  "day_in_video": false,
+  "topic": "日野晃博",
+  "pool_topic": "日野晃博",
+  "headline": "嘴角低一点的那边，怎么反倒更像在笑？",
+  "title": "34.一日一面相：日野晃博",
+  "desc": "嘴角稍低的那边，笑意怎么反倒更明显？从日野晃博的一张照片，聊到初代《雷顿教授》游戏盒背后的设计。\n本视频由AI辅助创作。\n参考资料\nhttps://zh.wikipedia.org/wiki/%E6%97%A5%E9%87%8E%E6%99%83%E5%8D%9A\n《麻衣相法》上册卷二·口形图·扫描第87页（上海文明书局印行本）\n《神相水镜集》上册卷一·五岳、四渎及《五岳论》·扫描第17页（上海文明书局印行本）\nhttps://www.nintendo.co.jp/3ds/interview/creators/vol1/index4.html\n照片经裁剪用于视频和封面，裁剪图沿用 CC BY-SA 3.0 许可。原图来源：维基共享资源 Akihiro Hino, Nintendo event 2015 2.jpg（Steven Bornholtz，CC BY-SA 3.0） https://commons.wikimedia.org/wiki/File:Akihiro_Hino,_Nintendo_event_2015_2.jpg https://creativecommons.org/licenses/by-sa/3.0\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "日野晃博",
+    "一日一面相",
+    "雷顿教授",
+    "LEVEL-5"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "ai_generated": true,
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.7597222222222222,
+      "life": 0.24027777777777778
+    },
+    "audio_share": {
+      "portrait": 0.7600929443735935,
+      "life": 0.23990705562640635
+    },
+    "seconds": 156.007,
+    "on_target": true
+  },
+  "caption_count": 57,
+  "book_excerpts": [
+    "ma1-87",
+    "shui1-17"
+  ],
+  "intro": {
+    "file": "intro.mp4",
+    "frames": 168,
+    "seconds": 5.6,
+    "body_frames": 4680,
+    "sha256": "7958b8aa582f82c90d1dcce0c93943cd6828f4c3b916f75b979f7f6ecf4679fb",
+    "video_sha256": "9330c86f9163da1cb05e52992361a6657fdab639b9e4c14c7aa3032e4ce15928",
+    "captions_sha256": "e30fbe93e7be1801a7a85f6db983bdb3f41a88f2e66601a6c76f3e3ebd6da93d"
+  }
+}
