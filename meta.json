@@ -1,0 +1,41 @@
+{
+  "day": 31,
+  "day_in_video": false,
+  "topic": "神谷英树",
+  "pool_topic": "神谷英树",
+  "headline": "眉眼往右下方斜，嘴却显得平：神谷英树",
+  "title": "31.一日一面相：神谷英树",
+  "desc": "神谷英树，一九七零年至今。第31期｜从眉眼到嘴角，照片里的斜度怎么变了？再讲《大神》水墨画风的由来。相书据上海文明书局印行本：《麻衣相法》上册卷二扫描第60、87页，《神相全编》卷一扫描第67页。生平来源：GAME Watch（S6）、《Fami通》（S8）。\n本视频由AI辅助创作。\n参考资料\nhttps://game.watch.impress.co.jp/docs/20060414/okami.htm\n《麻衣相法》上册卷二·眉形图·扫描第60页（上海文明书局印行本）\n《神相全编》卷一·《十二宫诀·一命宫》·扫描第67页（上海文明书局印行本）\n《麻衣相法》上册卷二·口形图·扫描第87页（上海文明书局印行本）\nhttps://www.famitsu.com/article/202412/26485\n画像来源：维基共享资源 Hideki Kamiya in 2014.jpg（Memento000，PDM-owner） https://commons.wikimedia.org/wiki/File:Hideki_Kamiya_in_2014.jpg\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "神谷英树",
+    "一日一面相",
+    "大神",
+    "游戏总监"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "ai_generated": true,
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.7480211081794196,
+      "life": 0.2519788918205805
+    },
+    "audio_share": {
+      "portrait": 0.7431941228356206,
+      "life": 0.25680587716437936
+    },
+    "seconds": 166.373,
+    "on_target": true
+  },
+  "caption_count": 62,
+  "book_excerpts": [
+    "ma1-60",
+    "quan-67"
+  ]
+}
