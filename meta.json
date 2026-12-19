@@ -1,0 +1,50 @@
+{
+  "day": 35,
+  "day_in_video": false,
+  "topic": "罗德尼·布鲁克斯",
+  "pool_topic": "罗德尼·布鲁克斯",
+  "headline": "亮处一道黑，暗处一点白：罗德尼·布鲁克斯",
+  "title": "35.一日一面相：罗德尼·布鲁克斯",
+  "desc": "罗德尼·布鲁克斯，一九五四年至今。第35期｜暗处那只眼睛为什么像个亮点？从商用清洁机到家用Roomba，生平据麻省理工学院报告及布鲁克斯个人网站。相书均为上海文明书局印行本，扫描页：《神相全编》卷一第67页、《麻衣相法》上册卷二第60页、《神相水镜集》上册卷一第17页。\n本视频由AI辅助创作。\n参考资料\nhttps://news.mit.edu/newsoffice/2003/engines_of_economic_growth.pdf#page=63\n《神相全编》卷一·《十二宫诀·一命宫》·扫描第67页（上海文明书局印行本）\n《麻衣相法》上册卷二·眉形图·扫描第60页（上海文明书局印行本）\n《神相水镜集》上册卷一·五岳、四渎及《五岳论》·扫描第17页（上海文明书局印行本）\nhttps://rodneybrooks.com/the-seven-deadly-sins-of-predicting-the-future-of-ai/\n画像来源：维基共享资源 Rodney Brooks in 2021.jpg（Christopher Michel，CC BY-SA 4.0） https://commons.wikimedia.org/wiki/File:Rodney_Brooks_in_2021.jpg https://creativecommons.org/licenses/by-sa/4.0\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "罗德尼·布鲁克斯",
+    "一日一面相",
+    "人工智能",
+    "机器人"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "ai_generated": true,
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.7509778357235984,
+      "life": 0.24902216427640156
+    },
+    "audio_share": {
+      "portrait": 0.7522423823459846,
+      "life": 0.24775761765401533
+    },
+    "seconds": 164.185,
+    "on_target": true
+  },
+  "caption_count": 63,
+  "book_excerpts": [
+    "quan-67",
+    "ma1-60"
+  ],
+  "intro": {
+    "file": "intro.mp4",
+    "frames": 168,
+    "seconds": 5.6,
+    "body_frames": 4926,
+    "sha256": "7958b8aa582f82c90d1dcce0c93943cd6828f4c3b916f75b979f7f6ecf4679fb",
+    "video_sha256": "c829f752108b3c3ca531333ce3cd84b6c2e25d35a3012dee6811a9a8aceb82ba",
+    "captions_sha256": "dc3dc0ff64eeb6c59d0f80f2a4fd8a20c97b62b398f4713935c6b4f7262b28fb"
+  }
+}

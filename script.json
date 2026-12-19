@@ -1,0 +1,206 @@
+{
+  "topic": "罗德尼·布鲁克斯",
+  "title": "亮处一道黑，暗处一点白：罗德尼·布鲁克斯",
+  "cover_text": "罗德尼·布鲁克斯",
+  "scenes": [
+    {
+      "section": "identity",
+      "image_prompt": "",
+      "lines": [
+        "罗德尼·布鲁克斯，一九五四年至今。"
+      ]
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "他是机器人公司iRobot的联合创始人。"
+      ],
+      "section": "intro",
+      "source_url": "https://news.mit.edu/newsoffice/2003/engines_of_economic_growth.pdf#page=63"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "从面相上来看，布鲁克斯这张脸，亮处的眼睛像一道黑线，暗处的眼睛倒像个亮点。",
+        "画面左边，黑眼珠跟上眼皮连在一起，横在一片浅灰里。",
+        "画面右边，整个眼窝都暗了，眼睛那儿却透出一小块白。"
+      ],
+      "section": "portrait",
+      "feature": "两只眼睛各自与周围皮肤形成的明暗反差",
+      "classic_source": "",
+      "book_basis": "",
+      "photo_detail": "画面左边，黑眼珠跟上眼皮连在一起，横在一片浅灰里。画面右边，整个眼窝都暗了，眼睛那儿却透出一小块白。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "《神相全编》的《十二宫诀》说，命宫在两眉之间，山根之上。",
+        "山根就是鼻梁的上端。",
+        "照片里，两道眉毛往中间收，两个眉头挨得最近的地方，竖着几道深浅不一的纹路。",
+        "顺着这些纹路往上看，额头从画面左边的亮灰，一点点转成右边的深灰，看不出一条明显的分界线。",
+        "往下就不一样了。",
+        "鼻梁的上端还亮着，紧挨着它的那个内眼角，在画面右边，已经整个落进了阴影里。"
+      ],
+      "section": "portrait",
+      "feature": "眉心竖纹两侧的明暗变化和鼻梁上端的亮边",
+      "classic_source": "《神相全编》卷一·《十二宫诀·一命宫》·扫描第67页",
+      "book_basis": "《神相全编》的《十二宫诀》说，命宫在两眉之间，山根之上。山根就是鼻梁的上端。",
+      "photo_detail": "照片里，两道眉毛往中间收，两个眉头挨得最近的地方，竖着几道深浅不一的纹路。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "《麻衣相法》的眉形图里，一字眉画得比较平直，旁边的卧蚕眉就有一道明显的弧。",
+        "照片里，画面左边这道眉毛，从眉头往外稍稍抬高了一点，接下来有一段几乎是平的。",
+        "上眼皮弯得就早一些，刚过黑眼珠，就朝着眼尾落下去。",
+        "这一平一弯，中间还隔着一道浅灰，两条深色的线都看得清。",
+        "画面右边，眉毛底下那片阴影一直压到上眼皮，眉毛跟眼睛的上沿就不容易分开了。"
+      ],
+      "section": "portrait",
+      "feature": "画面左侧眉线与上眼皮的弧度差及右侧眉下阴影",
+      "classic_source": "《麻衣相法》上册卷二·眉形图·扫描第60页",
+      "book_basis": "《麻衣相法》的眉形图里，一字眉画得比较平直，旁边的卧蚕眉就有一道明显的弧。",
+      "photo_detail": "照片里，画面左边这道眉毛，从眉头往外稍稍抬高了一点，接下来有一段几乎是平的。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "这片阴影到了眼睛底下，倒是断开了一小截。",
+        "《神相水镜集》讲五岳，把鼻子叫作中岳，把两边的颧骨叫作东岳和西岳。",
+        "照片上，从鼻梁往画面左边看，眼睛底下有一道往下兜的弧线，再往下就是一大片亮起来的脸颊。",
+        "右边的脸颊大半都在暗处，鼻梁右侧又有一道斜下来的影子，两片阴影在鼻翼旁边接上了。",
+        "夹在当中的那一小块亮光，紧贴着下眼皮的地方宽，往下渐渐收成了一个尖儿。",
+        "乍看这儿只有一个亮点，其实中间还横着下眼皮那道细细的暗边。",
+        "暗边上面窄窄的一条是眼白，下面宽一些的那块，已经是脸颊上的光了。"
+      ],
+      "section": "portrait",
+      "feature": "鼻梁右侧阴影与颧部暗面之间留出的三角形亮面",
+      "classic_source": "《神相水镜集》上册卷一·五岳、四渎及《五岳论》·扫描第17页",
+      "book_basis": "《神相水镜集》讲五岳，把鼻子叫作中岳，把两边的颧骨叫作东岳和西岳。",
+      "photo_detail": "右边的脸颊大半都在暗处，鼻梁右侧又有一道斜下来的影子，两片阴影在鼻翼旁边接上了。夹在当中的那一小块亮光，紧贴着下眼皮的地方宽，往下渐渐收成了一个尖儿。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "1990年，布鲁克斯在麻省理工学院当教授，和两名学生一起创办了iRobot。"
+      ],
+      "section": "life",
+      "source_url": "https://news.mit.edu/newsoffice/2003/engines_of_economic_growth.pdf#page=63"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "据布鲁克斯回忆，九十年代，公司做过一台商用清洁机，用的是三十二位处理器。",
+        "清扫、湿洗、抛光，一台机器全能做。",
+        "全自动版没能打开市场，公司后来授权把它改成了由人操作的三合一清洁机。"
+      ],
+      "section": "life",
+      "source_url": "https://rodneybrooks.com/the-seven-deadly-sins-of-predicting-the-future-of-ai/"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "到了2002年，iRobot推出家用扫地机器人Roomba，主要用来清洁地毯，用的反倒是八位处理器。"
+      ],
+      "section": "life",
+      "source_url": "https://rodneybrooks.com/the-seven-deadly-sins-of-predicting-the-future-of-ai/"
+    }
+  ],
+  "visual_argument": {
+    "impression": "布鲁克斯这张脸，亮处的眼睛像一道黑线，暗处的眼睛倒像个亮点。",
+    "contrast": "画面右边，眉毛底下那片阴影一直压到上眼皮，眉毛跟眼睛的上沿就不容易分开了。",
+    "closing": "暗边上面窄窄的一条是眼白，下面宽一些的那块，已经是脸颊上的光了。"
+  },
+  "desc": "罗德尼·布鲁克斯，一九五四年至今。第35期｜暗处那只眼睛为什么像个亮点？从商用清洁机到家用Roomba，生平据麻省理工学院报告及布鲁克斯个人网站。相书均为上海文明书局印行本，扫描页：《神相全编》卷一第67页、《麻衣相法》上册卷二第60页、《神相水镜集》上册卷一第17页。",
+  "tags": [
+    "罗德尼·布鲁克斯",
+    "一日一面相",
+    "人工智能",
+    "机器人",
+    "iRobot",
+    "Roomba",
+    "肖像观察",
+    "麻省理工学院"
+  ],
+  "portrait_prompt": "A monochrome portrait painting of Rodney Brooks as an older man appearing to be in his sixties, seated in a low upholstered modern chair against a nearly black background. He has a broad, slightly rectangular face with full cheeks and a rounded chin, a high forehead, deep vertical creases between the brows, moderately thick gray eyebrows drawn close together, narrow deep-set eyes looking directly toward the viewer, a relatively straight nose with a rounded tip and broad nostrils, and closed lips with slightly downturned corners. He is clean-shaven, with thinning, receding gray hair on top and loose wavy gray hair extending around the ears. He wears a contemporary light-colored long-sleeved button-down shirt with an open collar, dark trousers and a rectangular wristwatch, without glasses, a tie or headwear. His torso is angled slightly away from the camera, one hand resting on his thigh and the other on the chair. Strong directional lighting from the viewer's left illuminates the forehead and cheek on that side, leaving the opposite eye socket and cheek in deep shadow with a small triangular patch of light beneath the eye. Preserve the natural facial texture, restrained expression and strong tonal contrast of the reference photograph.",
+  "fact_review": {
+    "status": "skipped",
+    "revised": false
+  },
+  "copy_rule": "portrait_classics_short_v5",
+  "research": {
+    "as_of": "2026-12-18",
+    "mode": "web_search",
+    "name": "罗德尼·布鲁克斯",
+    "display_name": "罗德尼·布鲁克斯",
+    "name_source": "https://zh.wikipedia.org/wiki/%E7%BD%97%E5%BE%B7%E5%B0%BC%C2%B7%E5%B8%83%E9%B2%81%E5%85%8B%E6%96%AF",
+    "identity_check": {
+      "input": "罗德尼·布鲁克斯",
+      "qid": "Q92809",
+      "reason": "同一人物条目"
+    },
+    "lifespan": "1954年—至今",
+    "status": "living",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E7%BD%97%E5%BE%B7%E5%B0%BC%C2%B7%E5%B8%83%E9%B2%81%E5%85%8B%E6%96%AF",
+      "https://computerhistory.org/profile/rodney-brooks/",
+      "https://news.mit.edu/2026/helping-robots-fit-into-human-workplace-1113",
+      "https://people.csail.mit.edu/brooks/papers/AIM-864.pdf#page=5",
+      "https://dspace.mit.edu/entities/publication/2de1dc50-e055-4083-ae46-2607d4ded4cd",
+      "https://news.mit.edu/newsoffice/2003/engines_of_economic_growth.pdf#page=63",
+      "https://news.mit.edu/1999/cog",
+      "https://rodneybrooks.com/the-seven-deadly-sins-of-predicting-the-future-of-ai/",
+      "https://news.mit.edu/2013/rodney-brooks-rethink-robotics-0809",
+      "https://www.wikidata.org/wiki/Q92809"
+    ],
+    "birth_source": "https://computerhistory.org/profile/rodney-brooks/",
+    "status_source": "https://news.mit.edu/2026/helping-robots-fit-into-human-workplace-1113",
+    "ambiguous": false,
+    "wiki": {
+      "qid": "Q92809",
+      "title": "罗德尼·布鲁克斯",
+      "names": [
+        "罗德尼·布鲁克斯",
+        "Rodney Brooks",
+        "羅德尼·布魯克斯",
+        "Rodney Allen Brooks",
+        "Rodney A. Brooks",
+        "Rodney A Brooks",
+        "罗迪·布鲁克斯"
+      ],
+      "descriptions": [
+        "Australian roboticist",
+        "澳大利亞機器人專家"
+      ],
+      "name": "罗德尼·布鲁克斯",
+      "birth": "1954",
+      "death": "",
+      "status": "living",
+      "url": "https://zh.wikipedia.org/wiki/%E7%BD%97%E5%BE%B7%E5%B0%BC%C2%B7%E5%B8%83%E9%B2%81%E5%85%8B%E6%96%AF",
+      "entity_url": "https://www.wikidata.org/wiki/Q92809"
+    },
+    "facts": [
+      {
+        "subject": "罗德尼·布鲁克斯",
+        "claim": "1990年，布鲁克斯在麻省理工学院当教授，和两名学生一起创办了iRobot。",
+        "url": "https://news.mit.edu/newsoffice/2003/engines_of_economic_growth.pdf#page=63"
+      },
+      {
+        "subject": "罗德尼·布鲁克斯",
+        "claim": "据布鲁克斯回忆，九十年代，公司做过一台商用清洁机，用的是三十二位处理器。清扫、湿洗、抛光，一台机器全能做。全自动版没能打开市场，公司后来授权把它改成了由人操作的三合一清洁机。",
+        "url": "https://rodneybrooks.com/the-seven-deadly-sins-of-predicting-the-future-of-ai/"
+      },
+      {
+        "subject": "罗德尼·布鲁克斯",
+        "claim": "到了2002年，iRobot推出家用扫地机器人Roomba，主要用来清洁地毯，用的反倒是八位处理器。",
+        "url": "https://rodneybrooks.com/the-seven-deadly-sins-of-predicting-the-future-of-ai/"
+      }
+    ]
+  },
+  "portrait_asset": "selected-photo",
+  "portrait_source": {
+    "file": "portrait_source_9cb371119e162e518cb72ee16389b4daa3f4fe4e6012c9e4929bb8b21f643b27.jpg",
+    "sha256": "9cb371119e162e518cb72ee16389b4daa3f4fe4e6012c9e4929bb8b21f643b27",
+    "credit": "画像来源：维基共享资源 Rodney Brooks in 2021.jpg（Christopher Michel，CC BY-SA 4.0） https://commons.wikimedia.org/wiki/File:Rodney_Brooks_in_2021.jpg https://creativecommons.org/licenses/by-sa/4.0"
+  }
+}

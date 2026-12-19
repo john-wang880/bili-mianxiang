@@ -1,0 +1,90 @@
+{
+  "as_of": "2026-12-18",
+  "mode": "web_search",
+  "name": "罗德尼·布鲁克斯",
+  "display_name": "罗德尼·布鲁克斯",
+  "name_source": "https://zh.wikipedia.org/wiki/%E7%BD%97%E5%BE%B7%E5%B0%BC%C2%B7%E5%B8%83%E9%B2%81%E5%85%8B%E6%96%AF",
+  "identity_check": {
+    "input": "罗德尼·布鲁克斯",
+    "qid": "Q92809",
+    "reason": "同一人物条目"
+  },
+  "lifespan": "1954年—至今",
+  "status": "living",
+  "facts": [
+    {
+      "subject": "罗德尼·布鲁克斯",
+      "claim": "1985年9月，布鲁克斯在麻省理工学院发表研究报告《A Robust Layered Control System for a Mobile Robot》，提出分层控制架构：底层负责避开障碍物，上一层负责漫游，更高层可以抑制低层的输出，但不必停止低层的运行。布鲁克斯用机器人仿真系统演示了这种设计。",
+      "url": "https://people.csail.mit.edu/brooks/papers/AIM-864.pdf#page=5"
+    },
+    {
+      "subject": "罗德尼·布鲁克斯",
+      "claim": "1989年，布鲁克斯在论文《A Robot that Walks》中记录了一台六足机器人的开发方法：每次都在原有控制网络上增加新功能，而不拆掉先前的网络。最终，这台机器能够走过崎岖地面，还能利用被动红外感应跟随行人。",
+      "url": "https://dspace.mit.edu/entities/publication/2de1dc50-e055-4083-ae46-2607d4ded4cd"
+    },
+    {
+      "subject": "罗德尼·布鲁克斯",
+      "claim": "1990年，麻省理工学院教授布鲁克斯与两名学生科林·安格尔（Colin Angle）、海伦·格雷纳（Helen Greiner）共同创办iRobot，开发面向工业、军事和家庭用途的机器人。",
+      "url": "https://news.mit.edu/newsoffice/2003/engines_of_economic_growth.pdf#page=63"
+    },
+    {
+      "subject": "罗德尼·布鲁克斯",
+      "claim": "布鲁克斯与麻省理工学院同事研制人形机器人Cog，用试错学习研究人类智能的发展。参与项目的研究生布赖恩·斯卡塞拉蒂（Brian Scassellati）回忆，团队给Cog换上机械结构完全不同的新头部后，只需重新运行原来的学习软件，Cog就重新学会了快速转动眼睛，把目标移到视野中央。",
+      "url": "https://news.mit.edu/1999/cog"
+    },
+    {
+      "subject": "罗德尼·布鲁克斯",
+      "claim": "布鲁克斯回忆，iRobot在20世纪90年代先做过一台采用32位处理器的商用清洁机，把清扫、湿洗和抛光三道工序合在一起。全自动版本未获市场采用，公司遂授权将其制成人工操作的三合一机器。2002年推出的家用Roomba则采用8位处理器，主要针对地毯清洁。",
+      "url": "https://rodneybrooks.com/the-seven-deadly-sins-of-predicting-the-future-of-ai/"
+    },
+    {
+      "subject": "罗德尼·布鲁克斯",
+      "claim": "2008年创办Rethink Robotics后，布鲁克斯和同事花了五年制作原型、走访美国工厂。由于车间噪声大，团队取消了语音交互；由于工人经常戴手套，又取消了触摸屏。最终，工人可以直接移动双臂机器人Baxter的手臂示范操作，再按控制面板上的按钮完成编程。",
+      "url": "https://news.mit.edu/2013/rodney-brooks-rethink-robotics-0809"
+    },
+    {
+      "subject": "罗德尼·布鲁克斯",
+      "claim": "2019年，布鲁克斯在机器人会议上遇到安东尼·朱尔斯（Anthony Jules），向朱尔斯介绍了开发类似游戏引擎的机器人训练软件的创业想法，两人同年共同创办Robust AI。公司后来转向物流和制造业硬件，推出配有力敏把手、人工智能视觉系统和全向轮的搬运机器人Carter，工人可以单手推拉它，也可以让它自主运送货物。",
+      "url": "https://news.mit.edu/2026/helping-robots-fit-into-human-workplace-1113"
+    }
+  ],
+  "sources": [
+    "https://zh.wikipedia.org/wiki/%E7%BD%97%E5%BE%B7%E5%B0%BC%C2%B7%E5%B8%83%E9%B2%81%E5%85%8B%E6%96%AF",
+    "https://computerhistory.org/profile/rodney-brooks/",
+    "https://news.mit.edu/2026/helping-robots-fit-into-human-workplace-1113",
+    "https://people.csail.mit.edu/brooks/papers/AIM-864.pdf#page=5",
+    "https://dspace.mit.edu/entities/publication/2de1dc50-e055-4083-ae46-2607d4ded4cd",
+    "https://news.mit.edu/newsoffice/2003/engines_of_economic_growth.pdf#page=63",
+    "https://news.mit.edu/1999/cog",
+    "https://rodneybrooks.com/the-seven-deadly-sins-of-predicting-the-future-of-ai/",
+    "https://news.mit.edu/2013/rodney-brooks-rethink-robotics-0809",
+    "https://www.wikidata.org/wiki/Q92809"
+  ],
+  "birth_source": "https://computerhistory.org/profile/rodney-brooks/",
+  "status_source": "https://news.mit.edu/2026/helping-robots-fit-into-human-workplace-1113",
+  "wiki": {
+    "qid": "Q92809",
+    "title": "罗德尼·布鲁克斯",
+    "names": [
+      "罗德尼·布鲁克斯",
+      "Rodney Brooks",
+      "羅德尼·布魯克斯",
+      "Rodney Allen Brooks",
+      "Rodney A. Brooks",
+      "Rodney A Brooks",
+      "罗迪·布鲁克斯"
+    ],
+    "descriptions": [
+      "Australian roboticist",
+      "澳大利亞機器人專家"
+    ],
+    "name": "罗德尼·布鲁克斯",
+    "birth": "1954",
+    "death": "",
+    "status": "living",
+    "url": "https://zh.wikipedia.org/wiki/%E7%BD%97%E5%BE%B7%E5%B0%BC%C2%B7%E5%B8%83%E9%B2%81%E5%85%8B%E6%96%AF",
+    "extract": "罗德尼·布鲁克斯（英語：Rodney Allen Brooks，1954年12月30日—）是一位澳大利亚机器人学家，澳大利亚科学院院士，MIT計算機科學與人工智慧實驗室主任，iRobot的创建者之一。\n\n\n== 参考文献 ==\n\n\n== 外部链接 ==\n 维基共享资源上的相關多媒體資源：罗德尼·布鲁克斯\nRethink Robotics （页面存档备份，存于互联网档案馆）\n罗德尼·布鲁克斯在互联网电影资料库（IMDb）上的資料（英文）\nTED上的罗德尼·布鲁克斯\nRodney Brooks: Why we will rely on robots （页面存档备份，存于互联网档案馆） (TED2013)\nRodney Brooks: Robots will invade our lives （页面存档备份，存于互联网档案馆） (TED2003)\nHome page （页面存档备份，存于互联网档案馆）\nThe Deep Question （页面存档备份，存于互联网档案馆） Interview with Rodney Brooks by Edge\nThe Past and Future of Behavior Based Robotics （页面存档备份，存于互联网档案馆） Podcast Interview with Rodney Brooks by Talking Robots\nIntelligence Without Reason （页面存档备份，存于互联网档案馆） seminal criticism of Von Neumann computing architecture\nBBC article （页面存档备份，存于互联网档案馆）\nCSAIL Rodney A. Brooks Biography （页面存档备份，存于互联网档案馆）\nMIT: Cog Shop （页面存档备份，存于互联网档案馆）\nRodney A. Brooks Biography （页面存档备份，存于互联网档案馆）\nRodney A. Brooks Publications （页面存档备份，存于互联网档案馆）\nRodney's Robot Revolution (2008) （页面存档备份，存于互联网档案馆）\nRodney Brooks on Artificial Intelligence （页面存档备份，存于互联网档案馆） - EconTalk podcast interview with Rodney Brooks.  Released Sep 24, 2018.",
+    "entity_url": "https://www.wikidata.org/wiki/Q92809"
+  },
+  "ambiguous": false
+}
