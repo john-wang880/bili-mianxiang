@@ -1,0 +1,53 @@
+{
+  "day": 36,
+  "day_in_video": false,
+  "topic": "沃伦·巴菲特",
+  "pool_topic": "沃伦·巴菲特",
+  "headline": "巴菲特没抹掉的十二美分半",
+  "title": "36.一日一面相：沃伦·巴菲特",
+  "desc": "沃伦·巴菲特，一九三零年至二零二六年。只差十二美分半，巴菲特从打算卖出股票，变成了伯克希尔的掌舵人。纺织厂关门后，当初五千美元一台的织布机，只卖了二十六美元。\n本视频由AI辅助创作。\n参考资料\nhttps://www.xinhuanet.com/20261202/26b0d54e1f7045d5bef02e9558c21d5b/c.html\nhttps://www.berkshirehathaway.com/letters/2014ltr.pdf#page=23\n《神相全编》卷一·《十二宫诀·一命宫》·扫描第67页（上海文明书局印行本）\nhttps://www.berkshirehathaway.com/letters/1985.html\n画像来源：维基共享资源 Warren Buffett at the 2015 SelectUSA Investment Summit (cropped).jpg（USA International Trade Administration，Public domain） https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "一日一面相",
+    "巴菲特",
+    "伯克希尔",
+    "人物故事"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "ai_generated": true,
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.3075880758807588,
+      "life": 0.551490514905149,
+      "opinion": 0.14092140921409213
+    },
+    "audio_share": {
+      "portrait": 0.29616331814819147,
+      "life": 0.569570338356111,
+      "opinion": 0.13426634349569758
+    },
+    "seconds": 171.22,
+    "on_target": true,
+    "episode_seconds": 176.82,
+    "story_start": 21.313
+  },
+  "caption_count": 62,
+  "book_excerpts": [
+    "quan-67"
+  ],
+  "intro": {
+    "file": "intro.mp4",
+    "frames": 168,
+    "seconds": 5.6,
+    "body_frames": 5137,
+    "sha256": "7958b8aa582f82c90d1dcce0c93943cd6828f4c3b916f75b979f7f6ecf4679fb",
+    "video_sha256": "03e7775689d4e1df19a0303b523a4869d477d81c5a69f61b97b7c889abb1ece9",
+    "captions_sha256": "952dc4da06bc1729f63139eb938cf50cfc53c20268a8f9fdbb3a2831d94e080d"
+  }
+}
