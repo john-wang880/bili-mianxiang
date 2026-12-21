@@ -1,0 +1,53 @@
+{
+  "day": 37,
+  "day_in_video": false,
+  "topic": "稻叶敦志",
+  "pool_topic": "稻叶敦志",
+  "headline": "稻叶敦志：角色可以全换，合体玩法得留",
+  "title": "37.一日一面相：稻叶敦志",
+  "desc": "稻叶敦志，一九七一年至今。《神奇101》拿不到角色授权，稻叶敦志和神谷英树换掉了整批角色，却保住了合体玩法。两人又为英雄的画风吵了一架。游戏表现不及预期，稻叶依然年年争取重新发行。他的固执，究竟用在了哪里？\n本视频由AI辅助创作。\n参考资料\nhttps://www.platinumgames.com/company/overview/\nhttps://www.nintendo.co.jp/wiiu/interview/acmj/vol2/index2.html\n《麻衣相法》上册卷二·眉形图·扫描第60页（上海文明书局印行本）\nhttps://www.videogameschronicle.com/features/interviews/wonderful-101-remastered/\n画像来源：维基共享资源 Atsushi Inaba (cropped).jpg（Raffaele Torre ( Dynax )，CC BY-SA 3.0） https://commons.wikimedia.org/wiki/File:Atsushi_Inaba_(cropped).jpg http://creativecommons.org/licenses/by-sa/3.0/\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "稻叶敦志",
+    "一日一面相",
+    "神奇101",
+    "白金工作室"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "ai_generated": true,
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.32644628099173556,
+      "life": 0.5950413223140496,
+      "opinion": 0.07851239669421488
+    },
+    "audio_share": {
+      "portrait": 0.31958206063737044,
+      "life": 0.6012579509864067,
+      "opinion": 0.07915998837622293
+    },
+    "seconds": 161.307,
+    "on_target": true,
+    "episode_seconds": 166.907,
+    "story_start": 19.065
+  },
+  "caption_count": 62,
+  "book_excerpts": [
+    "ma1-60"
+  ],
+  "intro": {
+    "file": "intro.mp4",
+    "frames": 168,
+    "seconds": 5.6,
+    "body_frames": 4839,
+    "sha256": "7958b8aa582f82c90d1dcce0c93943cd6828f4c3b916f75b979f7f6ecf4679fb",
+    "video_sha256": "5cb59239440718d4f6b1df652f6528d7f896d956b37baf82da97b1fbb6ebc0c9",
+    "captions_sha256": "eedd234a9c8b977fd2f998dea4c8fab0cdc9c08701360913f7d7344a211b4a6d"
+  }
+}
