@@ -1,0 +1,54 @@
+{
+  "day": 38,
+  "day_in_video": false,
+  "topic": "德米斯·哈萨比斯",
+  "pool_topic": "德米斯·哈萨比斯",
+  "headline": "十一岁那盘棋，哈萨比斯认输早了一步",
+  "title": "38.一日一面相：德米斯·哈萨比斯",
+  "desc": "德米斯·哈萨比斯，一九七六年至今。一盘本可以逼和的棋，让哈萨比斯开始琢磨，花一辈子争个冠军，值吗？从棋盘到诺贝尔化学奖，看看他把这股较真的劲儿用在了哪里。\n本视频由AI辅助创作。\n参考资料\nhttps://www.news.cn/digital/20241010/e26890d2cf58433c964f2f2a8232eb85/c.html\nhttps://desertis.land/person/demis-hassabis\n《麻衣相法》上册卷二·口形图·扫描第87页（上海文明书局印行本）\nhttps://achievement.org/achiever/demis-hassabis-ph-d/\nhttps://deepmind.google/blog/alphafold-reveals-the-structure-of-the-protein-universe/\nhttps://www.nobelprize.org/uploads/2024/10/press-chemistryprize2024-3.pdf\n画像来源：维基共享资源 Demis Hassabis, 2024 Nobel Prize Laureate in Chemistry 7 (cropped).jpg（John Sears，CC BY-SA 4.0） https://commons.wikimedia.org/wiki/File:Demis_Hassabis,_2024_Nobel_Prize_Laureate_in_Chemistry_7_(cropped).jpg https://creativecommons.org/licenses/by-sa/4.0\n肖像经裁切、排版，改编肖像沿用 CC BY-SA 4.0 许可。\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "一日一面相",
+    "哈萨比斯",
+    "人工智能",
+    "诺贝尔化学奖"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "ai_generated": true,
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.3064295485636115,
+      "life": 0.5745554035567716,
+      "opinion": 0.11901504787961696
+    },
+    "audio_share": {
+      "portrait": 0.3176639182449662,
+      "life": 0.5672178583678241,
+      "opinion": 0.11511822338720956
+    },
+    "seconds": 157.56,
+    "on_target": true,
+    "episode_seconds": 163.16,
+    "story_start": 19.617
+  },
+  "narration_voice": "OpenAI Coral",
+  "caption_count": 64,
+  "book_excerpts": [
+    "ma1-87"
+  ],
+  "intro": {
+    "file": "intro.mp4",
+    "frames": 168,
+    "seconds": 5.6,
+    "body_frames": 4727,
+    "sha256": "7958b8aa582f82c90d1dcce0c93943cd6828f4c3b916f75b979f7f6ecf4679fb",
+    "video_sha256": "f79f00ace1a713cf7a16f885cb00e4216dd1c167d84453e81595bbc855f962b0",
+    "captions_sha256": "3070db955378f06c3ac3a3f0b2672e6d93d26fe9f74f35b17647261f4faa0ac0"
+  }
+}

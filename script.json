@@ -1,0 +1,217 @@
+{
+  "topic": "德米斯·哈萨比斯",
+  "title": "十一岁那盘棋，哈萨比斯认输早了一步",
+  "cover_text": "德米斯·哈萨比斯",
+  "scenes": [
+    {
+      "section": "identity",
+      "image_prompt": "",
+      "lines": [
+        "德米斯·哈萨比斯，一九七六年至今。"
+      ]
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "英国人工智能研究者。"
+      ],
+      "section": "intro",
+      "source_url": "https://www.news.cn/digital/20241010/e26890d2cf58433c964f2f2a8232eb85/c.html"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "从面相上来看，哈萨比斯这张脸，笑得还挺乖吧？可他十一岁那年，输了一盘棋，连下棋这件事都给怀疑上了。"
+      ],
+      "section": "portrait",
+      "feature": "微笑",
+      "source_url": "",
+      "classic_source": "",
+      "book_basis": "",
+      "photo_detail": "",
+      "reading": ""
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "那场国际象棋比赛，对手是个大人。两个人下到了第十个钟头。",
+        "眼看自己的王被困住了，他累得够呛，认输了。",
+        "结果对手站起来，给他摆了一步棋。把手里威力最大的棋子，王后，白送给对方吃。",
+        "这么一来，他的王反倒无路可走，又没被将军。这叫逼和。",
+        "能保住平局的那一步，他偏偏在认输以后才看见。",
+        "他后来回忆，当时满大厅都是棋手。这么多聪明脑袋，耗上一整天，就为了分个输赢。",
+        "要是把这股聪明劲儿拿去研究怎么治病，是不是更划算？"
+      ],
+      "section": "life",
+      "source_url": "https://desertis.land/person/demis-hassabis"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "《麻衣相法》画仰月口，嘴角两头往上翘。照片里，哈萨比斯双唇合着，嘴角只往上提了一点。",
+        "笑起来还带点孩子气。可他输棋以后琢磨的事，哪像个十一岁的孩子？",
+        "这孩子较真的地方挺特别，连争第一这件事值不值得，他都要算一笔账。"
+      ],
+      "section": "portrait",
+      "feature": "嘴角的弧度",
+      "source_url": "https://desertis.land/person/demis-hassabis",
+      "classic_source": "《麻衣相法》上册卷二·口形图·扫描第87页",
+      "book_basis": "《麻衣相法》画仰月口，嘴角两头往上翘。",
+      "photo_detail": "照片里，哈萨比斯双唇合着，嘴角只往上提了一点。",
+      "reading": "这孩子较真的地方挺特别，连争第一这件事值不值得，他都要算一笔账。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "哈萨比斯原先是奔着世界冠军去的。可他越往上打，越得花时间背开局，钻研那些出了棋室就很难用上的招数。",
+        "后来他放下了争世界冠军的打算，跟人合伙办了家人工智能公司。",
+        "结果呢？二零一六年，他的团队做出名堂来，靠的还是一盘棋。",
+        "这回换成了围棋。他们开发的阿尔法围棋，在首尔以四比一赢了李世石。"
+      ],
+      "section": "life",
+      "source_url": "https://achievement.org/achiever/demis-hassabis-ph-d/"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "再看那副蓝眼镜，眉毛贴着镜框的上沿，目光正对着镜头。脸上带笑，眼神倒挺专注。",
+        "这人挺有意思，嫌下棋费脑子，绕了一圈，又把棋盘给搬回来了。",
+        "可这一回，棋盘成了考场。机器的本事有多大，让它跟高手下一盘，立马见分晓。"
+      ],
+      "section": "portrait",
+      "feature": "蓝框下的目光",
+      "source_url": "https://achievement.org/achiever/demis-hassabis-ph-d/",
+      "classic_source": "",
+      "book_basis": "",
+      "photo_detail": "",
+      "reading": "这人挺有意思，嫌下棋费脑子，绕了一圈，又把棋盘给搬回来了。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "后来，哈萨比斯和同事们用人工智能，去预测蛋白质的立体结构。",
+        "到了二零二二年，他们和欧洲生物信息研究所合作，公开了两亿多个蛋白质的预测结构，谁都可以免费查。"
+      ],
+      "section": "life",
+      "source_url": "https://deepmind.google/blog/alphafold-reveals-the-structure-of-the-protein-universe/"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "又过了两年，他和同事约翰·江珀，凭这项研究，分享了诺贝尔化学奖的一半。"
+      ],
+      "section": "life",
+      "source_url": "https://www.nobelprize.org/uploads/2024/10/press-chemistryprize2024-3.pdf"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "那盘棋，要是舍得把王后送出去，就能保住半分。",
+        "可哈萨比斯后来肯放下的，比一颗棋子贵多了。那是他的世界冠军梦。",
+        "十一岁那年，最可惜的是他认输早了一步。可要拿一辈子去争那个冠军，他倒是收手收得正是时候。"
+      ],
+      "section": "opinion",
+      "source_url": "https://achievement.org/achiever/demis-hassabis-ph-d/"
+    }
+  ],
+  "visual_argument": {
+    "impression": "哈萨比斯这张脸，笑得还挺乖吧？可他十一岁那年，输了一盘棋，连下棋这件事都给怀疑上了。",
+    "reading": "这孩子较真的地方挺特别，连争第一这件事值不值得，他都要算一笔账。",
+    "closing": "十一岁那年，最可惜的是他认输早了一步。可要拿一辈子去争那个冠军，他倒是收手收得正是时候。"
+  },
+  "desc": "德米斯·哈萨比斯，一九七六年至今。一盘本可以逼和的棋，让哈萨比斯开始琢磨，花一辈子争个冠军，值吗？从棋盘到诺贝尔化学奖，看看他把这股较真的劲儿用在了哪里。",
+  "tags": [
+    "一日一面相",
+    "哈萨比斯",
+    "人工智能",
+    "诺贝尔化学奖",
+    "人物故事"
+  ],
+  "portrait_prompt": "",
+  "fact_review": {
+    "status": "skipped",
+    "source_check": "editorial",
+    "references": [
+      "https://www.news.cn/digital/20241010/e26890d2cf58433c964f2f2a8232eb85/c.html",
+      "https://www.nobelprize.org/uploads/2024/10/press-chemistryprize2024-3.pdf",
+      "https://desertis.land/person/demis-hassabis",
+      "https://achievement.org/achiever/demis-hassabis-ph-d/",
+      "https://deepmind.google/research/alphago/",
+      "https://deepmind.google/blog/alphafold-reveals-the-structure-of-the-protein-universe/"
+    ]
+  },
+  "copy_rule": "portrait_life_commentary_v6",
+  "research": {
+    "name": "德米斯·哈萨比斯",
+    "display_name": "德米斯·哈萨比斯",
+    "lifespan": "1976年—至今",
+    "birth": "1976",
+    "death": "",
+    "status": "living",
+    "ambiguous": false,
+    "as_of": "2026-12-21",
+    "wiki": {
+      "qid": "Q3022141",
+      "name": "杰米斯·哈萨比斯",
+      "title": "Demis Hassabis",
+      "url": "https://en.wikipedia.org/wiki/Demis_Hassabis",
+      "names": [
+        "Demis Hassabis",
+        "杰米斯·哈萨比斯",
+        "Hassabis",
+        "Sir Demis Hassabis",
+        "哈萨比斯",
+        "戴密斯·哈萨比斯"
+      ]
+    },
+    "sources": [
+      "https://www.news.cn/digital/20241010/e26890d2cf58433c964f2f2a8232eb85/c.html",
+      "https://www.nobelprize.org/uploads/2024/10/press-chemistryprize2024-3.pdf",
+      "https://desertis.land/person/demis-hassabis",
+      "https://achievement.org/achiever/demis-hassabis-ph-d/",
+      "https://deepmind.google/research/alphago/",
+      "https://deepmind.google/blog/alphafold-reveals-the-structure-of-the-protein-universe/"
+    ],
+    "facts": [
+      {
+        "subject": "德米斯·哈萨比斯",
+        "claim": "德米斯·哈萨比斯是英国人工智能研究者，深层思维公司联合创始人。",
+        "url": "https://www.news.cn/digital/20241010/e26890d2cf58433c964f2f2a8232eb85/c.html"
+      },
+      {
+        "subject": "德米斯·哈萨比斯",
+        "claim": "哈萨比斯生于1976年，与约翰·江珀因预测蛋白质结构分享2024年诺贝尔化学奖的一半。",
+        "url": "https://www.nobelprize.org/uploads/2024/10/press-chemistryprize2024-3.pdf"
+      },
+      {
+        "subject": "德米斯·哈萨比斯",
+        "claim": "在英国广播公司采访中回忆，十一岁时一盘国际象棋下到了第十个小时，他疲惫之下认输，对手随即展示弃后逼和的走法。他开始反思人的脑力是否另有用处。",
+        "url": "https://desertis.land/person/demis-hassabis"
+      },
+      {
+        "subject": "德米斯·哈萨比斯",
+        "claim": "他小时候曾以世界冠军为目标，后来意识到越想冲顶就越需要专注于棋局特有的知识。他把下棋比作给大脑健身，也解释过游戏和人工智能训练的关系。",
+        "url": "https://achievement.org/achiever/demis-hassabis-ph-d/"
+      },
+      {
+        "subject": "德米斯·哈萨比斯",
+        "claim": "2016年，阿尔法围棋在首尔以四比一战胜李世石。",
+        "url": "https://deepmind.google/research/alphago/"
+      },
+      {
+        "subject": "德米斯·哈萨比斯",
+        "claim": "2022年，团队与欧洲生物信息研究所将公开的蛋白质结构预测数据库扩展到超过两亿条。",
+        "url": "https://deepmind.google/blog/alphafold-reveals-the-structure-of-the-protein-universe/"
+      }
+    ],
+    "birth_source": "https://www.nobelprize.org/uploads/2024/10/press-chemistryprize2024-3.pdf",
+    "status_source": "https://achievement.org/achiever/demis-hassabis-ph-d/",
+    "mode": "editorial"
+  },
+  "portrait_asset": "selected-photo",
+  "portrait_source": {
+    "file": "portrait_source_7ad30719ac150b437782b9790dbfa32937724f9f24f050091f4eadae375c2589.jpg",
+    "sha256": "7ad30719ac150b437782b9790dbfa32937724f9f24f050091f4eadae375c2589",
+    "credit": "画像来源：维基共享资源 Demis Hassabis, 2024 Nobel Prize Laureate in Chemistry 7 (cropped).jpg（John Sears，CC BY-SA 4.0） https://commons.wikimedia.org/wiki/File:Demis_Hassabis,_2024_Nobel_Prize_Laureate_in_Chemistry_7_(cropped).jpg https://creativecommons.org/licenses/by-sa/4.0"
+  }
+}
