@@ -1,0 +1,55 @@
+{
+  "ai_generated": true,
+  "book_excerpts": [
+    "ma1-87"
+  ],
+  "caption_count": 64,
+  "cover": "cover.jpg",
+  "day": 38,
+  "day_in_video": false,
+  "desc": "德米斯·哈萨比斯，一九七六年至今。一盘本可以逼和的棋，让哈萨比斯开始琢磨，花一辈子争个冠军，值吗？从棋盘到诺贝尔化学奖，看看他把这股较真的劲儿用在了哪里。\n本视频由AI辅助创作。\n参考资料\nhttps://www.news.cn/digital/20241010/e26890d2cf58433c964f2f2a8232eb85/c.html\nhttps://desertis.land/person/demis-hassabis\n《麻衣相法》上册卷二·口形图·扫描第87页（上海文明书局印行本）\nhttps://achievement.org/achiever/demis-hassabis-ph-d/\nhttps://deepmind.google/blog/alphafold-reveals-the-structure-of-the-protein-universe/\nhttps://www.nobelprize.org/uploads/2024/10/press-chemistryprize2024-3.pdf\n画像来源：维基共享资源 Demis Hassabis, 2024 Nobel Prize Laureate in Chemistry 7 (cropped).jpg（John Sears，CC BY-SA 4.0） https://commons.wikimedia.org/wiki/File:Demis_Hassabis,_2024_Nobel_Prize_Laureate_in_Chemistry_7_(cropped).jpg https://creativecommons.org/licenses/by-sa/4.0\n肖像经裁切、排版，改编肖像沿用 CC BY-SA 4.0 许可。\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "headline": "十一岁那盘棋，哈萨比斯认输早了一步",
+  "intro": {
+    "body_frames": 5035,
+    "captions_sha256": "3a3e1fbfc58bec9a7b9fa555cc8a060e4ff4bccfb4d45e485dc960feb8d456f4",
+    "file": "intro.mp4",
+    "frames": 168,
+    "seconds": 5.6,
+    "sha256": "29aae3f8148f799297785a51230f2196c311c76b29e13f196fb6630a49c3f362",
+    "video_sha256": "05c4ddde802c3d52d2a30652982a11f6a53151ecb9566d138e6b986ecea73ab0"
+  },
+  "narration_structure": {
+    "audio_share": {
+      "life": 0.5526153846153847,
+      "opinion": 0.12779487179487187,
+      "portrait": 0.31958974358974346
+    },
+    "episode_seconds": 173.433,
+    "on_target": true,
+    "seconds": 167.833,
+    "story_start": 20.967,
+    "text_share": {
+      "life": 0.5745554035567716,
+      "opinion": 0.11901504787961696,
+      "portrait": 0.3064295485636115
+    }
+  },
+  "narration_voice": "Microsoft 云健 (zh-CN-YunjianNeural)",
+  "pool_topic": "德米斯·哈萨比斯",
+  "revision": "云健男声版（含片头）",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "一日一面相",
+    "哈萨比斯",
+    "人工智能",
+    "诺贝尔化学奖"
+  ],
+  "title": "38.一日一面相：德米斯·哈萨比斯",
+  "topic": "德米斯·哈萨比斯",
+  "video": "video.mp4"
+}
