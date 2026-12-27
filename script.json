@@ -1,0 +1,232 @@
+{
+  "topic": "理查德·费曼",
+  "title": "费曼调查挑战者号，那杯冰水是怎么来的？",
+  "cover_text": "理查德·费曼",
+  "scenes": [
+    {
+      "section": "identity",
+      "image_prompt": "",
+      "lines": [
+        "理查德·费曼，一九一八年至一九八八年。"
+      ]
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "他是参与调查挑战者号事故的物理学家。"
+      ],
+      "section": "intro",
+      "source_url": "https://en.wikipedia.org/wiki/Richard_Feynman"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "从面相上来看，费曼笑得有点调皮。",
+        "嘴唇抿着，两个嘴角倒都翘起来了。"
+      ],
+      "section": "portrait",
+      "feature": "抿着嘴笑的神情",
+      "source_url": "",
+      "classic_source": "",
+      "book_basis": "",
+      "photo_detail": "",
+      "reading": ""
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "调查挑战者号事故时，提醒费曼留意低温的线索，几经转手。",
+        "据宇航员萨莉·赖德的伴侣回忆，一名航天局工程师在走廊里递给赖德一张数据表。",
+        "表上记的是温度跟密封圈回弹性的关系。",
+        "赖德怕亲自出面会暴露工程师的身份，就把表交给了调查委员会的库蒂纳少将，由他去点拨费曼。"
+      ],
+      "section": "life",
+      "source_url": "https://physicstoday.aip.org/news/q-a-tam-oshaughnessy-honors-sally-rides-courage-and-character"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "费曼回忆，他找航天局要橡胶在不同温度下的回弹数据，收到了一叠层层转交的公文。",
+        "数据倒是夹在里头，可测的是橡胶压上两个钟头，得花几个钟头才能恢复原状。",
+        "费曼要问的是，发射那一刹那，橡胶能不能及时弹回来。",
+        "这得按毫秒算。",
+        "当天在酒店吃晚饭，看见桌上那杯冰水，费曼想出了个办法，决定第二天当众试给大家看。"
+      ],
+      "section": "life",
+      "source_url": "https://scilib-physics.narod.ru/Feynman/WDYC/en/What_Do_You_Care.html"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "《神相水镜集》里有一篇《论眉》，讲到眉毛的起伏。",
+        "费曼的眉毛靠鼻梁这头浓，往外略微一挑，底下两只眼睛却眯成了两道缝。",
+        "眼下还各有一道弯弯的褶子，笑意比嘴角还浓。",
+        "想想他拿一杯冰水去对付那一叠公文，这副笑模样倒挺贴切。",
+        "费曼这人，办法上肯图省事，问题上可一点都不肯将就。"
+      ],
+      "section": "portrait",
+      "feature": "向外挑起的眉线和眯起的眼睛",
+      "source_url": "https://scilib-physics.narod.ru/Feynman/WDYC/en/What_Do_You_Care.html",
+      "classic_source": "《神相水镜集》上册卷一·《论眉》·扫描第49页",
+      "book_basis": "《神相水镜集》里有一篇《论眉》，讲到眉毛的起伏。",
+      "photo_detail": "费曼的眉毛靠鼻梁这头浓，往外略微一挑，底下两只眼睛却眯成了两道缝。",
+      "reading": "费曼这人，办法上肯图省事，问题上可一点都不肯将就。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "航天局的比尔·格雷厄姆提醒他，开会用的接头模型里就有两块密封圈橡胶。",
+        "第二天一早，费曼冒雪等五金店开门，买了螺丝刀、钳子和店里最小的夹子。",
+        "他原本觉得，头一回就当众做，既坦率又有戏剧性。",
+        "可他还是忍不住先在格雷厄姆办公室试了一遍，又把橡胶装了回去。"
+      ],
+      "section": "life",
+      "source_url": "https://scilib-physics.narod.ru/Feynman/WDYC/en/What_Do_You_Care.html"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "听证会上，费曼先请航天局官员确认，接头有活动的余地，密封材料受压后必须能弹回来。",
+        "休会结束，他报出了冰水试验的结果。",
+        "在零摄氏度的冰水里，橡胶受压后松开，至少好几秒都没恢复原状。"
+      ],
+      "section": "life",
+      "source_url": "https://www.nasa.gov/history/rogersrep/v4part4.htm"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "费曼最难对付的地方，是公文传了好几道，数据也交了，他还要追究，测的那几个钟头，跟发射时要紧的那几毫秒，到底有什么关系。"
+      ],
+      "section": "opinion",
+      "source_url": "https://scilib-physics.narod.ru/Feynman/WDYC/en/What_Do_You_Care.html"
+    }
+  ],
+  "visual_argument": {
+    "impression": "费曼笑得有点调皮。",
+    "reading": "费曼这人，办法上肯图省事，问题上可一点都不肯将就。",
+    "closing": "费曼最难对付的地方，是公文传了好几道，数据也交了，他还要追究，测的那几个钟头，跟发射时要紧的那几毫秒，到底有什么关系。"
+  },
+  "desc": "理查德·费曼，一九一八年至一九八八年。第40期｜挑战者号事故调查中，一张密封圈数据表从工程师手里传到萨莉·赖德手里，再由库蒂纳少将向费曼提示低温问题。费曼在晚餐桌上想出了冰水演示的办法。他要追究的，是航天局交来的数据究竟回答了什么问题。",
+  "tags": [
+    "理查德·费曼",
+    "一日一面相",
+    "挑战者号",
+    "萨莉·赖德",
+    "冰水实验",
+    "航天史",
+    "物理学家"
+  ],
+  "portrait_prompt": "A grainy black-and-white portrait painting of a young adult man in his twenties, facing almost straight ahead. He has a long oval face with a broad forehead, gently tapering cheeks and a rounded chin. Thick dark eyebrows rise slightly toward the outer ends, above narrow smiling eyes with distinct curved folds underneath. His nose has a straight bridge, a rounded tip and fairly broad nostrils. His lips are closed in a playful, slightly uneven smile, the corner on the viewer's right a little higher. Clean-shaven, with thick dark hair brushed upward and back in a loose, high wave, shorter at the sides. A plain light-colored period shirt with a soft collar, no headwear. Mid-20th-century photographic appearance, pale neutral background, close frontal composition, soft tonal transitions and visible film grain.",
+  "fact_review": {
+    "status": "skipped",
+    "revised": false
+  },
+  "copy_rule": "portrait_life_commentary_v6",
+  "research": {
+    "as_of": "2026-12-27",
+    "mode": "web_search",
+    "name": "理查德·费曼",
+    "display_name": null,
+    "name_source": null,
+    "identity_check": {
+      "input": "理查德·费曼",
+      "qid": "Q39246",
+      "reason": "同一人物条目"
+    },
+    "lifespan": "1918年—1988年",
+    "status": "deceased",
+    "facts": [
+      {
+        "subject": "理查德·费曼",
+        "claim": "据宇航员萨莉·赖德的伴侣塔姆·奥肖内西回忆，调查挑战者号事故期间，一名NASA工程师在走廊里递给赖德一张记录O形密封圈回弹性与温度关系的数据表。赖德担心亲自出面会暴露工程师的身份，便把表交给调查委员会委员唐纳德·库蒂纳少将，由库蒂纳向费曼暗示低温问题。",
+        "url": "https://physicstoday.aip.org/news/q-a-tam-oshaughnessy-honors-sally-rides-courage-and-character"
+      },
+      {
+        "subject": "理查德·费曼",
+        "claim": "据库蒂纳事后回忆，库蒂纳请费曼到家里吃饭，带费曼去车库看一辆1973年的欧宝GT。费曼问起拆下来的零件，库蒂纳说那是正在清洗的化油器，又提到里面的O形圈遇冷会漏，问这是否与航天飞机的事故有关。费曼当时没有回答。",
+        "url": "https://en.wikipedia.org/wiki/Donald_Kutyna"
+      },
+      {
+        "subject": "理查德·费曼",
+        "claim": "费曼回忆，自己请NASA提供橡胶在不同温度下的回弹数据，收到的却是一叠逐级转交的公文，夹在中间的数据记录的是橡胶受压两小时后如何在数小时内复原，而费曼想知道的是发射时毫秒尺度的反应。当天在酒店吃晚饭，费曼看到桌上的冰水，想到可以自己取样测试，并决定在次日公开会议上演示。",
+        "url": "https://scilib-physics.narod.ru/Feynman/WDYC/en/What_Do_You_Care.html"
+      },
+      {
+        "subject": "理查德·费曼",
+        "claim": "NASA的比尔·格雷厄姆提醒费曼，会议要用的助推器接头模型里就有两块密封圈橡胶。次日清晨，费曼冒雪等五金店开门，买了螺丝刀、钳子和店里最小的C形夹。费曼后来承认，虽然觉得当众第一次试验更坦率、更有戏剧性，还是忍不住在格雷厄姆办公室先用钳子取出橡胶试了一遍，确认有效后再把橡胶装回模型。",
+        "url": "https://scilib-physics.narod.ru/Feynman/WDYC/en/What_Do_You_Care.html"
+      },
+      {
+        "subject": "理查德·费曼",
+        "claim": "1986年2月11日的公开听证会上，费曼先请NASA官员劳伦斯·马洛伊确认，接头存在活动间隙，密封材料必须能在受压后回弹。休会结束后，费曼向马洛伊报告冰水试验的结果：把密封圈材料浸在冰水中加压，再解除压力，橡胶在32华氏度（0摄氏度）下至少数秒没有恢复原状。委员会主席威廉·罗杰斯随即表示，将在讨论天气的会议上进一步审议此事。",
+        "url": "https://www.nasa.gov/history/rogersrep/v4part4.htm"
+      },
+      {
+        "subject": "理查德·费曼",
+        "claim": "费曼在调查报告附录F中追问，为什么过去飞行中密封圈被烧蚀的深度达到半径的三分之一，竟能被解释成还有三倍安全系数。费曼用桥梁打比方：若一座新桥承受正常设计载荷时，横梁就裂开三分之一，即使桥没有倒，也不能据此宣称还有三倍余量。密封圈本来就不该被烧蚀，损伤是警报，不是安全证明。",
+        "url": "https://www.nasa.gov/history/rogersrep/v2appf.htm"
+      },
+      {
+        "subject": "理查德·费曼",
+        "claim": "据费曼回忆，委员会准备删改费曼的个人报告，并把呼吁政府和全国继续支持NASA的文字列为第十项建议。费曼发电报给罗杰斯，要求取消第十项建议并保留个人报告第23稿，否则撤下自己的签名。库蒂纳居中协调后，费曼同意删去个人报告末尾一处重复论点，也同意保留支持NASA的文字，但不把它列为正式建议。最终费曼签署了总报告，个人报告作为附录发表。",
+        "url": "https://scilib-physics.narod.ru/Feynman/WDYC/en/What_Do_You_Care.html"
+      }
+    ],
+    "sources": [
+      "https://physicstoday.aip.org/news/richard-feynman-1918-88",
+      "https://home.nps.gov/people/manhattan-project-scientists-richard-p-feynman.htm",
+      "https://physicstoday.aip.org/news/q-a-tam-oshaughnessy-honors-sally-rides-courage-and-character",
+      "https://en.wikipedia.org/wiki/Donald_Kutyna",
+      "https://scilib-physics.narod.ru/Feynman/WDYC/en/What_Do_You_Care.html",
+      "https://www.nasa.gov/history/rogersrep/v4part4.htm",
+      "https://www.nasa.gov/history/rogersrep/v2appf.htm",
+      "https://en.wikipedia.org/wiki/Richard_Feynman",
+      "https://www.wikidata.org/wiki/Q39246"
+    ],
+    "birth_source": "https://physicstoday.aip.org/news/richard-feynman-1918-88",
+    "status_source": "https://home.nps.gov/people/manhattan-project-scientists-richard-p-feynman.htm",
+    "wiki": {
+      "qid": "Q39246",
+      "title": "Richard Feynman",
+      "names": [
+        "Richard Feynman",
+        "理查德·菲利普斯·費曼",
+        "理查德·费曼",
+        "理查德·費曼",
+        "理查得·费曼",
+        "费因曼",
+        "理查·費曼",
+        "费因曼，R.P.",
+        "費因曼",
+        "理察·費曼",
+        "里查德·费曼",
+        "理查德·费因曼",
+        "费曼",
+        "理查·費因曼",
+        "理查德·菲利普·費曼",
+        "李察·费因曼",
+        "理查德·菲利普·费因曼"
+      ],
+      "descriptions": [
+        "American theoretical physicist (1918–1988)",
+        "美國理論物理學家（1918－1988）",
+        "美国物理学家"
+      ],
+      "name": "理查德·费曼",
+      "birth": "1918",
+      "death": "1988",
+      "status": "deceased",
+      "url": "https://en.wikipedia.org/wiki/Richard_Feynman",
+      "extract": "Richard Phillips Feynman (; May 11, 1918 – February 15, 1988) was an American theoretical physicist. He shared the 1965 Nobel Prize in Physics with Julian Schwinger and Shin'ichirō Tomonaga \"for their fundamental work in quantum electrodynamics (QED), with deep-ploughing consequences for the physics of elementary particles\".\nHe is also known for his work in the path integral formulation of quantum mechanics, the theory of the physics of the superfluidity of supercooled liquid helium, and the parton model. Feynman developed a pictorial representation scheme for the mathematical expressions describing the behavior of subatomic particles, which later became known as Feynman diagrams and remains widely used.\nHe worked on the Manhattan Project during World War II and became known to the wider public in the 1980s as a member of the Rogers Commission, the panel that investigated the Space Shuttle Challenger disaster. Along with his work in theoretical physics, Feynman has been credited with having pioneered the field of quantum computing and introducing the concept of nanotechnology. He held the Richard C. Tolman professorship in theoretical physics at the California Institute of Technology...",
+      "entity_url": "https://www.wikidata.org/wiki/Q39246"
+    },
+    "ambiguous": false
+  },
+  "portrait_asset": "selected-photo",
+  "portrait_source": {
+    "file": "portrait_source_91344ba2b8015d1205da24e672df9b76bc2eb50231a13904e1f0ca8681dacf97.jpg",
+    "sha256": "91344ba2b8015d1205da24e672df9b76bc2eb50231a13904e1f0ca8681dacf97",
+    "credit": "画像来源：维基共享资源 Richard Feynman's badge photo from Los Alamos National Laboratory.jpg（Credit Line: Los Alamos National Laboratory, courtesy AIP Emilio Segrè Visual Archives，CC0） https://commons.wikimedia.org/wiki/File:Richard_Feynman%27s_badge_photo_from_Los_Alamos_National_Laboratory.jpg http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  }
+}

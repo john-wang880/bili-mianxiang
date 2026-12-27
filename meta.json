@@ -1,0 +1,100 @@
+{
+  "day": 40,
+  "day_in_video": false,
+  "topic": "理查德·费曼",
+  "pool_topic": "理查德·费曼",
+  "headline": "费曼调查挑战者号，那杯冰水是怎么来的？",
+  "title": "40.一日一面相：理查德·费曼",
+  "desc": "理查德·费曼，一九一八年至一九八八年。第40期｜挑战者号事故调查中，一张密封圈数据表从工程师手里传到萨莉·赖德手里，再由库蒂纳少将向费曼提示低温问题。费曼在晚餐桌上想出了冰水演示的办法。他要追究的，是航天局交来的数据究竟回答了什么问题。\n本视频由AI辅助创作。\n参考资料\nhttps://en.wikipedia.org/wiki/Richard_Feynman\nhttps://physicstoday.aip.org/news/q-a-tam-oshaughnessy-honors-sally-rides-courage-and-character\nhttps://scilib-physics.narod.ru/Feynman/WDYC/en/What_Do_You_Care.html\n《神相水镜集》上册卷一·《论眉》·扫描第49页（上海文明书局印行本）\nhttps://www.nasa.gov/history/rogersrep/v4part4.htm\n画像来源：维基共享资源 Richard Feynman's badge photo from Los Alamos National Laboratory.jpg（Credit Line: Los Alamos National Laboratory, courtesy AIP Emilio Segrè Visual Archives，CC0） https://commons.wikimedia.org/wiki/File:Richard_Feynman%27s_badge_photo_from_Los_Alamos_National_Laboratory.jpg http://creativecommons.org/publicdomain/zero/1.0/deed.en\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "理查德·费曼",
+    "一日一面相",
+    "挑战者号",
+    "萨莉·赖德"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "ai_generated": true,
+  "narration_voice": "zh-CN-XiaoxiaoNeural",
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.21515151515151515,
+      "life": 0.706060606060606,
+      "opinion": 0.07878787878787878
+    },
+    "audio_share": {
+      "portrait": 0.21806945729240204,
+      "life": 0.7058786482330736,
+      "opinion": 0.07605189447452444
+    },
+    "seconds": 154.811,
+    "on_target": true,
+    "episode_seconds": 160.411,
+    "story_start": 21.008
+  },
+  "caption_count": 52,
+  "book_excerpts": [],
+  "intro": {
+    "file": "intro.mp4",
+    "frames": 168,
+    "seconds": 5.6,
+    "body_frames": 4644,
+    "sha256": "7958b8aa582f82c90d1dcce0c93943cd6828f4c3b916f75b979f7f6ecf4679fb",
+    "video_sha256": "b9b69f3ed1f95fb6dd405a6bc1a79089c299e48416e82b18919aad0c93f75a10",
+    "captions_sha256": "930b247df809f18092aa5da02734348192d05184749bd2e15810a0537b74d75f"
+  },
+  "audio_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [],
+    "caption_count": 52,
+    "seconds": 160.4,
+    "lufs": -16.0,
+    "true_peak_dbtp": -4.0,
+    "lra_lu": 1.6,
+    "silence_start": 159.7,
+    "longest_silence": 0.72,
+    "silent": false,
+    "decoded_seconds": 160.42675,
+    "narration": {
+      "seconds": 154.811,
+      "silence_start": 154.08,
+      "longest_silence": 0.72,
+      "silent": false,
+      "coverage": {
+        "checked": 52,
+        "missing": [],
+        "sparse": [],
+        "min_active_ratio": 0.568,
+        "min_screen": 13,
+        "threshold_dbfs": -39.4
+      },
+      "alignment": {
+        "checked": 52,
+        "failed": [],
+        "review": [],
+        "min_similarity": 0.938,
+        "max_offset_ms": 0.12
+      }
+    }
+  },
+  "screen_check": {
+    "ok": true,
+    "screens": 52,
+    "max_still_seconds": 59.57,
+    "frames_checked": 156,
+    "max_picture_error": 1.42,
+    "max_caption_error": 0.46,
+    "max_caption_tile_error": 3.7,
+    "warnings": [
+      "从 21.0 秒起主画面连续超过 20 秒，可补充图解",
+      "从 86.3 秒起主画面连续超过 20 秒，可补充图解"
+    ]
+  }
+}
