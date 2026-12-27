@@ -1,0 +1,100 @@
+{
+  "day": 42,
+  "day_in_video": false,
+  "topic": "艾伦·图灵",
+  "pool_topic": "艾伦·图灵",
+  "headline": "艾伦·图灵：机器能思考吗？他把问题换了",
+  "title": "42.一日一面相：艾伦·图灵",
+  "desc": "艾伦·图灵，一九一二年至一九五四年。第42期｜机器能思考吗？图灵把这个问题换成了一场模仿游戏。他让机器接替一名男子答题，比较提问者猜错的次数。为了不让机器被几道算术题识破，他甚至提出让机器故意算错。\n本视频由AI辅助创作。\n参考资料\nhttps://en.wikipedia.org/wiki/Alan_Turing\nhttps://academic.oup.com/mind/article/LIX/236/433/986238?login=true\n《神相水镜集》上册卷一·《论眉》·扫描第49页（上海文明书局印行本）\n画像来源：维基共享资源 Alan Turing (1951) (crop).jpg（Elliott &amp; Fry，Public domain） https://commons.wikimedia.org/wiki/File:Alan_Turing_(1951)_(crop).jpg\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "艾伦·图灵",
+    "图灵测试",
+    "模仿游戏",
+    "人工智能"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "ai_generated": true,
+  "narration_voice": "zh-CN-XiaoxiaoNeural",
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.31278890600924497,
+      "life": 0.5439137134052389,
+      "opinion": 0.14329738058551617
+    },
+    "audio_share": {
+      "portrait": 0.3178128796410578,
+      "life": 0.541636433905574,
+      "opinion": 0.14055068645336816
+    },
+    "seconds": 150.396,
+    "on_target": true,
+    "episode_seconds": 155.996,
+    "story_start": 21.212
+  },
+  "caption_count": 51,
+  "book_excerpts": [],
+  "intro": {
+    "file": "intro.mp4",
+    "frames": 168,
+    "seconds": 5.6,
+    "body_frames": 4512,
+    "sha256": "7958b8aa582f82c90d1dcce0c93943cd6828f4c3b916f75b979f7f6ecf4679fb",
+    "video_sha256": "14994f2b2481255b69ea48664d1d5daab68768c804f19ae49a6d0f9f59205061",
+    "captions_sha256": "3c712871b0ad3206b58de859a251f930635d7330a0dc496eee5be90cc7097486"
+  },
+  "audio_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [],
+    "caption_count": 51,
+    "seconds": 156.0,
+    "lufs": -16.1,
+    "true_peak_dbtp": -4.3,
+    "lra_lu": 1.4,
+    "silence_start": 155.28,
+    "longest_silence": 0.72,
+    "silent": false,
+    "decoded_seconds": 156.014875,
+    "narration": {
+      "seconds": 150.395625,
+      "silence_start": 149.66,
+      "longest_silence": 0.72,
+      "silent": false,
+      "coverage": {
+        "checked": 51,
+        "missing": [],
+        "sparse": [],
+        "min_active_ratio": 0.557,
+        "min_screen": 44,
+        "threshold_dbfs": -39.2
+      },
+      "alignment": {
+        "checked": 51,
+        "failed": [],
+        "review": [],
+        "min_similarity": 0.94,
+        "max_offset_ms": 0.12
+      }
+    }
+  },
+  "screen_check": {
+    "ok": true,
+    "screens": 51,
+    "max_still_seconds": 54.63,
+    "frames_checked": 153,
+    "max_picture_error": 1.43,
+    "max_caption_error": 0.41,
+    "max_caption_tile_error": 2.69,
+    "warnings": [
+      "从 21.2 秒起主画面连续超过 20 秒，可补充图解",
+      "从 67.7 秒起主画面连续超过 20 秒，可补充图解"
+    ]
+  }
+}

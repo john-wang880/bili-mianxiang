@@ -1,0 +1,225 @@
+{
+  "topic": "艾伦·图灵",
+  "title": "艾伦·图灵：机器能思考吗？他把问题换了",
+  "cover_text": "艾伦·图灵",
+  "scenes": [
+    {
+      "section": "identity",
+      "image_prompt": "",
+      "lines": [
+        "艾伦·图灵，一九一二年至一九五四年。"
+      ]
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "他是提出图灵测试的英国数学家。"
+      ],
+      "section": "intro",
+      "source_url": "https://en.wikipedia.org/wiki/Alan_Turing"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "从面相上来看，图灵这副神情很专注。",
+        "脸略朝画面左边转，目光还稍稍往上抬。"
+      ],
+      "section": "portrait",
+      "feature": "略微侧过的脸和抬起的目光",
+      "source_url": "",
+      "classic_source": "",
+      "book_basis": "",
+      "photo_detail": "",
+      "reading": ""
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "一九五〇年，图灵发表了《计算机器与智能》，开篇就问，机器能思考吗？",
+        "照常理，接下来该说清楚，什么叫机器，什么叫思考。",
+        "图灵却说，要是按日常用法来定这两个词的意思，恐怕到头来还得做一次民意调查。",
+        "他干脆换了个问题。",
+        "他先设计了一场三个人玩的模仿游戏。",
+        "一男一女负责答题，提问的人单独坐在另一个房间，得凭一问一答，分辨出谁是男的，谁是女的。",
+        "女的尽量帮他猜对，男的想办法让他猜错。",
+        "接着，图灵让机器顶替那个男的。",
+        "他要问的是，换成机器以后，提问的人还会不会像原来那样，经常猜错？"
+      ],
+      "section": "life",
+      "source_url": "https://academic.oup.com/mind/article/LIX/236/433/986238?login=true"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "《神相水镜集》的《论眉》篇，谈到眉毛的起伏，也拿眉尾跟眼尾比长短。",
+        "画面右边这道眉毛，前半截走得挺平，过了眼尾还能看见一小段眉梢往下弯。",
+        "眉梢往下走，底下那只眼睛却往上看，眼神里又多了几分探究的意味。",
+        "图灵较起真来，连题目本身都肯换，偏要把拿什么来比定得清清楚楚。"
+      ],
+      "section": "portrait",
+      "feature": "眉尾往下弯，眼睛却往上看",
+      "source_url": "https://academic.oup.com/mind/article/LIX/236/433/986238?login=true",
+      "classic_source": "《神相水镜集》上册卷一·《论眉》·扫描第49页",
+      "book_basis": "《神相水镜集》的《论眉》篇，谈到眉毛的起伏，也拿眉尾跟眼尾比长短。",
+      "photo_detail": "画面右边这道眉毛，前半截走得挺平，过了眼尾还能看见一小段眉梢往下弯。",
+      "reading": "图灵较起真来，连题目本身都肯换，偏要把拿什么来比定得清清楚楚。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "为了不让声音泄露身份，图灵规定，回答得写下来，最好用打字机打出来。",
+        "哪怕能造出跟真人皮肤一样的人造皮肤，他也觉得没必要给机器披上。",
+        "提问的人能凭借的，就剩下答案本身了。",
+        "可有人提出，机器算得太准，出几道算术题，不就能把它认出来了？",
+        "图灵的办法是，给参加游戏的机器编程序，让它故意算错。"
+      ],
+      "section": "life",
+      "source_url": "https://academic.oup.com/mind/article/LIX/236/433/986238?login=true"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "图灵这张照片里，双唇合着，唇缝中间平平的，到了两边嘴角才微微往下收。",
+        "嘴上看不出一点笑意。",
+        "论起怎么让提问的人上当，图灵倒挺有几分调皮。"
+      ],
+      "section": "portrait",
+      "feature": "平直的唇缝和微微下收的嘴角",
+      "source_url": "https://academic.oup.com/mind/article/LIX/236/433/986238?login=true",
+      "classic_source": "",
+      "book_basis": "",
+      "photo_detail": "",
+      "reading": "论起怎么让提问的人上当，图灵倒挺有几分调皮。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "图灵换掉原来的问题，也舍掉了一个更大的答案。",
+        "哪怕提问的人一回回猜错，机器究竟有没有在思考，还是可以争下去。",
+        "可贵的是，图灵肯把这笔账分开算。",
+        "思考怎么定义，还没个准话，换上机器以后，人猜错了几回，已经可以动手数了。"
+      ],
+      "section": "opinion",
+      "source_url": "https://academic.oup.com/mind/article/LIX/236/433/986238?login=true"
+    }
+  ],
+  "visual_argument": {
+    "impression": "图灵这副神情很专注。",
+    "reading": "图灵较起真来，连题目本身都肯换，偏要把拿什么来比定得清清楚楚。",
+    "closing": "思考怎么定义，还没个准话，换上机器以后，人猜错了几回，已经可以动手数了。"
+  },
+  "desc": "艾伦·图灵，一九一二年至一九五四年。第42期｜机器能思考吗？图灵把这个问题换成了一场模仿游戏。他让机器接替一名男子答题，比较提问者猜错的次数。为了不让机器被几道算术题识破，他甚至提出让机器故意算错。",
+  "tags": [
+    "艾伦·图灵",
+    "图灵测试",
+    "模仿游戏",
+    "人工智能",
+    "计算机史",
+    "人物故事",
+    "一日一面相"
+  ],
+  "portrait_prompt": "A black-and-white photographic portrait painting of Alan Turing as a young adult in his late twenties to early thirties. He has a broad forehead, an elongated oval face tapering to a firm rounded chin, smooth cheeks, and a clean-shaven jaw. His face turns slightly toward the viewer's left, showing more of the cheek and ear on the viewer's right. His clear, open eyes look slightly upward and to the left, with small bright catchlights. Dark, fairly straight brows curve downward near the outer ends. His nose has a straight bridge and a rounded tip. His lips are closed, with a narrow upper lip, a fuller lower lip, and subtly downturned corners. Dark, neatly combed hair with a sharp side part on the viewer's right, swept across the forehead toward the left, short at the sides. A textured dark wool suit jacket, light finely striped collared shirt, and dark tie, British late 1930s to early 1940s style. No headwear or glasses. Quiet, attentive expression, soft even illumination, plain pale background, head-and-shoulders composition.",
+  "fact_review": {
+    "status": "skipped",
+    "revised": false
+  },
+  "copy_rule": "portrait_life_commentary_v6",
+  "research": {
+    "as_of": "2026-12-27",
+    "mode": "web_search",
+    "name": "艾伦·图灵",
+    "display_name": null,
+    "name_source": null,
+    "identity_check": {
+      "input": "艾伦·图灵",
+      "qid": "Q7251",
+      "reason": "同一人物条目"
+    },
+    "lifespan": "1912年—1954年",
+    "status": "deceased",
+    "facts": [
+      {
+        "subject": "艾伦·图灵",
+        "claim": "1950年10月，图灵在《Mind》期刊发表《计算机器与智能》。文章开篇提出“机器能思考吗？”图灵认为，如果按照日常用法界定“机器”和“思考”，最后恐怕得靠民意调查来决定答案。于是，图灵改用一个规则更明确的游戏来提问。",
+        "url": "https://academic.oup.com/mind/article/LIX/236/433/986238?login=true"
+      },
+      {
+        "subject": "艾伦·图灵",
+        "claim": "图灵先设计了一个由三个人参加的模仿游戏：男子A设法误导提问者，女子B设法帮助提问者，另一个房间里的提问者C只能通过问答判断谁是男子、谁是女子。图灵随后让机器取代男子A，改问：换成机器以后，提问者判断错误的频率会不会和原来一样高？",
+        "url": "https://academic.oup.com/mind/article/LIX/236/433/986238?login=true"
+      },
+      {
+        "subject": "艾伦·图灵",
+        "claim": "为了不让声音泄露身份，图灵规定回答应当写下来，最好用打字机打出，并建议用电传打字机连接两个房间。图灵认为，即使能够制造出与真人皮肤难以区分的人造皮肤，也没有必要用它装扮机器；这套规则让提问者把注意力放在回答本身。",
+        "url": "https://academic.oup.com/mind/article/LIX/236/433/986238?login=true"
+      },
+      {
+        "subject": "艾伦·图灵",
+        "claim": "针对机器算得太准、几道算术题就会暴露身份的质疑，图灵提出，专为模仿游戏编写的程序可以故意算错，让提问者难以判断。图灵还区分了两种错误：机器因故障而偏离设计要求，以及机器正常运转却给出了错误结论。",
+        "url": "https://academic.oup.com/mind/article/LIX/236/433/986238?login=true"
+      },
+      {
+        "subject": "艾伦·图灵",
+        "claim": "杰弗里·杰斐逊教授曾提出，机器必须出于自身的思想和情感写诗，才谈得上与人脑相提并论。图灵为此虚构了一场口试：提问者追问十四行诗中的夏日能否换成春日或冬日，答题者先解释诗歌格律，再解释普通冬日与圣诞节的区别。图灵借此追问，若机器能够持续作出这样的回答，还能否把它看成简单的录音播放装置。",
+        "url": "https://academic.oup.com/mind/article/LIX/236/433/986238?login=true"
+      },
+      {
+        "subject": "艾伦·图灵",
+        "claim": "在考虑怎样让机器参加模仿游戏时，图灵提出，与其直接编写模拟成年人心智的程序，不如先编写模拟儿童心智的程序，再教育它。图灵建议把不同版本的“儿童机器”分别教上一段时间，比较学习效果，再据此修改设计。",
+        "url": "https://academic.oup.com/mind/article/LIX/236/433/986238?login=true"
+      },
+      {
+        "subject": "艾伦·图灵",
+        "claim": "图灵在论文中自述，自己曾用一台依靠奖惩信号学习的“儿童机器”做实验，确实教会了它几件事，但由于教学方法过于非常规，图灵不认为实验算得上真正成功。图灵还指出，单靠奖惩能够传递的信息有限，教师还需要其他渠道向机器传达指令。",
+        "url": "https://academic.oup.com/mind/article/LIX/236/433/986238?login=true"
+      }
+    ],
+    "sources": [
+      "https://turingarchive.kings.cam.ac.uk/about-alan-turing",
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Turing/",
+      "https://academic.oup.com/mind/article/LIX/236/433/986238?login=true",
+      "https://en.wikipedia.org/wiki/Alan_Turing",
+      "https://www.wikidata.org/wiki/Q7251"
+    ],
+    "birth_source": "https://turingarchive.kings.cam.ac.uk/about-alan-turing",
+    "status_source": "https://mathshistory.st-andrews.ac.uk/Biographies/Turing/",
+    "wiki": {
+      "qid": "Q7251",
+      "title": "Alan Turing",
+      "names": [
+        "Alan Turing",
+        "艾倫·圖靈",
+        "艾伦·图灵",
+        "Alan Mathieson Turing",
+        "Turing",
+        "Alan M. Turing",
+        "Alan Mathison Turing",
+        "圖靈",
+        "涂林",
+        "阿兰·图灵",
+        "图灵",
+        "阿兰·麦席森·图灵"
+      ],
+      "descriptions": [
+        "English computer scientist (1912–1954)",
+        "英國數學家、計算機科學家",
+        "英国数学家、计算机科学家",
+        "英國數學家、電腦科學家"
+      ],
+      "name": "艾伦·图灵",
+      "birth": "1912",
+      "death": "1954",
+      "status": "deceased",
+      "url": "https://en.wikipedia.org/wiki/Alan_Turing",
+      "extract": "Alan Mathison Turing (; 23 June 1912 – 7 June 1954) was an English mathematician and logician widely regarded as the father of theoretical computer science. He formalised the concepts of algorithm and computation with the Turing machine, a model of a general-purpose computer, and his contributions to cryptanalysis helped the Allies of World War II decipher messages encrypted by the German Enigma machine. He also contributed the Turing test to philosophy of artificial intelligence and the Turing pattern concept to mathematical and theoretical biology.\nBorn in London and raised in southern England, Turing graduated from King's College, Cambridge, and earned a doctorate from Princeton University in 1938. During World War II, he worked at the Government Code and Cypher School at Bletchley Park, Britain's codebreaking centre, and focused on decrypting German naval messages as the head of Hut 8. His techniques improved on the pre-war Polish bomba method and hastened cryptanalysis of the Enigma ciphering system. The resulting intelligence, known as Ultra, proved helpful in the Battle of the Atlantic. After the war, Turing joined the National Physical Laboratory, where he designed the Automatic...",
+      "entity_url": "https://www.wikidata.org/wiki/Q7251"
+    },
+    "ambiguous": false
+  },
+  "portrait_asset": "selected-photo",
+  "portrait_source": {
+    "file": "portrait_source_72d3d9b4adf2143bbaca5a033f8cb731d1c543cc3eee1ad9348e57ea940cf52f.jpg",
+    "sha256": "72d3d9b4adf2143bbaca5a033f8cb731d1c543cc3eee1ad9348e57ea940cf52f",
+    "credit": "画像来源：维基共享资源 Alan Turing (1951) (crop).jpg（Elliott &amp; Fry，Public domain） https://commons.wikimedia.org/wiki/File:Alan_Turing_(1951)_(crop).jpg"
+  }
+}

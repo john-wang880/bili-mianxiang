@@ -1,0 +1,455 @@
+{
+  "episode": {
+    "bvid": "BV1GQ2jziEKD",
+    "day": 42,
+    "publish_date": "2026-12-27",
+    "title": "42.一日一面相：艾伦·图灵",
+    "topic": "艾伦·图灵"
+  },
+  "files": {
+    "CREDITS.md": {
+      "bytes": 2512,
+      "sha256": "55d5a47584e3f9b771fcd70059c67740c216ff4630ae00d8330eec172c6c6575"
+    },
+    "assets/bgm/Sakuya.mp3": {
+      "bytes": 4035604,
+      "sha256": "cb6d7fb0f6fe051b6b7164075b5267c15e89a3c0cc824f3928cc82324f493201"
+    },
+    "audio/line_000.wav": {
+      "bytes": 204664,
+      "sha256": "8fb35e4ad6b20a575b1771f940e4ba9b8431fed09202028d4ece9ed52253c6fe"
+    },
+    "audio/line_001.wav": {
+      "bytes": 153968,
+      "sha256": "3c4c3ec944b5e4adcfdb21bfe80bfc9afd604ba55b10b0debefc21d168039939"
+    },
+    "audio/line_002.wav": {
+      "bytes": 190548,
+      "sha256": "0be65717b2622ba81301c0f12171f5a2dd9113a208aafea344ccf63f4e7c344d"
+    },
+    "audio/line_003.wav": {
+      "bytes": 200386,
+      "sha256": "20a7d66b141b04958ae1de56aed836d1765e4ca0d528315a3b083bbfe6885a11"
+    },
+    "audio/line_004.wav": {
+      "bytes": 314608,
+      "sha256": "03df59ac421a3ed3423dfef59fab909ab95af7d3ae20217536d2c7c252699446"
+    },
+    "audio/line_005.wav": {
+      "bytes": 237650,
+      "sha256": "28022498fae1b12779e15c476c4e72aa4ca56031e31a9ef0a080153e242a3589"
+    },
+    "audio/line_006.wav": {
+      "bytes": 361820,
+      "sha256": "2dfe8fb11f238f9992e7ed115e7dc1f3ba9cbd27b130afe42d26f0200936c4d7"
+    },
+    "audio/line_007.wav": {
+      "bytes": 85644,
+      "sha256": "986d497baeafa8b3a84071e0ed424377368551ad2d9be2f090f9916dcd331022"
+    },
+    "audio/line_008.wav": {
+      "bytes": 160006,
+      "sha256": "af00728ec5da131c507437a79d7a5a875ebd673b0f29414b3a2ec05cbb58f436"
+    },
+    "audio/line_009.wav": {
+      "bytes": 412184,
+      "sha256": "3d2bdac42afa44885b981e4ee7f84cedf9bfc89d6d4c453ae7b23ff83e01075d"
+    },
+    "audio/line_010.wav": {
+      "bytes": 191696,
+      "sha256": "3d72021eb0da7a110f665129c75e018defe17213cae348318444931d57aa0a92"
+    },
+    "audio/line_011.wav": {
+      "bytes": 149148,
+      "sha256": "556c30d5666076ebbbcd04f612d81b530896ff5ae057e9b7a3d74ab1f5d7ab68"
+    },
+    "audio/line_012.wav": {
+      "bytes": 317392,
+      "sha256": "caa01c982c1be05e8c5b781565aa85a009b750d3ca1eb582aaeaf8f082886642"
+    },
+    "audio/line_013.wav": {
+      "bytes": 292524,
+      "sha256": "738873ca4d0831221386c43d88af48d281cb5a25f70a0cc0769f0e794ceffb80"
+    },
+    "audio/line_014.wav": {
+      "bytes": 331736,
+      "sha256": "b34841b9158807c53766f00d794fb959201ce028afa8fbab2bd6a7ecac6817f7"
+    },
+    "audio/line_015.wav": {
+      "bytes": 301072,
+      "sha256": "471d872f5404e74823139359374622a35c8152c8952f8c906530c1f7c7760fc3"
+    },
+    "audio/line_016.wav": {
+      "bytes": 302214,
+      "sha256": "da325a2ebc6ad34e6707eb49dc74e63f873865fefe80762722e2d411909ee072"
+    },
+    "audio/line_017.wav": {
+      "bytes": 307752,
+      "sha256": "5d1918d9e3ceec4d54367402ed0efa233569fc8103f2df04136e7db9a524fabf"
+    },
+    "audio/line_018.wav": {
+      "bytes": 295806,
+      "sha256": "cbbaa4267145dc8bf9eeb768372c2aa937e992892822b95552fd3bacbf3e2db4"
+    },
+    "audio/line_019.wav": {
+      "bytes": 171402,
+      "sha256": "1645e80974f2765138459c2fc8f545d7d220c912bfd5c9e1b075b917968d09d8"
+    },
+    "audio/line_020.wav": {
+      "bytes": 283588,
+      "sha256": "2af83e3c99f468a02e71b3e2c83b2c9b0e0cc0af96126aac7e555e70ab22c5fa"
+    },
+    "audio/line_021.wav": {
+      "bytes": 263444,
+      "sha256": "7bf7b28729ff824cacaa3126f272b6683f771fa7e2ec989cf8e6573036f29e02"
+    },
+    "audio/line_022.wav": {
+      "bytes": 353528,
+      "sha256": "4b88e16e0eb32a4cbc69d15d2bd04de2fdc7897a019a481211dbc597371975ca"
+    },
+    "audio/line_023.wav": {
+      "bytes": 97860,
+      "sha256": "dc610a7e4957af3bc5cfa6873b34ad32616981e11d8032a822dcf9d79983c87f"
+    },
+    "audio/line_024.wav": {
+      "bytes": 224816,
+      "sha256": "91d801162378e7237139998ca78ffc5e7009a9a601d561c89fc29c08b44332c1"
+    },
+    "audio/line_025.wav": {
+      "bytes": 195180,
+      "sha256": "7b3e3e49cfd4aa724e9b1e64ce68385808e3463d11b41f0b8e0899da99569eb5"
+    },
+    "audio/line_026.wav": {
+      "bytes": 292050,
+      "sha256": "22dbe4586b56f2e3bd471e406bccd5aad72884a61a914d8ddd059b42c517d7b5"
+    },
+    "audio/line_027.wav": {
+      "bytes": 163466,
+      "sha256": "d8931f2853a95c119777cbe15ef87260473e32f286999ec86dd0250033bbaf9e"
+    },
+    "audio/line_028.wav": {
+      "bytes": 364114,
+      "sha256": "211626abea503175ecc9ac339739d050a1bf4b211fc116ae29b5443157ff0841"
+    },
+    "audio/voices/15ee1fbb2561aae9e4be255f01e0b76b67d70358527f4a387004b0bf956cdc73.mp3": {
+      "bytes": 72000,
+      "sha256": "dac301a910b5e2bcb81fa5adfc12d39922d4bb72b4b9c397e931897111ebf4e1"
+    },
+    "audio/voices/1ee9c2cc94ce08ba20fe9f987b7f62cd1fa220a18fd3707526280e63f1977435.mp3": {
+      "bytes": 79200,
+      "sha256": "80af3b249844784406577b2e798b13e16fa39d7d03be1f26c4e1681c946b6959"
+    },
+    "audio/voices/210d74cbd37456b0ca130ad84c1e6f683cf285b1fc3d510839f0cb0d85a986e8.mp3": {
+      "bytes": 93456,
+      "sha256": "78cf96bd07ec410bea57ed21ba2cca690b9dc50122fc659695d6f766f2a3dc38"
+    },
+    "audio/voices/2bac59e4b4a50f844aa96310ac6919a3d9dd4deaee5fe28bf5dac849121c25e7.mp3": {
+      "bytes": 82080,
+      "sha256": "473827156de7a207b1e283c5961a7ea154e58ec29f320c49e9d590c509faadb0"
+    },
+    "audio/voices/4c45c5950d342ddd7183d665fc2316c8b87880e26fe008140c7bd74377a429c1.mp3": {
+      "bytes": 64800,
+      "sha256": "838c9d927c595b1c20fcc92ade0330d05e1c2594bb506881a659c22d762b36a5"
+    },
+    "audio/voices/7ce50fcda47e25716fdd5ad694ac2215d0eb8026859b27ae7239c30a5be2a103.mp3": {
+      "bytes": 67248,
+      "sha256": "2c009e1cb721e9e889d94a471e799a801c5289b3300713c59857210d684c45f7"
+    },
+    "audio/voices/7f520eac6f4d420983ad9b11e9f26a9546c7bfc12dccabc1ea99e995ce49b5ba.mp3": {
+      "bytes": 81360,
+      "sha256": "45ca83e31216e06b4ff787075ba69d0ba21a10588337bad5649eacc6784601eb"
+    },
+    "audio/voices/95bd20d3a11d42e501dcea5aa08f49141fc7360ad5d43c6ad443d7be52810cb0.mp3": {
+      "bytes": 60768,
+      "sha256": "8d440d8b9f170e123e34d2571b86789fc5a9b43e214ac4547dbd818f2fcb3ac1"
+    },
+    "audio/voices/a06f5b7ed6c0a33e1b67885c2b13772b80c58290c06292192a6dede1a76ff3dc.mp3": {
+      "bytes": 51696,
+      "sha256": "f4a7aef36846cd3516a607f202f3c68b8050b01246b0c5b95983d5cd0369d0ca"
+    },
+    "audio/voices/bd551d68c264662a971c91a7a48a6152df6b0e5f4ff326879f8c567010723585.mp3": {
+      "bytes": 20448,
+      "sha256": "02e5cce6a2aab600d09650ec343d53f9e98033a0f4790d00e56056f63f561d76"
+    },
+    "audio/voices/c77a8f45badd262f3c7a37c4731536249c373d07a7762be4c6000d65143bc775.mp3": {
+      "bytes": 88992,
+      "sha256": "c61e3420f72f7b00c21608f1a9bd2e9252c136122e599377115d12c899b2d50b"
+    },
+    "audio/voices/c9324ca91975d93aa353cad1c544452f5790e60d8215eda5baf6c9ee2e9062af.mp3": {
+      "bytes": 26784,
+      "sha256": "96ee9021cf23e87101d6631798a2630be61bc2022ecaf92f2a4d9011203762dd"
+    },
+    "audio/voices/d94f4c41f67ec6cf4e13c448f6419b47f567a3afbe4ba8c6cd8c798edaf937e5.mp3": {
+      "bytes": 79344,
+      "sha256": "1b2b2bb8cd747a873a38c003446445080e5b7f6ce465dbb74c712cbed35fb816"
+    },
+    "audio/voices/f8b6824009eb79c29f66c56be02e1744baffbeb0d236a06af193035c83ead8fd.mp3": {
+      "bytes": 78192,
+      "sha256": "d3846bb38ce72587bf0b7ffed2dbcd55fc7f6b8fd6eff35ce18585a5ecdfa180"
+    },
+    "cover.jpg": {
+      "bytes": 189959,
+      "sha256": "635e9c09f88c311428a9cfa5b3be8a4de9c91febd96eee6b20ef0c3eeed5ffb6"
+    },
+    "intro.mp4": {
+      "bytes": 1851800,
+      "sha256": "7958b8aa582f82c90d1dcce0c93943cd6828f4c3b916f75b979f7f6ecf4679fb"
+    },
+    "meta.json": {
+      "bytes": 3420,
+      "sha256": "179f144837627d0ad2b584369cf6006af8dec7dc213d7c94653a1f3a2a4d8d20"
+    },
+    "observations.json": {
+      "bytes": 521,
+      "sha256": "1dd6b257c67fb063d844ac9764303101b9490f835bce6aaf786ebd7c4976414b"
+    },
+    "portrait.png": {
+      "bytes": 447930,
+      "sha256": "5bf150b11c537773467bad7afb188eac3b8db1d5d841eadc70d59713f70e8d93"
+    },
+    "portrait_source_72d3d9b4adf2143bbaca5a033f8cb731d1c543cc3eee1ad9348e57ea940cf52f.jpg": {
+      "bytes": 88349,
+      "sha256": "72d3d9b4adf2143bbaca5a033f8cb731d1c543cc3eee1ad9348e57ea940cf52f"
+    },
+    "render/base.png": {
+      "bytes": 469658,
+      "sha256": "9bc4869b2e66135e05601120b479f4cc6355d3264c3c882e3b359dcc29926315"
+    },
+    "render/captions.json": {
+      "bytes": 12006,
+      "sha256": "3c712871b0ad3206b58de859a251f930635d7330a0dc496eee5be90cc7097486"
+    },
+    "render/cues.ffconcat": {
+      "bytes": 3120,
+      "sha256": "1b668795334c36ae495248612ac3fe6db4e1fa618546f781f359016716e13b30"
+    },
+    "render/narration.wav": {
+      "bytes": 7219034,
+      "sha256": "99cf6e1646150ba587d23c506752f86f05c08f6ec3cc3fb364a13aec1824b5f3"
+    },
+    "render/sub_000.png": {
+      "bytes": 55200,
+      "sha256": "f7d31a7be0db6a3866cd49f889f593ed5aee9e3cac3e35242024d6c6f2003a70"
+    },
+    "render/sub_001.png": {
+      "bytes": 63982,
+      "sha256": "124c05230a7adfe74bf20ea4e0f4e45c8f2fc02118b6e7a92cd777bdc703ca66"
+    },
+    "render/sub_002.png": {
+      "bytes": 62058,
+      "sha256": "a2d40109ac014a3938d46a8aac4125f70195bf52dd4a9c57b6772be9d0e96906"
+    },
+    "render/sub_003.png": {
+      "bytes": 351447,
+      "sha256": "3f5085aa3ac795feab17b06fb1c94debae957f969e57130d69c5d553ffc31403"
+    },
+    "render/sub_004.png": {
+      "bytes": 45158,
+      "sha256": "48d0a3bffc62076e443bdb576eda38cb09ef2438cbeff7de8ef2645b2b32b8e5"
+    },
+    "render/sub_005.png": {
+      "bytes": 61789,
+      "sha256": "3395f46e350c1b0d279b3f22179124d2a3da1c2270391ae7902bb9cdbdb184a9"
+    },
+    "render/sub_006.png": {
+      "bytes": 56707,
+      "sha256": "e1c1cfda0d05583fefb39b3422d2c19d32d3a6a513d94a7faf9350f363025215"
+    },
+    "render/sub_007.png": {
+      "bytes": 57539,
+      "sha256": "a52c77a341084e08263dc3009c36e5736f05c64c1529af414ca05a6168b31c32"
+    },
+    "render/sub_008.png": {
+      "bytes": 50688,
+      "sha256": "83c2e3bb0318f6c56f549abfaa1199890707f5c93995c09a541e593175c73c0f"
+    },
+    "render/sub_009.png": {
+      "bytes": 54509,
+      "sha256": "850aef47fb563f98e8b87f798b21448ef0bbca4f524b375dbbf0cfe10c409841"
+    },
+    "render/sub_010.png": {
+      "bytes": 56111,
+      "sha256": "45f59c68efa648c0dc8da60cced3624b89be13808abc6cf0e1a874e73767db5c"
+    },
+    "render/sub_011.png": {
+      "bytes": 62434,
+      "sha256": "e3ff2ebe91e5e918a7ac26f7fe23cbbdf9c940c28519cf7e1c18d9dbc28958c9"
+    },
+    "render/sub_012.png": {
+      "bytes": 51218,
+      "sha256": "7db42ca74d6d96438721ed04538ef965ed8efd15807d2317e0e1118777915ab5"
+    },
+    "render/sub_013.png": {
+      "bytes": 65650,
+      "sha256": "e50eaa8db9a4acaacacd7d051632e8e5422f407063315e54dde0d940ffd2241d"
+    },
+    "render/sub_014.png": {
+      "bytes": 50551,
+      "sha256": "ae5a7f751a24a2556c2640b4c223967e4e075781fbefd89b179b3122a22fc12e"
+    },
+    "render/sub_015.png": {
+      "bytes": 56062,
+      "sha256": "fdee0ef9e9faa971eb95dbb825ff2a86ea04db31d6ea5723b1c236864fa5bf22"
+    },
+    "render/sub_016.png": {
+      "bytes": 60663,
+      "sha256": "e1baa61a5eeadcf6980c5ef5cfb85424b965113e62ee89ea95809f533a35cab3"
+    },
+    "render/sub_017.png": {
+      "bytes": 68700,
+      "sha256": "a97f0926bd08cf9ebc88890c2948ec317c6141298effb2088307352997669408"
+    },
+    "render/sub_018.png": {
+      "bytes": 60181,
+      "sha256": "e3b4cb01ebadc2087d8db7ee32574e948c4c0997fa34322447290ab5b2a74005"
+    },
+    "render/sub_019.png": {
+      "bytes": 359463,
+      "sha256": "6d658862734fe31c054e3321f265872bd99f7dfcb303197d38215a412cbc538c"
+    },
+    "render/sub_020.png": {
+      "bytes": 369604,
+      "sha256": "e0641daaaafd8f714c7b88f93c4099db9dee565e8bcb43186cce0e34f55b1cfa"
+    },
+    "render/sub_021.png": {
+      "bytes": 59230,
+      "sha256": "a6945fcf49d1dd60a73393bd278b6e369cca72da4f58d61e686ee7eabf6500c8"
+    },
+    "render/sub_022.png": {
+      "bytes": 67634,
+      "sha256": "216496bc713cdcd20946fa758f0448e5509e495805af3ac1edabbf7757615180"
+    },
+    "render/sub_023.png": {
+      "bytes": 62966,
+      "sha256": "2472c01994be159958f2ecaa357522c4ee368d87f6627cd5df8faa4d40c14bd2"
+    },
+    "render/sub_024.png": {
+      "bytes": 63383,
+      "sha256": "a4abb6611d26272ed45db010c984ac07c78ead3e17ddda3435a26e8f4f2f8a81"
+    },
+    "render/sub_025.png": {
+      "bytes": 59110,
+      "sha256": "d20b601e5079c28ea90d5dc953bea3cfad55f1bcbe5fb23fcbef8af89670d409"
+    },
+    "render/sub_026.png": {
+      "bytes": 60414,
+      "sha256": "c34770472792930edbba1c5740f843881564effe4f67a760a59a56a67d220eaa"
+    },
+    "render/sub_027.png": {
+      "bytes": 62123,
+      "sha256": "314f5e3258355f531f4a1fa1a8efa16e23f08cf5254648f39ffcf5ce824bb922"
+    },
+    "render/sub_028.png": {
+      "bytes": 59332,
+      "sha256": "b76f3a9c6b69ea07fec6575510cce495ae6c15dd648496462a23008c42c81575"
+    },
+    "render/sub_029.png": {
+      "bytes": 60149,
+      "sha256": "d1b2ff568f1740e202c0610d269466380b0dc2c032bd344c9fcfe4f076b69406"
+    },
+    "render/sub_030.png": {
+      "bytes": 58377,
+      "sha256": "07c8774211d9ba56ab803902460c37b089920b5cf3e865150da7e81a2d344857"
+    },
+    "render/sub_031.png": {
+      "bytes": 61463,
+      "sha256": "37986b84c53d6a00ec1b721eafad65ac3cc1e9625130c93509760b12e9020c69"
+    },
+    "render/sub_032.png": {
+      "bytes": 60389,
+      "sha256": "09a0fbd449a22b3e04d5b676a5c505d1f6d640d9a9213f220d5e02de4977c69e"
+    },
+    "render/sub_033.png": {
+      "bytes": 64385,
+      "sha256": "5f51dc68d51619c522b34f7a9ac65506823b2d61df06e48facea7e1af80e15a9"
+    },
+    "render/sub_034.png": {
+      "bytes": 54799,
+      "sha256": "d49ea04e79bf38fe7ea33a46a036b7946e9e2d4536ffc4a761e768ce439ee2ac"
+    },
+    "render/sub_035.png": {
+      "bytes": 62472,
+      "sha256": "8da09fe513720a12ed61bc99e6692c0a43406d5c0ebd1851225607dc76f08181"
+    },
+    "render/sub_036.png": {
+      "bytes": 51141,
+      "sha256": "9e489aed0352602aa6047859a84589ac5198c1d513a25e79ac994b2f129e3f52"
+    },
+    "render/sub_037.png": {
+      "bytes": 70628,
+      "sha256": "afa5a7eecd2149b0bb867f2e3b40fe4ee882e44c2356b8d04198fa0a26625231"
+    },
+    "render/sub_038.png": {
+      "bytes": 52045,
+      "sha256": "f9dc92072aabb4301246a024e1b25895df53bc28110ce266466ab052ae291971"
+    },
+    "render/sub_039.png": {
+      "bytes": 322502,
+      "sha256": "6112580cb255de113c929d0fe9bd4f8df75b1d40e8d1f6b63da274d9a9fbfd30"
+    },
+    "render/sub_040.png": {
+      "bytes": 324943,
+      "sha256": "9372762612d91fa99c34ba1af4b288299c6cc48ac3820ed44bacee389ac4e0ca"
+    },
+    "render/sub_041.png": {
+      "bytes": 51438,
+      "sha256": "d119403bf773bead431ed150833181546f946b4a980b780c04629e87d6455193"
+    },
+    "render/sub_042.png": {
+      "bytes": 56561,
+      "sha256": "3e2f3b2d961b0cd591cdb754a47416e8fa88042f6a64d2567f143e47a3b30298"
+    },
+    "render/sub_043.png": {
+      "bytes": 56355,
+      "sha256": "d7deef307fa499185eb0085585f90b22a08317837b5c7550446c1991699fd4ad"
+    },
+    "render/sub_044.png": {
+      "bytes": 55468,
+      "sha256": "db0c35ce7605352e806cb3d799341d1991ae1578c32e56fa28769e583df45a54"
+    },
+    "render/sub_045.png": {
+      "bytes": 55450,
+      "sha256": "da17573bcc1a83a99501a0c5e34185d2bca2aa4524932fea986d39356122e8eb"
+    },
+    "render/sub_046.png": {
+      "bytes": 347454,
+      "sha256": "75fac746b265d41fc0ae59c4eb58c4c5dddcbf845cbc7f5d7147ce4e2a5d6d9d"
+    },
+    "render/sub_047.png": {
+      "bytes": 358217,
+      "sha256": "b72a167ba968dacf5de7695ed1404b7d2eb879612f4f46ec8557a5ed780074d6"
+    },
+    "render/sub_048.png": {
+      "bytes": 61507,
+      "sha256": "0fdca647d170a4b31e5662d2469ab0659bb0815abe7956451ab7ee5178cf88e1"
+    },
+    "render/sub_049.png": {
+      "bytes": 69744,
+      "sha256": "1a265d9df08ee5b27fa6f384551f9ae3dd700ae962f0db6bb2ac9690f3cf3cc0"
+    },
+    "render/sub_050.png": {
+      "bytes": 59915,
+      "sha256": "31681ba675899177d2aa28bb86e8cc8921b7636c8cbcf8c0fbe7dd7d3aeb3f19"
+    },
+    "render/video_noaudio.mp4": {
+      "bytes": 5373586,
+      "sha256": "0334de6e1e324802a23bc225280351b414c5b78bc7fd196684946d444ec72293"
+    },
+    "script.json": {
+      "bytes": 13639,
+      "sha256": "683e8945979ad40c42c0222853861f9f306dd8453dff5c70ee9fb164bd963ba9"
+    },
+    "selected-photo.jpg": {
+      "bytes": 88349,
+      "sha256": "72d3d9b4adf2143bbaca5a033f8cb731d1c543cc3eee1ad9348e57ea940cf52f"
+    },
+    "selected-photo.json": {
+      "bytes": 659,
+      "sha256": "09333380ad8a9092181c631734a28a960c294f451ddf8a8617b1e9c3091db973"
+    },
+    "video.mp4": {
+      "bytes": 11026664,
+      "sha256": "14994f2b2481255b69ea48664d1d5daab68768c804f19ae49a6d0f9f59205061"
+    }
+  }
+}
