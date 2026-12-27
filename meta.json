@@ -1,0 +1,101 @@
+{
+  "day": 44,
+  "day_in_video": false,
+  "topic": "屠呦呦",
+  "pool_topic": "屠呦呦",
+  "headline": "屠呦呦：六百四十份方子，她先分给了同行",
+  "title": "44.一日一面相：屠呦呦",
+  "desc": "屠呦呦，一九三零年至今。一日一面相第44期。屠呦呦从约两千份处方里选出六百四十份，编成册子，分给其他研究组。几十年后，她在诺贝尔奖演讲里谈起青蒿素研究，也专门感谢了当年负责组织协调的全国五二三办公室。\n本视频由AI辅助创作。\n参考资料\nhttps://www.nobelprize.org/uploads/2018/06/press-29.pdf#page=3\nhttps://www.nobelprize.org/uploads/2018/06/tu-lecture.pdf#page=1\n《神相水镜集》上册卷一·《论眉》·扫描第49页（上海文明书局印行本）\n画像来源：维基共享资源 D810 4987 Tu Youyou, medicine (22945001843) (cropped).jpg（Bengt Nyman from Vaxholm, Sweden，CC BY 2.0） https://commons.wikimedia.org/wiki/File:D810_4987_Tu_Youyou,_medicine_(22945001843)_(cropped).jpg https://creativecommons.org/licenses/by/2.0\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "屠呦呦",
+    "一日一面相",
+    "青蒿素",
+    "诺贝尔奖"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "ai_generated": true,
+  "narration_voice": "zh-CN-XiaoxiaoNeural",
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.22706766917293233,
+      "life": 0.6781954887218045,
+      "opinion": 0.09473684210526316
+    },
+    "audio_share": {
+      "portrait": 0.22865598478457838,
+      "life": 0.6733919984788962,
+      "opinion": 0.09795201673652548
+    },
+    "seconds": 152.083,
+    "on_target": true,
+    "episode_seconds": 157.683,
+    "story_start": 19.637
+  },
+  "caption_count": 53,
+  "book_excerpts": [],
+  "intro": {
+    "file": "intro.mp4",
+    "frames": 168,
+    "seconds": 5.6,
+    "body_frames": 4562,
+    "sha256": "7958b8aa582f82c90d1dcce0c93943cd6828f4c3b916f75b979f7f6ecf4679fb",
+    "video_sha256": "f93691911d4989bbdeead075d54515743906fb52ff64745bcc40ac3ec7e6284e",
+    "captions_sha256": "7be86ca33df75d6f7b8296bb5c018dd7ee7402722decda6aa78095082a5da739"
+  },
+  "audio_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [],
+    "caption_count": 53,
+    "seconds": 157.666667,
+    "lufs": -16.1,
+    "true_peak_dbtp": -3.3,
+    "lra_lu": 1.7,
+    "silence_start": 156.96,
+    "longest_silence": 0.72,
+    "silent": false,
+    "decoded_seconds": 157.68675,
+    "narration": {
+      "seconds": 152.0825,
+      "silence_start": 151.34,
+      "longest_silence": 0.74,
+      "silent": false,
+      "coverage": {
+        "checked": 53,
+        "missing": [],
+        "sparse": [],
+        "min_active_ratio": 0.551,
+        "min_screen": 28,
+        "threshold_dbfs": -39.2
+      },
+      "alignment": {
+        "checked": 53,
+        "failed": [],
+        "review": [],
+        "min_similarity": 0.933,
+        "max_offset_ms": 0.12
+      }
+    }
+  },
+  "screen_check": {
+    "ok": true,
+    "screens": 53,
+    "max_still_seconds": 46.6,
+    "frames_checked": 159,
+    "max_picture_error": 1.35,
+    "max_caption_error": 0.45,
+    "max_caption_tile_error": 2.77,
+    "warnings": [
+      "从 19.6 秒起主画面连续超过 20 秒，可补充图解",
+      "从 66.1 秒起主画面连续超过 20 秒，可补充图解",
+      "从 111.1 秒起主画面连续超过 20 秒，可补充图解"
+    ]
+  }
+}
