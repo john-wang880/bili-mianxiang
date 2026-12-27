@@ -1,0 +1,102 @@
+{
+  "day": 41,
+  "day_in_video": false,
+  "topic": "宫崎骏",
+  "pool_topic": "宫崎骏",
+  "headline": "宫崎骏宁可重写半部戏，也不肯多要一年",
+  "title": "41.一日一面相：宫崎骏",
+  "desc": "宫崎骏，一九四一年至今。《千与千寻》的后半段，原本要让千寻接连打倒两位魔女。制片人愿意多给一年，宫崎骏却当场回绝，转而把桥头一个连名字都还没有的配角推到了故事中心。第41期，讲无脸男是怎么加进来的。\n本视频由AI辅助创作。\n参考资料\nhttps://www.oscars.org/governors-awards/2014/hayao-miyazaki\nhttps://flying-fantasy-garden.blogspot.com/2014/04/blog-post_11.html\nhttps://www.buzzfeed.com/jp/kenjiando/kaonashi\n《麻衣相法》上册卷二·口形图·扫描第87页（上海文明书局印行本）\nhttps://hata9715.hatenablog.com/entry/2022/05/18/170000\n画像来源：维基共享资源 HayaoMiyazakiCCJuly09.jpg（Natasha Baucas at https://www.flickr.com/photos/sdnatasha/，CC BY 2.0） https://commons.wikimedia.org/wiki/File:HayaoMiyazakiCCJuly09.jpg https://creativecommons.org/licenses/by/2.0\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "宫崎骏",
+    "千与千寻",
+    "无脸男",
+    "铃木敏夫"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "ai_generated": true,
+  "narration_voice": "zh-CN-XiaoxiaoNeural",
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.2794561933534743,
+      "life": 0.6163141993957704,
+      "opinion": 0.1042296072507553
+    },
+    "audio_share": {
+      "portrait": 0.27962955084296715,
+      "life": 0.6145333581603408,
+      "opinion": 0.105837090996692
+    },
+    "seconds": 150.821,
+    "on_target": true,
+    "episode_seconds": 156.421,
+    "story_start": 18.982
+  },
+  "caption_count": 55,
+  "book_excerpts": [
+    "ma1-87"
+  ],
+  "intro": {
+    "file": "intro.mp4",
+    "frames": 168,
+    "seconds": 5.6,
+    "body_frames": 4525,
+    "sha256": "7958b8aa582f82c90d1dcce0c93943cd6828f4c3b916f75b979f7f6ecf4679fb",
+    "video_sha256": "0126c57d2bc90ebe855c2ce7a5d70de66281a902bd4b262bf2c307253af9d39f",
+    "captions_sha256": "7c4f1ad946c2c4c2056ff2fe9e6d1b342b59cb72fee13af3faf5f1741956b3ce"
+  },
+  "audio_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [],
+    "caption_count": 55,
+    "seconds": 156.433333,
+    "lufs": -16.1,
+    "true_peak_dbtp": -3.5,
+    "lra_lu": 1.5,
+    "silence_start": 155.7,
+    "longest_silence": 0.72,
+    "silent": false,
+    "decoded_seconds": 156.432875,
+    "narration": {
+      "seconds": 150.821375,
+      "silence_start": 150.1,
+      "longest_silence": 0.72,
+      "silent": false,
+      "coverage": {
+        "checked": 55,
+        "missing": [],
+        "sparse": [],
+        "min_active_ratio": 0.559,
+        "min_screen": 1,
+        "threshold_dbfs": -39.3
+      },
+      "alignment": {
+        "checked": 55,
+        "failed": [],
+        "review": [],
+        "min_similarity": 0.937,
+        "max_offset_ms": 0.12
+      }
+    }
+  },
+  "screen_check": {
+    "ok": true,
+    "screens": 55,
+    "max_still_seconds": 87.17,
+    "frames_checked": 165,
+    "max_picture_error": 1.47,
+    "max_caption_error": 0.44,
+    "max_caption_tile_error": 2.98,
+    "warnings": [
+      "从 5.6 秒起主画面连续超过 20 秒，可补充图解",
+      "从 69.3 秒起主画面连续超过 20 秒，可补充图解"
+    ]
+  }
+}
