@@ -1,0 +1,191 @@
+{
+  "topic": "约翰·冯·诺依曼",
+  "title": "冯·诺伊曼为什么连虚张声势都要算一算",
+  "cover_text": "约翰·冯·诺伊曼",
+  "scenes": [
+    {
+      "section": "identity",
+      "image_prompt": "",
+      "lines": [
+        "约翰·冯·诺伊曼，一九零三年至一九五七年。"
+      ]
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "他是博弈论的奠基人之一。"
+      ],
+      "section": "intro",
+      "source_url": "https://en.wikipedia.org/wiki/John_von_Neumann"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "从面相上来看，他笑得挺轻松。",
+        "嘴角往两边扬起来，眼睛却只睁开了一点儿。"
+      ],
+      "section": "portrait",
+      "feature": "舒展的笑容和微微眯起的双眼",
+      "source_url": "",
+      "classic_source": "",
+      "book_basis": "",
+      "photo_detail": "",
+      "reading": ""
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "冯·诺伊曼对打扑克有个特别的兴趣，他想弄明白，虚张声势到底有什么道理。",
+        "比方说，一个人只有拿到好牌才肯下大注。",
+        "这打法看着挺稳，可对手一旦摸清了他的规矩，见他下大注，扔了牌不跟就是了。",
+        "这么一来，他好容易拿到一手好牌，反倒赢不了多少。",
+        "要是偶尔拿着烂牌也敢下大注呢？",
+        "这回轮到对手犯难了。",
+        "跟，可能要多赔一笔；不跟，又可能把本来能赢的钱拱手让出去。"
+      ],
+      "section": "life",
+      "source_url": "https://en.wikipedia.org/wiki/John_von_Neumann"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "《神相水镜集》里有一篇《论眉》，讲到眉毛的长短和起伏。",
+        "照片上，画面左边这道眉毛拱起一道浅弧，底下的上眼皮到了外眼角，往下弯得更明显。",
+        "另一边的眉眼藏在暗处，乍一看，还真辨不清他的目光落在哪儿。",
+        "他琢磨起牌局来，有股不肯轻易接受现成规矩的劲儿。",
+        "连拿到好牌才值得下大注这么一句稳当话，他也要换到对手那边去想一遍。"
+      ],
+      "section": "portrait",
+      "feature": "眉梢和眼尾两道不同的弧线",
+      "source_url": "https://en.wikipedia.org/wiki/John_von_Neumann",
+      "classic_source": "《神相水镜集》上册卷一·《论眉》·扫描第49页",
+      "book_basis": "《神相水镜集》里有一篇《论眉》，讲到眉毛的长短和起伏。",
+      "photo_detail": "照片上，画面左边这道眉毛拱起一道浅弧，底下的上眼皮到了外眼角，往下弯得更明显。",
+      "reading": "他琢磨起牌局来，有股不肯轻易接受现成规矩的劲儿。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "可要是每逢烂牌都虚张声势，照样有规律可循。",
+        "冯·诺伊曼研究的办法，是给不同的打法各分一个概率。",
+        "哪怕碰上同样的局面，这一回怎么出手，也可以交给机会来定。",
+        "一九二八年，他证明了极小极大定理。",
+        "在两个人一方赢多少、另一方就输多少的有限博弈里，双方各有一套策略，能保住各自的平均收益底线。",
+        "哪怕对手知道这套策略，也没法把这条底线再往下压。"
+      ],
+      "section": "life",
+      "source_url": "https://en.wikipedia.org/wiki/John_von_Neumann"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "照片里，他两边脸颊都笑得鼓了起来，嘴唇中间露出一小排牙齿。",
+        "比起那双微微眯着的眼睛，这笑容可大方多了。",
+        "说到拿不准下一手的事，他倒是很舍得放弃对每一步的控制。"
+      ],
+      "section": "portrait",
+      "feature": "扬起的嘴角和收窄的眼睛",
+      "source_url": "https://en.wikipedia.org/wiki/John_von_Neumann",
+      "classic_source": "",
+      "book_basis": "",
+      "photo_detail": "",
+      "reading": "他倒是很舍得放弃对每一步的控制。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "后来，他跟经济学家奥斯卡·摩根斯特恩合作，把这套研究带进了经济学。",
+        "一九四四年，两人合写的《博弈论与经济行为》出版了。"
+      ],
+      "section": "life",
+      "source_url": "https://en.wikipedia.org/wiki/John_von_Neumann"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "冯·诺伊曼最较真的地方，是连碰运气这件事，也要算清楚该碰多少。",
+        "他肯把下一手怎么打交给偶然，却不肯把整套打法的好坏交给一局牌的输赢去评判。"
+      ],
+      "section": "opinion",
+      "source_url": "https://en.wikipedia.org/wiki/John_von_Neumann"
+    }
+  ],
+  "visual_argument": {
+    "impression": "他笑得挺轻松。",
+    "reading": "他琢磨起牌局来，有股不肯轻易接受现成规矩的劲儿。",
+    "closing": "他肯把下一手怎么打交给偶然，却不肯把整套打法的好坏交给一局牌的输赢去评判。"
+  },
+  "desc": "约翰·冯·诺伊曼，一九零三年至一九五七年。一日一面相第46期。冯·诺伊曼研究扑克，连虚张声势也要算个明白。他肯让偶然决定下一手怎么打，却要找出一套对手即使摸清了也压不低收益底线的策略。后来，他和经济学家摩根斯特恩把博弈论带进了经济学。",
+  "tags": [
+    "约翰·冯·诺伊曼",
+    "一日一面相",
+    "博弈论",
+    "虚张声势",
+    "极小极大定理",
+    "数学家",
+    "人物故事"
+  ],
+  "portrait_prompt": "A black-and-white portrait painting of a middle-aged Central European man in his forties, with a broad oval face, a high expansive forehead, a receding hairline curving back at both temples, and short dark hair brushed back close to the sides. Gently arched eyebrows above slightly narrowed, deep-set eyes, a fairly straight nose with a rounded tip and moderately broad nostrils, full cheeks lifted by a relaxed smile, upturned mouth corners and a small glimpse of upper teeth. Clean-shaven, rounded chin, no glasses or headwear. Mid-20th-century dark suit jacket with broad lapels, light collared shirt and patterned necktie. Nearly frontal head-and-shoulders composition, strong natural light from the viewer's left, the opposite side of the face in deep shadow, dark softly rendered foliage behind him. Preserve the candid, easy expression and grainy tonal character of the reference photograph.",
+  "fact_review": {
+    "status": "skipped",
+    "revised": false
+  },
+  "copy_rule": "portrait_life_commentary_v6",
+  "research": {
+    "as_of": "2026-12-27",
+    "mode": "wikipedia",
+    "name": "约翰·冯·诺伊曼",
+    "display_name": null,
+    "name_source": null,
+    "identity_check": {
+      "input": "约翰·冯·诺依曼",
+      "qid": "Q17455",
+      "reason": "同一人物条目"
+    },
+    "lifespan": "1903年—1957年",
+    "status": "deceased",
+    "facts": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_von_Neumann",
+      "https://www.wikidata.org/wiki/Q17455"
+    ],
+    "birth_source": "https://www.wikidata.org/wiki/Q17455",
+    "status_source": "https://en.wikipedia.org/wiki/John_von_Neumann",
+    "wiki": {
+      "qid": "Q17455",
+      "title": "John von Neumann",
+      "names": [
+        "John von Neumann",
+        "约翰·冯·诺伊曼",
+        "約翰·馮·諾伊曼",
+        "John Louis von Neumann",
+        "John Von Neumann",
+        "von Neumann",
+        "Neumann János Lajos",
+        "János Lajos Neumann",
+        "Janos Lajos Neumann",
+        "冯·诺伊曼",
+        "冯·诺伊曼, J."
+      ],
+      "descriptions": [
+        "Hungarian and American mathematician and physicist (1903–1957)",
+        "匈牙利裔美籍数学家、科学家、物理学家和化学家",
+        "美籍匈牙利数学家（1903－1957）"
+      ],
+      "name": "约翰·冯·诺伊曼",
+      "birth": "1903",
+      "death": "1957",
+      "status": "deceased",
+      "url": "https://en.wikipedia.org/wiki/John_von_Neumann",
+      "extract": "John von Neumann ( von NOY-mən; Hungarian: Neumann János Lajos; December 28, 1903 – February 8, 1957) was a Hungarian and American mathematician, physicist, computer scientist and engineer. Von Neumann had perhaps the widest breadth of any mathematician of his time, integrating pure and applied sciences and making major contributions to many fields, including mathematics, physics, economics, computing, and statistics. He was a pioneer in building the mathematical framework of quantum physics, in the development of functional analysis, and in game theory, introducing or codifying concepts including cellular automata, the universal constructor and the digital computer. His analysis of the structure of self-replication preceded the discovery of the structure of DNA.\nDuring World War II, von Neumann worked on the Manhattan Project. He developed the mathematical models behind the explosive lenses used in the implosion-type nuclear weapon. Before and after the war, he consulted for many organizations including the Office of Scientific Research and Development, the United States Army's Ballistic Research Laboratory, the Armed Forces Special Weapons Project and the Oak Ridge National Laboratory...",
+      "entity_url": "https://www.wikidata.org/wiki/Q17455"
+    },
+    "ambiguous": false
+  },
+  "portrait_asset": "selected-photo",
+  "portrait_source": {
+    "file": "portrait_source_9a518a6954552e81079f7fd5ef3fa72d83e83276cb20fa4dcafe24f060b0bea5.jpg",
+    "sha256": "9a518a6954552e81079f7fd5ef3fa72d83e83276cb20fa4dcafe24f060b0bea5",
+    "credit": "画像来源：维基共享资源 John von Neumann in New Mexico.jpg（Los Alamos Laboratory，Attribution） https://commons.wikimedia.org/wiki/File:John_von_Neumann_in_New_Mexico.jpg"
+  }
+}

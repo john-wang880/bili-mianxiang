@@ -1,0 +1,99 @@
+{
+  "day": 46,
+  "day_in_video": false,
+  "topic": "约翰·冯·诺依曼",
+  "pool_topic": "约翰·冯·诺依曼",
+  "headline": "冯·诺伊曼为什么连虚张声势都要算一算",
+  "title": "46.一日一面相：约翰·冯·诺依曼",
+  "desc": "约翰·冯·诺伊曼，一九零三年至一九五七年。一日一面相第46期。冯·诺伊曼研究扑克，连虚张声势也要算个明白。他肯让偶然决定下一手怎么打，却要找出一套对手即使摸清了也压不低收益底线的策略。后来，他和经济学家摩根斯特恩把博弈论带进了经济学。\n本视频由AI辅助创作。\n参考资料\nhttps://en.wikipedia.org/wiki/John_von_Neumann\n《神相水镜集》上册卷一·《论眉》·扫描第49页（上海文明书局印行本）\n画像来源：维基共享资源 John von Neumann in New Mexico.jpg（Los Alamos Laboratory，Attribution） https://commons.wikimedia.org/wiki/File:John_von_Neumann_in_New_Mexico.jpg\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "约翰·冯·诺伊曼",
+    "一日一面相",
+    "博弈论",
+    "虚张声势"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "ai_generated": true,
+  "narration_voice": "zh-CN-XiaoxiaoNeural",
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.351270553064275,
+      "life": 0.5560538116591929,
+      "opinion": 0.09267563527653214
+    },
+    "audio_share": {
+      "portrait": 0.3481359879244921,
+      "life": 0.5588659205421549,
+      "opinion": 0.09299809153335294
+    },
+    "seconds": 152.871,
+    "on_target": true,
+    "episode_seconds": 158.471,
+    "story_start": 19.762
+  },
+  "caption_count": 54,
+  "book_excerpts": [],
+  "intro": {
+    "file": "intro.mp4",
+    "frames": 168,
+    "seconds": 5.6,
+    "body_frames": 4586,
+    "sha256": "7958b8aa582f82c90d1dcce0c93943cd6828f4c3b916f75b979f7f6ecf4679fb",
+    "video_sha256": "ad235ae31ffc3f519f175102a48ecc086e7deff7a3f27c08df10089b888dc056",
+    "captions_sha256": "065865f771073d1fadce24f72b60fa4e5d34c3b32d5839b49f3131d2ebc1b263"
+  },
+  "audio_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [],
+    "caption_count": 54,
+    "seconds": 158.466667,
+    "lufs": -16.1,
+    "true_peak_dbtp": -3.6,
+    "lra_lu": 1.5,
+    "silence_start": 157.72,
+    "longest_silence": 0.74,
+    "silent": false,
+    "decoded_seconds": 158.476125,
+    "narration": {
+      "seconds": 152.871375,
+      "silence_start": 152.12,
+      "longest_silence": 0.74,
+      "silent": false,
+      "coverage": {
+        "checked": 54,
+        "missing": [],
+        "sparse": [],
+        "min_active_ratio": 0.594,
+        "min_screen": 48,
+        "threshold_dbfs": -39.4
+      },
+      "alignment": {
+        "checked": 54,
+        "failed": [],
+        "review": [],
+        "min_similarity": 0.938,
+        "max_offset_ms": 0.12
+      }
+    }
+  },
+  "screen_check": {
+    "ok": true,
+    "screens": 54,
+    "max_still_seconds": 152.87,
+    "frames_checked": 162,
+    "max_picture_error": 0.98,
+    "max_caption_error": 0.41,
+    "max_caption_tile_error": 2.8,
+    "warnings": [
+      "从 5.6 秒起主画面连续超过 20 秒，可补充图解"
+    ]
+  }
+}
