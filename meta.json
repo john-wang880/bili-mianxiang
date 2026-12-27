@@ -1,0 +1,104 @@
+{
+  "day": 39,
+  "day_in_video": false,
+  "topic": "玛丽·居里",
+  "pool_topic": "玛丽·居里",
+  "headline": "玛丽·居里为什么在一战期间学开车？",
+  "title": "39.一日一面相：玛丽·居里",
+  "desc": "玛丽·居里，一八六七年至一九三四年。一日一面相第39期。第一次世界大战期间，居里夫人学会了开车，把伦琴射线检查设备送到医院。司机怎样把电接进检查室？女儿伊雷娜又参与了哪一环？从一辆流动检查车，讲到一百五十名操作员。\n本视频由AI辅助创作。\n参考资料\nhttps://en.wikipedia.org/wiki/Marie_Curie\nhttps://en.wikisource.org/wiki/Pierre_Curie/Autobiographical_Notes%E2%80%94Chapter_3\n《神相全编》卷一·《十二宫诀·一命宫》·扫描第67页（上海文明书局印行本）\nhttps://www.gutenberg.org/cache/epub/44098/pg44098-images.html\nhttps://fr.wikisource.org/wiki/Page%3ACurie_-_La_Radiologie_et_la_guerre%2C_1921.djvu/51\n画像来源：维基共享资源 Marie Curie c. 1920s.jpg（Henri Manuel，Public domain） https://commons.wikimedia.org/wiki/File:Marie_Curie_c._1920s.jpg\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "玛丽·居里",
+    "居里夫人",
+    "一日一面相",
+    "第一次世界大战"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "ai_generated": true,
+  "narration_voice": "zh-CN-XiaoxiaoNeural",
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.19659442724458204,
+      "life": 0.6919504643962848,
+      "opinion": 0.11145510835913312
+    },
+    "audio_share": {
+      "portrait": 0.19619338800862135,
+      "life": 0.6986314651462254,
+      "opinion": 0.10517514684515325
+    },
+    "seconds": 151.272,
+    "on_target": true,
+    "episode_seconds": 156.872,
+    "story_start": 20.856
+  },
+  "caption_count": 50,
+  "book_excerpts": [
+    "quan-67"
+  ],
+  "intro": {
+    "file": "intro.mp4",
+    "frames": 168,
+    "seconds": 5.6,
+    "body_frames": 4538,
+    "sha256": "7958b8aa582f82c90d1dcce0c93943cd6828f4c3b916f75b979f7f6ecf4679fb",
+    "video_sha256": "a399fda7d0a7da2e0eb84c639146b5643b90becbb6ba60c7833dbacc9ceadcae",
+    "captions_sha256": "cb22112639399de087c30f365cab6be8d62edc40896ec2c1373ac57a2da5ee60"
+  },
+  "audio_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [],
+    "caption_count": 50,
+    "seconds": 156.866667,
+    "lufs": -16.1,
+    "true_peak_dbtp": -3.6,
+    "lra_lu": 1.5,
+    "silence_start": 156.16,
+    "longest_silence": 0.7,
+    "silent": false,
+    "decoded_seconds": 156.874,
+    "narration": {
+      "seconds": 151.271875,
+      "silence_start": 150.54,
+      "longest_silence": 0.72,
+      "silent": false,
+      "coverage": {
+        "checked": 50,
+        "missing": [],
+        "sparse": [],
+        "min_active_ratio": 0.524,
+        "min_screen": 30,
+        "threshold_dbfs": -39.2
+      },
+      "alignment": {
+        "checked": 50,
+        "failed": [],
+        "review": [],
+        "min_similarity": 0.933,
+        "max_offset_ms": 0.12
+      }
+    }
+  },
+  "screen_check": {
+    "ok": true,
+    "screens": 50,
+    "max_still_seconds": 30.43,
+    "frames_checked": 150,
+    "max_picture_error": 1.45,
+    "max_caption_error": 0.44,
+    "max_caption_tile_error": 3.83,
+    "warnings": [
+      "从 20.9 秒起主画面连续超过 20 秒，可补充图解",
+      "从 62.5 秒起主画面连续超过 20 秒，可补充图解",
+      "从 98.4 秒起主画面连续超过 20 秒，可补充图解",
+      "从 130.5 秒起主画面连续超过 20 秒，可补充图解"
+    ]
+  }
+}

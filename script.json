@@ -1,0 +1,217 @@
+{
+  "topic": "玛丽·居里",
+  "title": "玛丽·居里为什么在一战期间学开车？",
+  "cover_text": "玛丽·居里",
+  "scenes": [
+    {
+      "section": "identity",
+      "image_prompt": "",
+      "lines": [
+        "玛丽·居里，一八六七年至一九三四年。"
+      ]
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "她是第一位两获诺贝尔奖的人。"
+      ],
+      "section": "intro",
+      "source_url": "https://en.wikipedia.org/wiki/Marie_Curie"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "从面相上来看，她的神情很专注。",
+        "脸略朝画面左边偏，眼睛却几乎正对着镜头。"
+      ],
+      "section": "portrait",
+      "feature": "略微侧过的脸和直视前方的目光",
+      "source_url": "",
+      "classic_source": "",
+      "book_basis": "",
+      "photo_detail": "",
+      "reading": ""
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "第一次世界大战刚打响，居里夫人就从实验室和商店里搜集伦琴射线设备，设了几个固定检查站。",
+        "可巴黎一带那么多医院，光靠这几个站忙不过来，有些伤员伤得太重，又经不起长途转运。",
+        "伤员挪不动，她就把检查设备搬上车。",
+        "红十字会帮她改装了一辆流动检查车，可战时连司机都缺。",
+        "她索性学会了开车，必要时亲自开。",
+        "每次出车，连车停在哪儿、助手住在哪儿、汽车配件怎么备，都得由她安排。"
+      ],
+      "section": "life",
+      "source_url": "https://en.wikisource.org/wiki/Pierre_Curie/Autobiographical_Notes%E2%80%94Chapter_3"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "《神相全编》里说的命宫，就在两眉之间、鼻梁上端的上方。",
+        "她额头上有几道浅浅的横纹，到了两道眉毛中间，有一道竖纹格外清楚。",
+        "两边眉头都往中间收，看着有点儿着急。",
+        "她办事有股不肯干等的急脾气，缺个司机，连开车这门手艺她都肯现学。"
+      ],
+      "section": "portrait",
+      "feature": "额头的浅横纹和眉间的竖纹",
+      "source_url": "https://en.wikisource.org/wiki/Pierre_Curie/Autobiographical_Notes%E2%80%94Chapter_3",
+      "classic_source": "《神相全编》卷一·《十二宫诀·一命宫》·扫描第67页",
+      "book_basis": "《神相全编》里说的命宫，就在两眉之间、鼻梁上端的上方。",
+      "photo_detail": "她额头上有几道浅浅的横纹，到了两道眉毛中间，有一道竖纹格外清楚。",
+      "reading": "她办事有股不肯干等的急脾气，缺个司机，连开车这门手艺她都肯现学。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "车开到医院，还得给设备供电。",
+        "居里夫人没另装一套独立的发电机组，而是用汽车发动机带动发电机。",
+        "这么办，发电设备的重量能减掉一半，花钱也少。",
+        "代价是只要检查还没做完，汽车就不能熄火，挺费油。"
+      ],
+      "section": "life",
+      "source_url": "https://www.gutenberg.org/cache/epub/44098/pg44098-images.html"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "伤员做检查的地方在医院里。",
+        "司机负责备好发电设备，用一根通常有二十五米长的电缆，把电引进检查室。",
+        "操作员和带队的负责人一起选好位置，架起检查台，装好射线管，接通线路。"
+      ],
+      "section": "life",
+      "source_url": "https://fr.wikisource.org/wiki/Page%3ACurie_-_La_Radiologie_et_la_guerre%2C_1921.djvu/51"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "可好不容易带出来的操作员，常常一道军令就给调走了。",
+        "居里夫人决定改教女性。",
+        "一九一六年，她在镭研究所开了放射学课，女儿伊雷娜·居里也参与授课。",
+        "学员要学解剖，还得花大量时间练操作。",
+        "战争期间，这门课培养了一百五十名操作员，有些人已经能独立工作了。"
+      ],
+      "section": "life",
+      "source_url": "https://en.wikisource.org/wiki/Pierre_Curie/Autobiographical_Notes%E2%80%94Chapter_3"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "居里夫人难得的地方，是分得清什么活儿该亲自顶上，什么活儿得赶紧教给别人。",
+        "缺司机，她能顶一趟车。",
+        "可要让各处医院都能给伤员做检查，她就得教出一批离了她也能干的人。"
+      ],
+      "section": "opinion",
+      "source_url": "https://en.wikisource.org/wiki/Pierre_Curie/Autobiographical_Notes%E2%80%94Chapter_3"
+    }
+  ],
+  "visual_argument": {
+    "impression": "她的神情很专注。",
+    "reading": "她办事有股不肯干等的急脾气，缺个司机，连开车这门手艺她都肯现学。",
+    "closing": "可要让各处医院都能给伤员做检查，她就得教出一批离了她也能干的人。"
+  },
+  "desc": "玛丽·居里，一八六七年至一九三四年。一日一面相第39期。第一次世界大战期间，居里夫人学会了开车，把伦琴射线检查设备送到医院。司机怎样把电接进检查室？女儿伊雷娜又参与了哪一环？从一辆流动检查车，讲到一百五十名操作员。",
+  "tags": [
+    "玛丽·居里",
+    "居里夫人",
+    "一日一面相",
+    "第一次世界大战",
+    "伦琴射线",
+    "科学史",
+    "伊雷娜·居里"
+  ],
+  "portrait_prompt": "A realistic black-and-white photographic portrait painting of Marie Curie in late middle age, approximately 55 to 60 years old. She has a broad high forehead with faint horizontal lines, a distinct vertical crease between the brows, an oval face tapering to a firm rounded chin, and pronounced cheekbones. Her deep-set, dark-looking almond-shaped eyes have clearly defined upper lids and fine lines radiating from the outer corners. Her brows are gently arched and draw close at the inner ends. She has a straight nose with a softly rounded tip, closed lips with a narrow upper lip and a fuller lower center, and slightly downturned mouth corners. No facial hair or headwear. Her graying, naturally wavy hair is swept back and pinned up, with loose wisps around the temples. She wears a dark early twentieth-century jacket over a patterned blouse with a folded collar. Her face turns slightly toward the viewer's left while her gaze remains nearly frontal, attentive and unsmiling. Soft directional light from the viewer's left, dark plain background, close head-and-shoulders composition, natural skin texture.",
+  "fact_review": {
+    "status": "skipped",
+    "revised": false
+  },
+  "copy_rule": "portrait_life_commentary_v6",
+  "research": {
+    "as_of": "2026-12-27",
+    "mode": "web_search",
+    "name": "玛丽·居里",
+    "display_name": null,
+    "name_source": null,
+    "identity_check": {
+      "input": "玛丽·居里",
+      "qid": "Q7186",
+      "reason": "同一人物条目"
+    },
+    "lifespan": "1867年—1934年",
+    "status": "deceased",
+    "facts": [
+      {
+        "subject": "玛丽·居里",
+        "claim": "1914年8月至9月，玛丽·居里从实验室和商店搜集伦琴射线设备，建立了几个固定检查站，亲自培训志愿操作员。但这些站点无法满足巴黎地区所有医院的需要，有些重伤员又不能长途转运，于是她在红十字会帮助下改装了一辆流动放射检查车。",
+        "url": "https://en.wikisource.org/wiki/Pierre_Curie/Autobiographical_Notes%E2%80%94Chapter_3"
+      },
+      {
+        "subject": "玛丽·居里",
+        "claim": "玛丽·居里采用汽车发动机带动发电机的办法，为伦琴射线设备供电。她在《放射学与战争》中解释，相比另装一套独立发电机组，这样能把发电设备的重量减半，成本也更低，但代价是检查期间汽车发动机必须持续运转，耗油较多。",
+        "url": "https://www.gutenberg.org/cache/epub/44098/pg44098-images.html"
+      },
+      {
+        "subject": "玛丽·居里",
+        "claim": "玛丽·居里在自传中解释，战时司机短缺，因此她学会了开车，必要时亲自驾驶。每次出车，她还得安排车辆停放、助手住宿和汽车配件，并向军方申请通行及运输许可。",
+        "url": "https://en.wikisource.org/wiki/Pierre_Curie/Autobiographical_Notes%E2%80%94Chapter_3"
+      },
+      {
+        "subject": "玛丽·居里",
+        "claim": "玛丽·居里记录了流动检查队抵达医院后的分工：司机准备发电设备，用通常长约25米的电缆把电引进检查室；操作员和负责人选定设备位置，组装检查台和射线管支架，安装射线管并接通线路。检查设备由车运来，检查室则设在医院内。",
+        "url": "https://fr.wikisource.org/wiki/Page%3ACurie_-_La_Radiologie_et_la_guerre%2C_1921.djvu/51"
+      },
+      {
+        "subject": "玛丽·居里",
+        "claim": "玛丽·居里通常应外科医生请求带车前往医院，检查伤员时了解当地缺什么，再回巴黎筹集器材，返回医院亲自安装并教会当地人员操作。据她回忆，在捐赠者和伤员救济组织支持下，她促成约200处放射检查设施的新建或重大改进，并在自己的实验室装备了20辆放射检查车交给军方。",
+        "url": "https://en.wikisource.org/wiki/Pierre_Curie/Autobiographical_Notes%E2%80%94Chapter_3"
+      },
+      {
+        "subject": "玛丽·居里",
+        "claim": "原先征集的教授、工程师和大学生操作员经常接到军令调往别处，玛丽·居里决定改为培训女性。1916年，她在镭研究所开设放射学课程，女儿伊雷娜·居里参与授课。课程包括理论、解剖学和大量实操，战争期间共培养了150名操作员，其中一些人能够独立工作。",
+        "url": "https://en.wikisource.org/wiki/Pierre_Curie/Autobiographical_Notes%E2%80%94Chapter_3"
+      }
+    ],
+    "sources": [
+      "https://www.nobelprize.org/uploads/sites/2/2025/05/Curie-1911-Nya-grundamnen.pdf#page=1",
+      "https://en.wikisource.org/wiki/Pierre_Curie/Autobiographical_Notes%E2%80%94Chapter_3",
+      "https://www.gutenberg.org/cache/epub/44098/pg44098-images.html",
+      "https://fr.wikisource.org/wiki/Page%3ACurie_-_La_Radiologie_et_la_guerre%2C_1921.djvu/51",
+      "https://en.wikipedia.org/wiki/Marie_Curie",
+      "https://www.wikidata.org/wiki/Q7186"
+    ],
+    "birth_source": "https://www.nobelprize.org/uploads/sites/2/2025/05/Curie-1911-Nya-grundamnen.pdf#page=1",
+    "status_source": "https://www.nobelprize.org/uploads/sites/2/2025/05/Curie-1911-Nya-grundamnen.pdf#page=1",
+    "wiki": {
+      "qid": "Q7186",
+      "title": "Marie Curie",
+      "names": [
+        "Marie Curie",
+        "玛丽·居里",
+        "瑪麗·居里",
+        "居禮夫人",
+        "居里夫人",
+        "瑪麗·居禮"
+      ],
+      "descriptions": [
+        "Polish-born French physicist and chemist (1867–1934)",
+        "波兰裔法国籍物理学家、化学家",
+        "波蘭裔法國物理學家、化學家",
+        "物理學家，化學家"
+      ],
+      "name": "玛丽·居里",
+      "birth": "1867",
+      "death": "1934",
+      "status": "deceased",
+      "url": "https://en.wikipedia.org/wiki/Marie_Curie",
+      "extract": "Maria Salomea Skłodowska Curie  (née Skłodowska; 7 November 1867 – 4 July 1934), better known as Marie Curie, was a Polish and naturalised-French physicist and chemist.  She was the only person to win a Nobel Prize in two different scientific fields, sharing the 1903 Nobel Prize in Physics with her husband, Pierre Curie, \"for their joint researches on the  radioactivity phenomena discovered by Professor Henri Becquerel\" and earning for herself the 1911 Nobel Prize in Chemistry \"[for] the discovery of the elements radium and polonium, by the isolation of radium and the study of the nature and compounds of this remarkable element\". \nCurie was the first woman to win a Nobel Prize, as well as the first person to win a Nobel Prize twice. She and Pierre were the first married couple to win the Nobel Prize. She was, in 1906, the first woman to become a professor at the University of Paris.\nCurie was born in Warsaw, Russian Empire, where she studied at the clandestine Flying University and began her practical scientific training. In 1891, Curie followed her elder sister Bronisława to study in Paris, where she earned her higher degrees and conducted her subsequent scientific work. In 1895, Curie...",
+      "entity_url": "https://www.wikidata.org/wiki/Q7186"
+    },
+    "ambiguous": false
+  },
+  "portrait_asset": "selected-photo",
+  "portrait_source": {
+    "file": "portrait_source_c92f24a987df1875e3cd1a2a80440e9f8eaf87909d4245c0cd32c3276dfb24ae.jpg",
+    "sha256": "c92f24a987df1875e3cd1a2a80440e9f8eaf87909d4245c0cd32c3276dfb24ae",
+    "credit": "画像来源：维基共享资源 Marie Curie c. 1920s.jpg（Henri Manuel，Public domain） https://commons.wikimedia.org/wiki/File:Marie_Curie_c._1920s.jpg"
+  }
+}
