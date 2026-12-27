@@ -1,0 +1,100 @@
+{
+  "day": 45,
+  "day_in_video": false,
+  "topic": "沃尔特·迪士尼",
+  "pool_topic": "沃尔特·迪士尼",
+  "headline": "拍《白雪公主》，迪士尼偏要拿四年赌一部长片",
+  "title": "45.一日一面相：沃尔特·迪士尼",
+  "desc": "华特·迪士尼，一九零一年至一九六六年。短片已经有了米老鼠，华特·迪士尼却要花四年拍一部《白雪公主》。同行担心公司会被拖垮，他还在琢磨怎样让画里的远近景物动得更自然。第45期，从这张浅笑的肖像，讲他做长片的胆量和代价。\n本视频由AI辅助创作。\n参考资料\nhttps://en.wikipedia.org/wiki/Walt_Disney\n《神相水镜集》上册卷一·《论眉》·扫描第49页（上海文明书局印行本）\n画像来源：维基共享资源 Walt Disney 1946.JPG（Boy Scouts of America，Public domain） https://commons.wikimedia.org/wiki/File:Walt_Disney_1946.JPG\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "华特·迪士尼",
+    "一日一面相",
+    "白雪公主",
+    "动画电影"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "ai_generated": true,
+  "narration_voice": "zh-CN-XiaoxiaoNeural",
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.2359375,
+      "life": 0.6390625,
+      "opinion": 0.125
+    },
+    "audio_share": {
+      "portrait": 0.24010339845643067,
+      "life": 0.6349212816143516,
+      "opinion": 0.1249753199292177
+    },
+    "seconds": 146.247,
+    "on_target": true,
+    "episode_seconds": 151.847,
+    "story_start": 21.909
+  },
+  "caption_count": 53,
+  "book_excerpts": [],
+  "intro": {
+    "file": "intro.mp4",
+    "frames": 168,
+    "seconds": 5.6,
+    "body_frames": 4387,
+    "sha256": "7958b8aa582f82c90d1dcce0c93943cd6828f4c3b916f75b979f7f6ecf4679fb",
+    "video_sha256": "57af1274324d0fb01fa4d1146710e2684b928aa1299aabefd51d87905e0a3c92",
+    "captions_sha256": "8a34161677fdb5e64bd0287de1cdcd3869eb49446ec1c91d83eac4650c843947"
+  },
+  "audio_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [],
+    "caption_count": 53,
+    "seconds": 151.833333,
+    "lufs": -16.1,
+    "true_peak_dbtp": -2.5,
+    "lra_lu": 1.6,
+    "silence_start": 151.14,
+    "longest_silence": 0.7,
+    "silent": false,
+    "decoded_seconds": 151.8585,
+    "narration": {
+      "seconds": 146.2465,
+      "silence_start": 145.54,
+      "longest_silence": 0.7,
+      "silent": false,
+      "coverage": {
+        "checked": 53,
+        "missing": [],
+        "sparse": [],
+        "min_active_ratio": 0.522,
+        "min_screen": 28,
+        "threshold_dbfs": -39.3
+      },
+      "alignment": {
+        "checked": 53,
+        "failed": [],
+        "review": [],
+        "min_similarity": 0.934,
+        "max_offset_ms": 0.12
+      }
+    }
+  },
+  "screen_check": {
+    "ok": true,
+    "screens": 53,
+    "max_still_seconds": 64.27,
+    "frames_checked": 159,
+    "max_picture_error": 1.33,
+    "max_caption_error": 0.45,
+    "max_caption_tile_error": 3.39,
+    "warnings": [
+      "从 21.9 秒起主画面连续超过 20 秒，可补充图解",
+      "从 63.6 秒起主画面连续超过 20 秒，可补充图解"
+    ]
+  }
+}
