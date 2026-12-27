@@ -1,0 +1,99 @@
+{
+  "day": 48,
+  "day_in_video": false,
+  "topic": "简·古道尔",
+  "pool_topic": "简·古道尔",
+  "headline": "珍·古德：给黑猩猩取名的坚持，和后来改口的勇气",
+  "title": "48.一日一面相：简·古道尔",
+  "desc": "珍·古德，一九三四年至二零二五年。第48期｜珍·古德给黑猩猩取名字，同行担心感情会影响判断。研究的头十年，她也确实觉得黑猩猩比人友善。后来，贡贝的观察让她改了口。她坚持给黑猩猩起名，也亲手记下了它们对同类的残酷。\n本视频由AI辅助创作。\n参考资料\nhttps://en.wikipedia.org/wiki/Jane_Goodall\n《神相水镜集》上册卷一·《论眉》·扫描第49页（上海文明书局印行本）\n画像来源：维基共享资源 Deputy Secretary Higginbottom Poses for a Photo With Dr. Jane Goodall and the State Department's Global Health Diplomacy Director Jordan in Washington (22365513310) (2) (cropped 2).jpg（U.S. Department of State from United States，Public domain） https://commons.wikimedia.org/wiki/File:Deputy_Secretary_Higginbottom_Poses_for_a_Photo_With_Dr._Jane_Goodall_and_the_State_Department%27s_Global_Health_Diplomacy_Director_Jordan_in_Washington_(22365513310)_(2)_(cropped_2).jpg\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "珍·古德",
+    "一日一面相",
+    "黑猩猩",
+    "贡贝"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "ai_generated": true,
+  "narration_voice": "zh-CN-XiaoxiaoNeural",
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.37598736176935227,
+      "life": 0.5387045813586098,
+      "opinion": 0.08530805687203792
+    },
+    "audio_share": {
+      "portrait": 0.37854632528255394,
+      "life": 0.5333036355397142,
+      "opinion": 0.0881500391777319
+    },
+    "seconds": 146.288,
+    "on_target": true,
+    "episode_seconds": 151.888,
+    "story_start": 20.902
+  },
+  "caption_count": 50,
+  "book_excerpts": [],
+  "intro": {
+    "file": "intro.mp4",
+    "frames": 168,
+    "seconds": 5.6,
+    "body_frames": 4389,
+    "sha256": "7958b8aa582f82c90d1dcce0c93943cd6828f4c3b916f75b979f7f6ecf4679fb",
+    "video_sha256": "5540c1067ffe55c9f0e7f9cd1b2aabaefc7fc26ebda19bc945dba9d5ea7de514",
+    "captions_sha256": "b7c0dc7736c7d2eb14f515652381a2d619fad452d6bb629cbff0609b076af9fb"
+  },
+  "audio_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [],
+    "caption_count": 50,
+    "seconds": 151.9,
+    "lufs": -16.1,
+    "true_peak_dbtp": -4.3,
+    "lra_lu": 1.6,
+    "silence_start": 151.16,
+    "longest_silence": 0.74,
+    "silent": false,
+    "decoded_seconds": 151.905,
+    "narration": {
+      "seconds": 146.2885,
+      "silence_start": 145.54,
+      "longest_silence": 0.74,
+      "silent": false,
+      "coverage": {
+        "checked": 50,
+        "missing": [],
+        "sparse": [],
+        "min_active_ratio": 0.579,
+        "min_screen": 50,
+        "threshold_dbfs": -39.5
+      },
+      "alignment": {
+        "checked": 50,
+        "failed": [],
+        "review": [],
+        "min_similarity": 0.928,
+        "max_offset_ms": 0.12
+      }
+    }
+  },
+  "screen_check": {
+    "ok": true,
+    "screens": 50,
+    "max_still_seconds": 146.3,
+    "frames_checked": 150,
+    "max_picture_error": 0.89,
+    "max_caption_error": 0.42,
+    "max_caption_tile_error": 2.92,
+    "warnings": [
+      "从 5.6 秒起主画面连续超过 20 秒，可补充图解"
+    ]
+  }
+}
