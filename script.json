@@ -1,0 +1,207 @@
+{
+  "topic": "查理·芒格",
+  "title": "查理·芒格：差十万美元，险些错过喜诗糖果",
+  "cover_text": "查理·芒格",
+  "scenes": [
+    {
+      "section": "identity",
+      "image_prompt": "",
+      "lines": [
+        "查理·芒格，一九二四年至二零二三年。"
+      ]
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "他是巴菲特多年的搭档，伯克希尔的副董事长。"
+      ],
+      "section": "intro",
+      "source_url": "https://en.wikipedia.org/wiki/Charlie_Munger"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "从面相上来看，芒格这副神情有点严肃。",
+        "下巴微微抬着，眼睛却眯了起来。"
+      ],
+      "section": "portrait",
+      "feature": "下巴微抬，双眼微眯",
+      "source_url": "",
+      "classic_source": "",
+      "book_basis": "",
+      "photo_detail": "",
+      "reading": ""
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "一九六五年，巴菲特买下了伯克希尔的控制权。",
+        "芒格当面就说，巴菲特买错了。",
+        "据巴菲特晚年回忆，当时芒格一家连收购用的那家合伙企业都没投。",
+        "可既然已经买下来了，芒格劝巴菲特换个买法。",
+        "别再图便宜，专挑那些平庸的企业买，碰上好企业，价钱合理就值得买。"
+      ],
+      "section": "life",
+      "source_url": "https://www.berkshirehathaway.com/letters/2023ltr.pdf"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "《麻衣相法》的口形图里，四字口、弯弓口，画的都是双唇合拢时的线条。",
+        "芒格这张照片上，唇缝中间一段几乎是平的，到了两边嘴角才往下弯。",
+        "嘴抿得这么紧，倒跟他开口说话的痛快劲儿有个反差。",
+        "芒格说话够直，哪怕没投一分钱，也敢点破老搭档刚做完的一笔买卖错在哪儿。"
+      ],
+      "section": "portrait",
+      "feature": "合拢的唇线和向下弯的嘴角",
+      "source_url": "https://www.berkshirehathaway.com/letters/2023ltr.pdf",
+      "classic_source": "《麻衣相法》上册卷二·口形图·扫描第87页",
+      "book_basis": "《麻衣相法》的口形图里，四字口、弯弓口，画的都是双唇合拢时的线条。",
+      "photo_detail": "芒格这张照片上，唇缝中间一段几乎是平的，到了两边嘴角才往下弯。",
+      "reading": "芒格说话够直，哪怕没投一分钱，也敢点破老搭档刚做完的一笔买卖错在哪儿。"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "可轮到给喜诗糖果开价，芒格也舍不得多掏钱。",
+        "两人都看出，喜诗的糖果还有提价的余地。",
+        "按巴菲特一九九一年度股东信里的算法，喜诗全部股权，卖方最初要价四千万美元。",
+        "扣掉公司账上多余的一千万美元，实际要价是三千万美元。",
+        "两千五百万美元，是芒格和巴菲特共同坚持的出价上限。"
+      ],
+      "section": "life",
+      "source_url": "https://www.berkshirehathaway.com/letters/1991.html"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "芒格后来回忆，谈到最后，买卖双方还差约十万美元，这笔生意险些就黄了。",
+        "这时，芒格一位做石油工程师的合伙人，当面劝了他俩一回。",
+        "这么好的公司难得碰上一家，何苦为了这点差价冒险错过？",
+        "芒格说，这番话让两人都改了主意。",
+        "最终成交价是三千五百万美元，扣掉那一千万现金，净买价就是两千五百万美元。"
+      ],
+      "section": "life",
+      "source_url": "https://www.yapss.com/blogs/collection-charlie-munger/charlie-munger-barely-smart-enough-to-buy-sees-candies-redlands-forum-2020-c-c-m-ep-188"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "巴菲特还记得，哪怕芒格认定自己是对的，也会把拍板的权力留给巴菲特。",
+        "巴菲特真出了错，芒格也从不翻旧账。"
+      ],
+      "section": "life",
+      "source_url": "https://www.berkshirehathaway.com/letters/2023ltr.pdf"
+    },
+    {
+      "image_prompt": "",
+      "lines": [
+        "芒格最难得的分寸，就在这儿。",
+        "巴菲特刚买下伯克希尔，他敢直说买错了。",
+        "可往后巴菲特再做错决定，他倒肯省下那句最容易说出口的话：当初芒格早就提醒过他了。"
+      ],
+      "section": "opinion",
+      "source_url": "https://www.berkshirehathaway.com/letters/2023ltr.pdf"
+    }
+  ],
+  "visual_argument": {
+    "impression": "芒格这副神情有点严肃。",
+    "reading": "芒格说话够直，哪怕没投一分钱，也敢点破老搭档刚做完的一笔买卖错在哪儿。",
+    "closing": "可往后巴菲特再做错决定，他倒肯省下那句最容易说出口的话：当初芒格早就提醒过他了。"
+  },
+  "desc": "查理·芒格，一九二四年至二零二三年。一日一面相第43期。芒格劝巴菲特别光图便宜，轮到买喜诗糖果，两人却险些为十万美元错过交易。对照巴菲特的股东信和芒格的回忆，理清卖方要价、成交价和净买价，也看看这对搭档究竟由谁拍板。",
+  "tags": [
+    "查理·芒格",
+    "巴菲特",
+    "喜诗糖果",
+    "伯克希尔",
+    "价值投资",
+    "人物故事",
+    "一日一面相"
+  ],
+  "portrait_prompt": "Paint a realistic portrait of Charlie Munger as an elderly man in his eighties or nineties, based on the supplied photograph. He has a broad, rounded face, full rosy cheeks, a wide rounded chin and a high domed forehead. His fine silvery white hair is neatly combed across the crown, with receding temples and short sides. Pale sparse eyebrows arch gently above narrow, slightly squinting eyes behind large thin gold-toned wire-rimmed glasses with rounded rectangular lenses. The eye on the viewer's right is slightly more narrowed. His nose has a rounded tip and broad nostrils. He is clean-shaven, with closed lips forming a nearly level line that curves down slightly at the corners. His chin is raised a little and his expression is reserved. Dress him in a dark charcoal-brown suit jacket, ivory shirt and muted burgundy patterned tie, without headwear. Use a head-and-shoulders composition against a plain black background, with warm frontal lighting and subtle reflections on the glasses.",
+  "fact_review": {
+    "status": "skipped",
+    "revised": false
+  },
+  "copy_rule": "portrait_life_commentary_v6",
+  "research": {
+    "as_of": "2026-12-27",
+    "mode": "web_search",
+    "name": "查理·芒格",
+    "display_name": null,
+    "name_source": null,
+    "identity_check": {
+      "input": "查理·芒格",
+      "qid": "Q918630",
+      "reason": "同一人物条目"
+    },
+    "lifespan": "1924年—2023年",
+    "status": "deceased",
+    "facts": [
+      {
+        "subject": "查理·芒格",
+        "claim": "巴菲特在2023年度致股东信中回忆，1965年，芒格直言巴菲特买下伯克希尔的控制权是个错误，建议巴菲特既然已经取得控制权，就转而以合理价格买入优秀企业，不再以极低价格买入平庸企业。当时芒格一家并未投资巴菲特用来收购伯克希尔的合伙企业。",
+        "url": "https://www.berkshirehathaway.com/letters/2023ltr.pdf"
+      },
+      {
+        "subject": "查理·芒格",
+        "claim": "据巴菲特1991年度致股东信，1972年1月3日取得喜诗糖果控制权的是蓝筹印花公司。按最终取得的全部股权计算，卖方最初名义要价为4000万美元，扣除喜诗持有的1000万美元多余现金，实际要价为3000万美元。巴菲特在这封信中把2500万美元描述为自己和芒格共同坚持的出价上限。",
+        "url": "https://www.berkshirehathaway.com/letters/1991.html"
+      },
+      {
+        "subject": "查理·芒格",
+        "claim": "芒格在2020年雷德兰兹论坛回忆，喜诗糖果的成交价为3500万美元，公司另有1000万美元多余现金，扣除后净买价为2500万美元。谈判最后双方还相差约10万美元，交易险些告吹。芒格说，自己的一位石油工程师合伙人曾当面提醒芒格和巴菲特，这样的好公司并不多见，两人不该冒着错失交易的风险计较价格，这番话改变了两人的想法。",
+        "url": "https://www.yapss.com/blogs/collection-charlie-munger/charlie-munger-barely-smart-enough-to-buy-sees-candies-redlands-forum-2020-c-c-m-ep-188"
+      },
+      {
+        "subject": "查理·芒格",
+        "claim": "巴菲特回忆，芒格和巴菲特看出了喜诗糖果尚未充分利用的提价能力。收购后，两人立即让原执行副总裁查克·哈金斯负责经营，花约五分钟商定薪酬，握手确认，没有签订书面合同。到1991年，这套薪酬安排仍未改变。",
+        "url": "https://www.berkshirehathaway.com/letters/1991.html"
+      },
+      {
+        "subject": "查理·芒格",
+        "claim": "巴菲特在2023年度致股东信的悼念文章中把芒格称为现代伯克希尔的建筑师，把自己比作负责日常施工的总承包商。巴菲特回忆，即使芒格确信自己的判断正确，也会把决定权交给巴菲特；巴菲特犯错后，芒格从不拿旧事提醒巴菲特当初错了。",
+        "url": "https://www.berkshirehathaway.com/letters/2023ltr.pdf"
+      }
+    ],
+    "sources": [
+      "https://www.latimes.com/obituaries/story/2023-11-28/charles-munger-warren-buffett-dead",
+      "https://www.berkshirehathaway.com/letters/2023ltr.pdf",
+      "https://www.berkshirehathaway.com/letters/1991.html",
+      "https://www.yapss.com/blogs/collection-charlie-munger/charlie-munger-barely-smart-enough-to-buy-sees-candies-redlands-forum-2020-c-c-m-ep-188",
+      "https://en.wikipedia.org/wiki/Charlie_Munger",
+      "https://www.wikidata.org/wiki/Q918630"
+    ],
+    "birth_source": "https://www.latimes.com/obituaries/story/2023-11-28/charles-munger-warren-buffett-dead",
+    "status_source": "https://en.wikipedia.org/wiki/Charlie_Munger",
+    "wiki": {
+      "qid": "Q918630",
+      "title": "Charlie Munger",
+      "names": [
+        "Charlie Munger",
+        "查理·芒格",
+        "Charlie Thomas Munger",
+        "Charles T. Munger",
+        "Charles Thomas Munger"
+      ],
+      "descriptions": [
+        "American businessman (1924–2023)"
+      ],
+      "name": "查理·芒格",
+      "birth": "1924",
+      "death": "2023",
+      "status": "deceased",
+      "url": "https://en.wikipedia.org/wiki/Charlie_Munger",
+      "extract": "Charles Thomas Munger (January 1, 1924 – November 28, 2023) was an American businessman, investor, and philanthropist. He was the vice chair of Berkshire Hathaway, the conglomerate controlled by Warren Buffett, from 1978 until his death in 2023. Buffett described Munger as his closest partner and right-hand man, and credited him with being the \"architect\" of modern Berkshire Hathaway's business philosophy.\nIn addition to his role at Berkshire Hathaway, Munger was a founding partner of the California law firm of Munger, Tolles & Olson; chair of Wesco Financial Corporation from 1984 through 2011; chair of the Daily Journal Corporation, based in Los Angeles, California; and a director of Costco Wholesale Corporation.\n\n\n== Early life and education ==\nCharles Thomas Munger was born on January 1, 1924, in Omaha, Nebraska, to Florence \"Toody\" Munger (née Russell) and Alfred Case Munger, a lawyer.  As a teenager, he worked at Buffett & Son, a grocery store owned by Warren Buffett's grandfather, Ernest P. Buffett. His grandfather, Thomas Charles Munger, was a state representative and later a U.S. district court judge appointed by Theodore Roosevelt.\nHe enrolled in the University of Michigan, where...",
+      "entity_url": "https://www.wikidata.org/wiki/Q918630"
+    },
+    "ambiguous": false
+  },
+  "portrait_asset": "selected-photo",
+  "portrait_source": {
+    "file": "portrait_source_ec22fc3b8274adaacd7beb540c6e005b8b4ed93c42114ad5376b2cc8ce860b8b.jpg",
+    "sha256": "ec22fc3b8274adaacd7beb540c6e005b8b4ed93c42114ad5376b2cc8ce860b8b",
+    "credit": "画像来源：维基共享资源 Charlie Munger (cropped).jpg（Nick，CC BY 2.0） https://commons.wikimedia.org/wiki/File:Charlie_Munger_(cropped).jpg https://creativecommons.org/licenses/by/2.0"
+  }
+}

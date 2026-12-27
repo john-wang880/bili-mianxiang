@@ -1,0 +1,102 @@
+{
+  "day": 43,
+  "day_in_video": false,
+  "topic": "查理·芒格",
+  "pool_topic": "查理·芒格",
+  "headline": "查理·芒格：差十万美元，险些错过喜诗糖果",
+  "title": "43.一日一面相：查理·芒格",
+  "desc": "查理·芒格，一九二四年至二零二三年。一日一面相第43期。芒格劝巴菲特别光图便宜，轮到买喜诗糖果，两人却险些为十万美元错过交易。对照巴菲特的股东信和芒格的回忆，理清卖方要价、成交价和净买价，也看看这对搭档究竟由谁拍板。\n本视频由AI辅助创作。\n参考资料\nhttps://en.wikipedia.org/wiki/Charlie_Munger\nhttps://www.berkshirehathaway.com/letters/2023ltr.pdf\n《麻衣相法》上册卷二·口形图·扫描第87页（上海文明书局印行本）\nhttps://www.berkshirehathaway.com/letters/1991.html\nhttps://www.yapss.com/blogs/collection-charlie-munger/charlie-munger-barely-smart-enough-to-buy-sees-candies-redlands-forum-2020-c-c-m-ep-188\n画像来源：维基共享资源 Charlie Munger (cropped).jpg（Nick，CC BY 2.0） https://commons.wikimedia.org/wiki/File:Charlie_Munger_(cropped).jpg https://creativecommons.org/licenses/by/2.0\n背景音乐《Sakuya》 · PeriTune（节选、混音） https://peritune.com/blog/2015/11/21/sakuya/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "tags": [
+    "面相",
+    "科普",
+    "人文",
+    "历史",
+    "人物",
+    "原创",
+    "查理·芒格",
+    "巴菲特",
+    "喜诗糖果",
+    "伯克希尔"
+  ],
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "ai_generated": true,
+  "narration_voice": "zh-CN-XiaoxiaoNeural",
+  "narration_structure": {
+    "text_share": {
+      "portrait": 0.21870047543581617,
+      "life": 0.6767036450079239,
+      "opinion": 0.1045958795562599
+    },
+    "audio_share": {
+      "portrait": 0.2167315983907147,
+      "life": 0.6788930023580468,
+      "opinion": 0.10437539925123847
+    },
+    "seconds": 147.933,
+    "on_target": true,
+    "episode_seconds": 153.533,
+    "story_start": 21.699
+  },
+  "caption_count": 50,
+  "book_excerpts": [
+    "ma1-87"
+  ],
+  "intro": {
+    "file": "intro.mp4",
+    "frames": 168,
+    "seconds": 5.6,
+    "body_frames": 4438,
+    "sha256": "7958b8aa582f82c90d1dcce0c93943cd6828f4c3b916f75b979f7f6ecf4679fb",
+    "video_sha256": "0d0160263c6fdbe29b8a89a9860ec7b262c5fabf13f13e800510df5a08d58b47",
+    "captions_sha256": "333c4b55506834bfe3dbaf5805657e899e8aee06f8197d68537584f6e7730a7c"
+  },
+  "audio_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [],
+    "caption_count": 50,
+    "seconds": 153.533333,
+    "lufs": -16.2,
+    "true_peak_dbtp": -3.2,
+    "lra_lu": 1.5,
+    "silence_start": 152.82,
+    "longest_silence": 0.72,
+    "silent": false,
+    "decoded_seconds": 153.553625,
+    "narration": {
+      "seconds": 147.933125,
+      "silence_start": 147.2,
+      "longest_silence": 0.72,
+      "silent": false,
+      "coverage": {
+        "checked": 50,
+        "missing": [],
+        "sparse": [],
+        "min_active_ratio": 0.575,
+        "min_screen": 3,
+        "threshold_dbfs": -39.3
+      },
+      "alignment": {
+        "checked": 50,
+        "failed": [],
+        "review": [],
+        "min_similarity": 0.935,
+        "max_offset_ms": 0.12
+      }
+    }
+  },
+  "screen_check": {
+    "ok": true,
+    "screens": 50,
+    "max_still_seconds": 100.43,
+    "frames_checked": 150,
+    "max_picture_error": 1.46,
+    "max_caption_error": 0.42,
+    "max_caption_tile_error": 3.34,
+    "warnings": [
+      "从 5.6 秒起主画面连续超过 20 秒，可补充图解",
+      "从 53.1 秒起主画面连续超过 20 秒，可补充图解"
+    ]
+  }
+}
