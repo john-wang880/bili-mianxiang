@@ -1,0 +1,127 @@
+{
+  "ai_generated": true,
+  "audio_check": {
+    "caption_count": 49,
+    "decoded_seconds": 145.5195,
+    "errors": [],
+    "longest_silence": 0.72,
+    "lra_lu": 1.4,
+    "lufs": -16.1,
+    "narration": {
+      "alignment": {
+        "checked": 49,
+        "failed": [],
+        "max_offset_ms": 0.12,
+        "min_similarity": 0.939,
+        "review": []
+      },
+      "coverage": {
+        "checked": 49,
+        "min_active_ratio": 0.553,
+        "min_screen": 31,
+        "missing": [],
+        "sparse": [],
+        "threshold_dbfs": -39.1
+      },
+      "longest_silence": 0.72,
+      "seconds": 145.512125,
+      "silence_start": 144.78,
+      "silent": false
+    },
+    "ok": true,
+    "seconds": 145.5,
+    "silence_start": 144.78,
+    "silent": false,
+    "true_peak_dbtp": -4.0,
+    "warnings": []
+  },
+  "bvid": "BV1uZ2DzbEN6",
+  "caption_count": 49,
+  "cover": "cover.jpg",
+  "day": 5,
+  "narration_voice": "zh-CN-XiaoxiaoNeural",
+  "photos": [
+    {
+      "author": "Brady-Handy 摄影收藏，美国国会图书馆",
+      "crop": [
+        0,
+        0,
+        2860,
+        3230
+      ],
+      "date": "1876",
+      "file": "pre.jpg",
+      "kind": "生前",
+      "license": "公有领域",
+      "place": "美国",
+      "sha256": "9d418473893907dbcda7a411d0790db20c56c70adb504b72a917153b74a563a5",
+      "source": "https://commons.wikimedia.org/wiki/File:Pedro_II_of_Brazil_-_Brady-Handy.jpg"
+    },
+    {
+      "author": "Atelier Nadar",
+      "crop": [
+        316,
+        244,
+        1196,
+        1195
+      ],
+      "date": "1891",
+      "file": "post.jpg",
+      "kind": "遗容",
+      "license": "公有领域",
+      "place": "巴黎",
+      "sha256": "80ca64e474cfabef1479b7b1af3b43413caf55d1b583d71598fa116796bb86c0",
+      "source": "https://commons.wikimedia.org/wiki/File:Atelier_Nadar_-_Pedro_II._(1825-1891),_K%C3%B6nig_von_Brasilien,_auf_seinem_Totenbett_in_Paris_(Zeno_Fotografie).jpg"
+    }
+  ],
+  "screen_check": {
+    "frames_checked": 147,
+    "ok": true,
+    "screens": 49
+  },
+  "series": "一日一遗体",
+  "sha256": "38f11fc8d85f1eac9439b5f995ea8df40dfb399c063e4c52b4491b15fd213f07",
+  "sources": [
+    {
+      "title": "巴西国家图书馆｜摄影史料",
+      "url": "https://brasilianafotografica.bn.gov.br/?p=3098"
+    },
+    {
+      "title": "圣保罗州议会｜流亡与葬礼",
+      "url": "https://www.al.sp.gov.br/noticia/impressao/?id=346367&ver_imp=true"
+    },
+    {
+      "title": "巴西众议院｜第4120号法令",
+      "url": "https://www2.camara.leg.br/legin/fed/decret/1920-1929/decreto-4120-3-setembro-1920-570413-publicacaooriginal-93560-pl.html"
+    },
+    {
+      "title": "彼得罗波利斯教区｜帝国陵寝",
+      "url": "https://diocesepetropolis.com.br/catedral-de-petropolis-celebra-100-anos-com-programacao-especial-e-homenagem-a-dom-pedro-ii/"
+    },
+    {
+      "title": "佩德罗二世传记｜生平",
+      "url": "https://en.wikipedia.org/wiki/Pedro_II_of_Brazil"
+    },
+    {
+      "title": "流亡、入殓和葬礼｜资料汇编",
+      "url": "https://en.wikipedia.org/wiki/Exile_and_death_of_Pedro_II_of_Brazil"
+    },
+    {
+      "title": "彼得罗波利斯主教座堂｜沿革",
+      "url": "https://en.wikipedia.org/wiki/Cathedral_of_Petr%C3%B3polis"
+    }
+  ],
+  "status": "uploaded",
+  "tags": [
+    "巴西历史",
+    "佩德罗二世",
+    "摄影史",
+    "人物传记",
+    "人文历史",
+    "历史影像",
+    "历史人物"
+  ],
+  "title": "5.一日一遗体：佩德罗二世｜一包故土，跨越大西洋的归途",
+  "topic": "佩德罗二世",
+  "video": "video.mp4"
+}
