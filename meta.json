@@ -1,0 +1,145 @@
+{
+  "ai_generated": true,
+  "audio_check": {
+    "caption_count": 52,
+    "decoded_seconds": 165.929875,
+    "errors": [],
+    "longest_silence": 0.74,
+    "lra_lu": 1.5,
+    "lufs": -16.1,
+    "narration": {
+      "alignment": {
+        "checked": 52,
+        "failed": [],
+        "max_offset_ms": 0.12,
+        "min_similarity": 0.937,
+        "review": []
+      },
+      "coverage": {
+        "checked": 52,
+        "min_active_ratio": 0.593,
+        "min_screen": 40,
+        "missing": [],
+        "sparse": [],
+        "threshold_dbfs": -39.2
+      },
+      "longest_silence": 0.72,
+      "seconds": 165.915875,
+      "silence_start": 165.18,
+      "silent": false
+    },
+    "ok": true,
+    "seconds": 165.9,
+    "silence_start": 165.18,
+    "silent": false,
+    "true_peak_dbtp": -3.9,
+    "warnings": []
+  },
+  "bvid": "BV1UL2UzJEmA",
+  "caption_count": 52,
+  "cover": "cover.jpg",
+  "day": 1,
+  "narration_voice": "zh-CN-XiaoxiaoNeural",
+  "photos": [
+    {
+      "author": "沙飞",
+      "crop": [
+        0,
+        0,
+        673,
+        850
+      ],
+      "date": "1936.10.08",
+      "file": "pre.jpg",
+      "kind": "生前",
+      "license": "公有领域",
+      "place": "上海 · 八仙桥",
+      "sha256": "511aa41967276896e78540f893261a3fc8bc7c592a7b8ad7d0e8eba1bccb2494",
+      "source": "https://commons.wikimedia.org/wiki/File:Lu_Xun_1936.jpg"
+    },
+    {
+      "author": "沙飞",
+      "crop": [
+        190,
+        0,
+        474,
+        359
+      ],
+      "date": "1936.10.19",
+      "file": "post.jpg",
+      "kind": "遗容",
+      "license": "公有领域",
+      "place": "上海 · 大陆新村",
+      "sha256": "797cb9a2af9797a99560b49c570a3c0780b3c6887f7ec313a5b6b9904dc1b17a",
+      "source": "https://commons.wikimedia.org/wiki/File:Lu_Xun%27s_remains.jpg"
+    }
+  ],
+  "screen_check": {
+    "frames_checked": 156,
+    "ok": true,
+    "screens": 52
+  },
+  "series": "一日一遗体",
+  "sha256": "13307a73a0690a254fb4c4dd88f59aeca25c6bebff29af4cf70c93d0cf2109c3",
+  "sources": [
+    {
+      "title": "鲁迅生平年表｜中国作家网",
+      "url": "https://www.chinawriter.com.cn/n1/2021/0904/c440984-32217462.html"
+    },
+    {
+      "title": "《呐喊》自序｜鲁迅",
+      "url": "https://zh.wikisource.org/zh-hans/%E5%90%B6%E5%96%8A"
+    },
+    {
+      "title": "《狂人日记》发表与笔名｜中国作家网",
+      "url": "https://www.chinawriter.com.cn/n1/2021/0907/c440988-32220165.html"
+    },
+    {
+      "title": "《阿Q正传》连载｜中国作家网",
+      "url": "https://www.chinawriter.com.cn/n1/2021/0121/c404063-32007398.html"
+    },
+    {
+      "title": "木刻讲习会｜上海市虹口区政府",
+      "url": "https://www.shhk.gov.cn/zjhk/001003/001003002/20140902/2008bff6-eb22-4afe-a622-42e7e03fb0a3.html"
+    },
+    {
+      "title": "木刻展与最后一组留影｜文汇报",
+      "url": "https://wenhui.whb.cn/third/baidu/202112/03/437278.html"
+    },
+    {
+      "title": "拍摄经过｜中国作家网",
+      "url": "https://www.chinawriter.com.cn/n1/2019/1212/c404063-31502649.html"
+    },
+    {
+      "title": "木刻讲习会｜人民日报社《人民周刊》",
+      "url": "https://paper.people.com.cn/rmzk/html/2019-12/31/content_1966233.htm"
+    },
+    {
+      "title": "鲁迅先生丧仪一幕｜上海市民政局",
+      "url": "https://mzj.sh.gov.cn/lnb-wsws/20221027/43b6ad55da214f6e95a41787ee55cd40.html"
+    },
+    {
+      "title": "初葬与迁葬见证人回忆｜上海党史网",
+      "url": "https://www.ccphistory.org.cn/shds/shhm/content/0fc31414-9d5c-4a06-ba7c-7b9841bd2136.html"
+    },
+    {
+      "title": "鲁迅墓｜上海市文旅推广网",
+      "url": "https://www.meet-in-shanghai.net/cn/national-key-cultural-relics-protection-unit/tomb-of-lu-xun-002323/"
+    },
+    {
+      "title": "鲁迅墓前纪念活动｜上海市政府",
+      "url": "https://www.shanghai.gov.cn/nw15343/20261020/b743387c084e4025a4dc3dcc5b16ac18.html"
+    }
+  ],
+  "status": "uploaded",
+  "tags": [
+    "鲁迅",
+    "人物传记",
+    "人文历史",
+    "历史影像",
+    "历史人物"
+  ],
+  "title": "1.一日一遗体：鲁迅｜从绍兴到上海，鲁迅的生平与身后事",
+  "topic": "鲁迅",
+  "video": "video.mp4"
+}

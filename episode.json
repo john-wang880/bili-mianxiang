@@ -1,0 +1,246 @@
+{
+  "day": 1,
+  "series": "一日一遗体",
+  "name": "鲁迅",
+  "years": "1881 — 1936",
+  "subtitle": "从绍兴到上海，鲁迅的生平与身后事",
+  "photos": [
+    {
+      "kind": "生前",
+      "file": "pre.jpg",
+      "date": "1936.10.08",
+      "place": "上海 · 八仙桥",
+      "author": "沙飞",
+      "source": "https://commons.wikimedia.org/wiki/File:Lu_Xun_1936.jpg",
+      "license": "公有领域",
+      "sha256": "511aa41967276896e78540f893261a3fc8bc7c592a7b8ad7d0e8eba1bccb2494",
+      "crop": [
+        0,
+        0,
+        673,
+        850
+      ]
+    },
+    {
+      "kind": "遗容",
+      "file": "post.jpg",
+      "date": "1936.10.19",
+      "place": "上海 · 大陆新村",
+      "author": "沙飞",
+      "source": "https://commons.wikimedia.org/wiki/File:Lu_Xun%27s_remains.jpg",
+      "license": "公有领域",
+      "sha256": "797cb9a2af9797a99560b49c570a3c0780b3c6887f7ec313a5b6b9904dc1b17a",
+      "crop": [
+        190,
+        0,
+        474,
+        359
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "鲁迅生平年表｜中国作家网",
+      "url": "https://www.chinawriter.com.cn/n1/2021/0904/c440984-32217462.html"
+    },
+    {
+      "title": "《呐喊》自序｜鲁迅",
+      "url": "https://zh.wikisource.org/zh-hans/%E5%90%B6%E5%96%8A"
+    },
+    {
+      "title": "《狂人日记》发表与笔名｜中国作家网",
+      "url": "https://www.chinawriter.com.cn/n1/2021/0907/c440988-32220165.html"
+    },
+    {
+      "title": "《阿Q正传》连载｜中国作家网",
+      "url": "https://www.chinawriter.com.cn/n1/2021/0121/c404063-32007398.html"
+    },
+    {
+      "title": "木刻讲习会｜上海市虹口区政府",
+      "url": "https://www.shhk.gov.cn/zjhk/001003/001003002/20140902/2008bff6-eb22-4afe-a622-42e7e03fb0a3.html"
+    },
+    {
+      "title": "木刻展与最后一组留影｜文汇报",
+      "url": "https://wenhui.whb.cn/third/baidu/202112/03/437278.html"
+    },
+    {
+      "title": "拍摄经过｜中国作家网",
+      "url": "https://www.chinawriter.com.cn/n1/2019/1212/c404063-31502649.html"
+    },
+    {
+      "title": "木刻讲习会｜人民日报社《人民周刊》",
+      "url": "https://paper.people.com.cn/rmzk/html/2019-12/31/content_1966233.htm"
+    },
+    {
+      "title": "鲁迅先生丧仪一幕｜上海市民政局",
+      "url": "https://mzj.sh.gov.cn/lnb-wsws/20221027/43b6ad55da214f6e95a41787ee55cd40.html"
+    },
+    {
+      "title": "初葬与迁葬见证人回忆｜上海党史网",
+      "url": "https://www.ccphistory.org.cn/shds/shhm/content/0fc31414-9d5c-4a06-ba7c-7b9841bd2136.html"
+    },
+    {
+      "title": "鲁迅墓｜上海市文旅推广网",
+      "url": "https://www.meet-in-shanghai.net/cn/national-key-cultural-relics-protection-unit/tomb-of-lu-xun-002323/"
+    },
+    {
+      "title": "鲁迅墓前纪念活动｜上海市政府",
+      "url": "https://www.shanghai.gov.cn/nw15343/20261020/b743387c084e4025a4dc3dcc5b16ac18.html"
+    }
+  ],
+  "chapters": [
+    {
+      "stage": "life",
+      "heading": "从绍兴到仙台",
+      "stamp": "1881—1906",
+      "detail": "从学医到从事文学创作",
+      "refs": [
+        "https://www.chinawriter.com.cn/n1/2021/0904/c440984-32217462.html",
+        "https://zh.wikisource.org/zh-hans/%E5%90%B6%E5%96%8A"
+      ],
+      "lines": [
+        "鲁迅是浙江绍兴人，初名周樟寿，后来改名周树人。",
+        "他去日本仙台学医，原想救治像父亲一样的病人。",
+        "可有一天，课堂上放了一张幻灯片。",
+        "一个中国人即将被处死，旁边围着一群看热闹的中国人。",
+        "鲁迅在《呐喊》的自序里回忆，他觉得更要紧的是改变人的精神。",
+        "一九零六年，他离开医学校，转向了文学。"
+      ]
+    },
+    {
+      "stage": "life",
+      "heading": "鲁迅这个笔名",
+      "stamp": "1918—1922",
+      "detail": "《狂人日记》与《阿Q正传》",
+      "refs": [
+        "https://www.chinawriter.com.cn/n1/2021/0907/c440988-32220165.html",
+        "https://www.chinawriter.com.cn/n1/2021/0121/c404063-32007398.html"
+      ],
+      "lines": [
+        "一九一八年五月，《新青年》刊出了他的小说《狂人日记》。",
+        "鲁迅这个笔名，就是从这篇小说开始用的。",
+        "三年后，《阿Q正传》在《晨报副刊》上连载。"
+      ]
+    },
+    {
+      "stage": "life",
+      "heading": "讲习会和木刻展",
+      "stamp": "1931—1936",
+      "detail": "八仙桥的最后一组留影",
+      "refs": [
+        "https://www.shhk.gov.cn/zjhk/001003/001003002/20140902/2008bff6-eb22-4afe-a622-42e7e03fb0a3.html",
+        "https://wenhui.whb.cn/third/baidu/202112/03/437278.html",
+        "https://www.chinawriter.com.cn/n1/2019/1212/c404063-31502649.html",
+        "https://paper.people.com.cn/rmzk/html/2019-12/31/content_1966233.htm"
+      ],
+      "lines": [
+        "鲁迅还给学木刻的年轻人当过翻译。",
+        "一九三一年，他在上海办了六天木刻讲习会。",
+        "内山嘉吉讲课，鲁迅翻译，学员一共十三人。",
+        "一九三六年十月八日，鲁迅抱病到上海八仙桥看木刻展。",
+        "他跟青年木刻家聊了将近三个小时。",
+        "左边这张照片，就是沙飞那天拍的。"
+      ]
+    },
+    {
+      "stage": "remains",
+      "heading": "从寓所到殡仪馆",
+      "stamp": "1936.10.19",
+      "detail": "沙飞在大陆新村拍下遗容",
+      "refs": [
+        "https://mzj.sh.gov.cn/lnb-wsws/20221027/43b6ad55da214f6e95a41787ee55cd40.html",
+        "https://www.chinawriter.com.cn/n1/2019/1212/c404063-31502649.html"
+      ],
+      "lines": [
+        "十一天后，十月十九日清晨五点二十五分，鲁迅在上海大陆新村的家中病逝。",
+        "摄影师沙飞接到画家司徒乔的通知，赶到鲁迅家里，拍下了右边这张遗容照。",
+        "当天下午三点，万国殡仪馆派车接走了鲁迅的遗体。",
+        "遗体先安放在二楼，第二天移到大厅，供人吊唁。"
+      ]
+    },
+    {
+      "stage": "remains",
+      "heading": "入殓与初葬",
+      "stamp": "1936.10.21—22",
+      "detail": "上海万国公墓",
+      "refs": [
+        "https://mzj.sh.gov.cn/lnb-wsws/20221027/43b6ad55da214f6e95a41787ee55cd40.html",
+        "https://www.ccphistory.org.cn/shds/shhm/content/0fc31414-9d5c-4a06-ba7c-7b9841bd2136.html"
+      ],
+      "lines": [
+        "十月二十一日下午，殡仪馆的工作人员为鲁迅换好衣服。",
+        "许广平和儿子周海婴扶着鲁迅的头，弟弟周建人带着女儿扶住鲁迅的脚。",
+        "一家人把遗体安放进一口深红色的楠木棺里。",
+        "第二天，灵柩送到上海万国公墓。",
+        "下葬前，棺上盖了一幅白底黑字的挽幛，上面写着民族魂三个字。",
+        "墓碑上，鲁迅先生之墓六个字，是七岁的周海婴写的。"
+      ]
+    },
+    {
+      "stage": "remains",
+      "heading": "二十年后迁葬",
+      "stamp": "1956.10.14",
+      "detail": "从万国公墓迁往虹口公园",
+      "refs": [
+        "https://www.ccphistory.org.cn/shds/shhm/content/0fc31414-9d5c-4a06-ba7c-7b9841bd2136.html",
+        "https://www.meet-in-shanghai.net/cn/national-key-cultural-relics-protection-unit/tomb-of-lu-xun-002323/"
+      ],
+      "lines": [
+        "二十年后，鲁迅迁葬。",
+        "负责转播的播音员陈醇回忆，他亲眼看见工人吊起了鲁迅的棺木。",
+        "棺木还很完整，挽幛已经朽了，民族魂三个字却依稀印在棺木上。",
+        "一九五六年十月十四日，鲁迅的灵柩从万国公墓迁到了虹口公园。"
+      ]
+    },
+    {
+      "stage": "present",
+      "heading": "今天的鲁迅墓",
+      "stamp": "至今",
+      "detail": "上海市虹口区鲁迅公园",
+      "refs": [
+        "https://www.meet-in-shanghai.net/cn/national-key-cultural-relics-protection-unit/tomb-of-lu-xun-002323/",
+        "https://www.shanghai.gov.cn/nw15343/20261020/b743387c084e4025a4dc3dcc5b16ac18.html"
+      ],
+      "lines": [
+        "这里就是今天上海虹口区的鲁迅公园。",
+        "新墓碑上，还是鲁迅先生之墓这六个字，题字的人换成了毛泽东。",
+        "鲁迅的灵柩至今仍安放在墓碑下方的墓穴里，上面盖着六块花岗石板。"
+      ]
+    }
+  ],
+  "intro_sha256": "d0b6a8ae9a7747f9c213f6d9b9a855a61b67bf9b8b755a6a33c7fceab969e2a2",
+  "subtitles": {},
+  "cuts": {
+    "鲁迅的灵柩至今仍安放在墓碑下方的墓穴里，上面盖着六块花岗石板。": [
+      "鲁迅的灵柩至今仍安放在墓碑下方的墓穴里，",
+      "上面盖着六块花岗石板。"
+    ],
+    "一九一八年五月，《新青年》刊出了他的小说《狂人日记》。": [
+      "一九一八年五月，",
+      "《新青年》刊出了他的小说《狂人日记》。"
+    ],
+    "三年后，《阿Q正传》在《晨报副刊》上连载。": [
+      "三年后，《阿Q正传》在《晨报副刊》上连载。"
+    ],
+    "一家人把遗体安放进一口深红色的楠木棺里。": [
+      "一家人把遗体安放进一口深红色的楠木棺里。"
+    ]
+  },
+  "plain_subtitles": {
+    "一九零六年，他离开医学校，转向了文学。": "1906年，他离开医学校，转向了文学",
+    "一九一八年五月，": "1918年5月",
+    "鲁迅这个笔名，就是从这篇小说开始用的。": "“鲁迅”这个笔名，就是从这篇小说开始用的",
+    "一九三一年，他在上海办了六天木刻讲习会。": "1931年，他在上海办了六天木刻讲习会",
+    "内山嘉吉讲课，鲁迅翻译，学员一共十三人。": "内山嘉吉讲课，鲁迅翻译，学员一共13人",
+    "一九三六年十月八日，": "1936年10月8日",
+    "十一天后，十月十九日清晨五点二十五分，": "11天后，10月19日清晨5点25分",
+    "当天下午三点，": "当天下午3点",
+    "十月二十一日下午，": "10月21日下午",
+    "第二天，灵柩送到上海万国公墓。": "第二天（10月22日），灵柩送到上海万国公墓",
+    "上面写着民族魂三个字。": "上面写着“民族魂”三个字",
+    "墓碑上，鲁迅先生之墓六个字，": "墓碑上，“鲁迅先生之墓”六个字",
+    "民族魂三个字却依稀印在棺木上。": "“民族魂”三个字却依稀印在棺木上",
+    "一九五六年十月十四日，": "1956年10月14日",
+    "新墓碑上，还是鲁迅先生之墓这六个字，": "新墓碑上，还是“鲁迅先生之墓”这六个字"
+  }
+}
