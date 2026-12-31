@@ -1,0 +1,136 @@
+{
+  "ai_generated": true,
+  "audio_check": {
+    "caption_count": 48,
+    "decoded_seconds": 137.322875,
+    "errors": [],
+    "longest_silence": 0.76,
+    "lra_lu": 1.5,
+    "lufs": -16.1,
+    "narration": {
+      "alignment": {
+        "checked": 48,
+        "failed": [],
+        "max_offset_ms": 0.12,
+        "min_similarity": 0.938,
+        "review": []
+      },
+      "coverage": {
+        "checked": 48,
+        "min_active_ratio": 0.542,
+        "min_screen": 41,
+        "missing": [],
+        "sparse": [],
+        "threshold_dbfs": -39.1
+      },
+      "longest_silence": 0.74,
+      "seconds": 137.30125,
+      "silence_start": 136.56,
+      "silent": false
+    },
+    "ok": true,
+    "seconds": 137.3,
+    "silence_start": 136.56,
+    "silent": false,
+    "true_peak_dbtp": -2.6,
+    "warnings": []
+  },
+  "bvid": "BV18f2DzZEPM",
+  "caption_count": 48,
+  "cover": "cover.jpg",
+  "day": 3,
+  "narration_voice": "zh-CN-XiaoxiaoNeural",
+  "photos": [
+    {
+      "author": "Sergei Prokudin-Gorskii",
+      "crop": [
+        265,
+        48,
+        1325,
+        1240
+      ],
+      "date": "1908",
+      "file": "pre.jpg",
+      "kind": "生前",
+      "license": "公有领域",
+      "place": "亚斯纳亚·波利亚纳庄园",
+      "sha256": "de01b898727264608d9cbfdbab48293e2f85ae74e7233185de9311a3dceeab8c",
+      "source": "https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_1908_Portrait_(3x4_cropped).jpg"
+    },
+    {
+      "author": "摄影者不详，1910 年刊于《A Ilustração Brazileira》",
+      "crop": [
+        224,
+        8,
+        532,
+        330
+      ],
+      "date": "1910.11.20",
+      "file": "post.jpg",
+      "kind": "遗容",
+      "license": "公有领域",
+      "place": "阿斯塔波沃",
+      "sha256": "4373f06141448ae4ec947806f40628bf1f85159d2376fdccc146e178ddddf797",
+      "source": "https://commons.wikimedia.org/wiki/File:Liev_Tolst%C3%B3i_post-mortem.jpg"
+    }
+  ],
+  "screen_check": {
+    "frames_checked": 144,
+    "ok": true,
+    "screens": 48
+  },
+  "series": "一日一遗体",
+  "sha256": "82879013000230af7a0f1f123dfa0e325b040aeaaadc3c02f10867c802507869",
+  "sources": [
+    {
+      "title": "庄园博物馆｜绿棒的故事",
+      "url": "https://ypmuseum.ru/event/298"
+    },
+    {
+      "title": "庄园博物馆｜托尔斯泰墓",
+      "url": "https://www.ypmuseum.ru/object/mogila-ln-tolstogo"
+    },
+    {
+      "title": "庄园博物馆｜庄园年表",
+      "url": "https://ypmuseum.ru/about?lang=ru"
+    },
+    {
+      "title": "托尔斯泰博物馆｜站长的家",
+      "url": "https://tolstoymuseum.ru/news/2022/10/03/68637/"
+    },
+    {
+      "title": "俄国档案馆｜葬礼影像",
+      "url": "https://rutube.ru/video/64a59178fa406a6c54f2c718169e53cc/"
+    },
+    {
+      "title": "庄园博物馆｜运灵列车",
+      "url": "https://ypmuseum.ru/event/706?lang=ru"
+    },
+    {
+      "title": "戈登韦泽｜送葬日记",
+      "url": "https://slovotolstogo.ru/calendar/detail/goldenweiser-diaries_1910-11-06_1910-11-06"
+    },
+    {
+      "title": "俄罗斯总统图书馆｜生平",
+      "url": "https://www.prlib.ru/history/1909746"
+    },
+    {
+      "title": "托尔斯泰博物馆｜葬礼",
+      "url": "https://tolstoymuseum.ru/news/2023/11/22/70795/"
+    }
+  ],
+  "status": "uploaded",
+  "tags": [
+    "托尔斯泰",
+    "俄国文学",
+    "战争与和平",
+    "列夫·托尔斯泰",
+    "人物传记",
+    "人文历史",
+    "历史影像",
+    "历史人物"
+  ],
+  "title": "3.一日一遗体：列夫·托尔斯泰｜他选的墓地，藏在哥哥讲的故事里",
+  "topic": "列夫·托尔斯泰",
+  "video": "video.mp4"
+}
