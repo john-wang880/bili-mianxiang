@@ -1,0 +1,131 @@
+{
+  "ai_generated": true,
+  "audio_check": {
+    "caption_count": 48,
+    "decoded_seconds": 137.346125,
+    "errors": [],
+    "longest_silence": 0.74,
+    "lra_lu": 1.5,
+    "lufs": -16.1,
+    "narration": {
+      "alignment": {
+        "checked": 48,
+        "failed": [],
+        "max_offset_ms": 0.12,
+        "min_similarity": 0.936,
+        "review": []
+      },
+      "coverage": {
+        "checked": 48,
+        "min_active_ratio": 0.54,
+        "min_screen": 16,
+        "missing": [],
+        "sparse": [],
+        "threshold_dbfs": -39.1
+      },
+      "longest_silence": 0.72,
+      "seconds": 137.324,
+      "silence_start": 136.6,
+      "silent": false
+    },
+    "ok": true,
+    "seconds": 137.333333,
+    "silence_start": 136.6,
+    "silent": false,
+    "true_peak_dbtp": -3.3,
+    "warnings": []
+  },
+  "bvid": "BV1bZ2DzbEEw",
+  "caption_count": 48,
+  "cover": "cover.jpg",
+  "day": 4,
+  "narration_voice": "zh-CN-XiaoxiaoNeural",
+  "photos": [
+    {
+      "author": "Alexander Bassano",
+      "crop": [
+        0,
+        55,
+        2729,
+        3125
+      ],
+      "date": "1882",
+      "file": "pre.jpg",
+      "kind": "生前",
+      "license": "公有领域",
+      "place": "英国",
+      "sha256": "af191dd42b76328e7668ace6dce9110e6e7af234d63bd0553768343c434e144c",
+      "source": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_by_Bassano.jpg"
+    },
+    {
+      "author": "英国皇家收藏，可能为 Hubert von Herkomer 所摄",
+      "crop": [
+        946,
+        645,
+        1900,
+        1630
+      ],
+      "date": "1901.01",
+      "file": "post.jpg",
+      "kind": "遗容",
+      "license": "公有领域",
+      "place": "怀特岛奥斯本庄园",
+      "sha256": "af9363dbf95dcd2937d13155482c4edd5c8f29e88651274a93c5bcfe7f773973",
+      "source": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_on_her_deathbed,_1901.jpg"
+    }
+  ],
+  "screen_check": {
+    "frames_checked": 144,
+    "ok": true,
+    "screens": 48
+  },
+  "series": "一日一遗体",
+  "sha256": "63c8f267d63992f548f8a9cb390fe3041b3475281b11fb7ccd33054fa3991d87",
+  "sources": [
+    {
+      "title": "英国王室｜两人年表",
+      "url": "https://www.royal.uk/timeline-queen-victoria-and-prince-albert"
+    },
+    {
+      "title": "英格兰遗产委员会｜奥斯本",
+      "url": "https://www.english-heritage.org.uk/learn/conservation/gardens-and-landscapes/conservation_osborne/"
+    },
+    {
+      "title": "英国王室｜浮若阁摩尔",
+      "url": "https://www.royal.uk/houses-frogmore?page=1"
+    },
+    {
+      "title": "英格兰遗产委员会｜庄园教学资料",
+      "url": "https://www.english-heritage.org.uk/siteassets/home/visit/places-to-visit/osborne/school-visits/ks2-3-teachers-resource-pack-osborne.pdf#page=7"
+    },
+    {
+      "title": "牛津国家人物传记辞典｜维多利亚",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/582946642"
+    },
+    {
+      "title": "温莎圣乔治礼拜堂｜档案",
+      "url": "https://www.stgeorges-windsor.org/wp-content/uploads/2019/03/FR-Vol-6_1988-1989.pdf#page=13"
+    },
+    {
+      "title": "英国王室｜女王生平",
+      "url": "https://www.royal.uk/encyclopedia/victoria-r-1837-1901"
+    },
+    {
+      "title": "英国女王国葬路线｜资料汇编",
+      "url": "https://en.wikipedia.org/wiki/Death_and_state_funeral_of_Queen_Victoria"
+    }
+  ],
+  "status": "uploaded",
+  "tags": [
+    "维多利亚女王",
+    "英国历史",
+    "温莎",
+    "人物传记",
+    "人文历史",
+    "历史影像",
+    "历史人物"
+  ],
+  "title": "4.一日一遗体：维多利亚女王｜她亲自选定的合葬之地",
+  "topic": "维多利亚女王",
+  "video": "video.mp4"
+}
