@@ -1,0 +1,294 @@
+{
+  "day": 2,
+  "series": "一日一遗体",
+  "name": "雨果",
+  "years": "1802 — 1885",
+  "photos": [
+    {
+      "kind": "生前",
+      "file": "pre.jpg",
+      "date": "1876",
+      "place": "巴黎",
+      "author": "Étienne Carjat",
+      "source": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg",
+      "license": "公有领域",
+      "sha256": "55646180d4282906594ecb5a0bb5c726070a41f8976afd66bb10b77d06f67675",
+      "crop": [
+        390,
+        115,
+        1720,
+        1590
+      ]
+    },
+    {
+      "kind": "遗容",
+      "file": "post.png",
+      "date": "1885",
+      "place": "巴黎",
+      "author": "Nadar",
+      "source": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_deathbed_portrait_by_Nadar,_1885.png",
+      "license": "公有领域",
+      "sha256": "b9b3c528088e001ff68719e473521c51a2baf6040fc4e43957741130fe6db4d3",
+      "crop": [
+        307,
+        220,
+        1294,
+        1210
+      ]
+    }
+  ],
+  "cover_y": 0.24,
+  "subtitle": "穷人的灵车，巴黎的国葬",
+  "blurb": "雨果给自己的葬礼留了一个要求。一辆最朴素的灵车，要穿过为他送行的巴黎。今天，雨果之家还保存着孙女珍藏的一颗星。",
+  "tags": [
+    "雨果",
+    "法国文学",
+    "悲惨世界"
+  ],
+  "chapters": [
+    {
+      "stage": "life",
+      "heading": "一本书和一张餐桌",
+      "refs": [
+        "https://www.maisonsvictorhugo.paris.fr/paris/musee/pour-mieux-connaitre-victor-hugo/des-questions-sur-la-vie-de-victor-hugo",
+        "https://www.senat.fr/connaitre-le-senat/lhistoire-du-senat/dossiers-dhistoire/bicentenaire-de-la-naissance-de-victor-hugo-1802-2002.html"
+      ],
+      "lines": [
+        "雨果出生在法国东部的贝桑松。",
+        "二十九岁那年，他出版了小说《巴黎圣母院》。",
+        "又过了二十年，路易·拿破仑发动政变。",
+        "雨果参加抵抗，失败后离开了法国。",
+        "他在海峡中的根西岛住了许多年。",
+        "一八五六年，靠着诗集《静观集》的收入，他在岛上买下了一栋房子。",
+        "流亡期间，他写完了一部早在巴黎就动笔的小说。",
+        "一八六二年，这部小说出版了。书名叫《悲惨世界》。",
+        "也是在这一年，雨果在家里摆开了餐桌。",
+        "请来吃饭的，是岛上穷人家的孩子。"
+      ],
+      "stamp": "",
+      "detail": ""
+    },
+    {
+      "stage": "life",
+      "heading": "留给巴黎的几句话",
+      "refs": [
+        "https://www.maisonsvictorhugo.paris.fr/paris/musee/pour-mieux-connaitre-victor-hugo/des-questions-sur-la-vie-de-victor-hugo",
+        "https://www.senat.fr/cra/s20181212/s20181212_2.html",
+        "https://www.senat.fr/connaitre-le-senat/lhistoire-du-senat/dossiers-dhistoire/bicentenaire-de-la-naissance-de-victor-hugo-1802-2002.html"
+      ],
+      "lines": [
+        "一八七零年，雨果回到巴黎。",
+        "晚年，他写下了几行很短的遗嘱。",
+        "其中有两件事，都跟穷人有关。",
+        "他要把五万法郎留给穷人。",
+        "等自己去世了，送他去墓地的，也得是穷人用的那种灵车。"
+      ],
+      "stamp": "",
+      "detail": ""
+    },
+    {
+      "stage": "remains",
+      "heading": "从家中到凯旋门",
+      "refs": [
+        "https://en.chateauversailles.fr/sites/default/files/presse/documents/ressource-pedagogique_dossier-le_roi_est_mort.pdf#page=7",
+        "https://www.paris-arc-de-triomphe.fr/decouvrir/victor-hugo-et-l-arc-de-triomphe",
+        "https://www.maisonsvictorhugo.paris.fr/paris/collections/hugobjets-et-objets-de-memoire/etoile-du-cercueil-de-victor-hugo",
+        "https://www.senat.fr/connaitre-le-senat/lhistoire-du-senat/dossiers-dhistoire/bicentenaire-de-la-naissance-de-victor-hugo-1802-2002.html"
+      ],
+      "lines": [
+        "一八八五年五月二十二日，雨果在巴黎家中去世，享年八十三岁。",
+        "右边这张遗容照，出自摄影师纳达尔之手。",
+        "遗体经过防腐处理，在家中停放了一个多星期。",
+        "五月三十一日清晨，灵柩从家中启程，送往凯旋门。",
+        "这天，一颗装饰用的星星，从雨果的棺木上掉了下来。",
+        "雨果的孙女把它收进信封，还在上面写明了它的来历。",
+        "今天，这颗星收藏在巴黎雨果之家。"
+      ],
+      "stamp": "",
+      "detail": ""
+    },
+    {
+      "stage": "remains",
+      "heading": "穷人的灵车",
+      "refs": [
+        "https://www.senat.fr/cra/s20181212/s20181212_2.html",
+        "https://www.paris-pantheon.fr/var/cmn_inter/storage/original/application/a8dc078f6bce60fa9867ae49ef72562b.pdf#page=17",
+        "https://www.paris-arc-de-triomphe.fr/decouvrir/victor-hugo-et-l-arc-de-triomphe"
+      ],
+      "lines": [
+        "那一夜，凯旋门披上了黑纱。",
+        "灵柩停在拱门下，人们在这里为雨果守了一整夜。",
+        "六月一日，法国为他举行国葬。",
+        "凯旋门下，接走雨果的，果然是一辆穷人用的灵车。",
+        "车队沿着香榭丽舍大街前行，把灵柩送到了巴黎先贤祠。"
+      ],
+      "stamp": "",
+      "detail": ""
+    },
+    {
+      "stage": "present",
+      "heading": "先贤祠里的三位作家",
+      "refs": [
+        "https://www.paris-pantheon.fr/var/cmn_inter/storage/original/application/a8dc078f6bce60fa9867ae49ef72562b.pdf#page=17",
+        "https://www.leparisien.fr/politique/pantheon-decouvrez-les-secrets-de-la-crypte-ou-sont-enterres-les-grands-noms-de-la-republique-08-10-2025-O7R27HYJXJH6RD7JVCYBQ46WU4.php"
+      ],
+      "lines": [
+        "今天，雨果长眠在先贤祠的地下墓室。",
+        "后来，这间墓室里，又先后安葬了两位小说家。",
+        "一位是写《萌芽》的左拉，另一位是写《三个火枪手》的大仲马。"
+      ],
+      "stamp": "",
+      "detail": ""
+    }
+  ],
+  "cuts": {
+    "雨果出生在法国东部的贝桑松。": [
+      "雨果出生在法国东部的贝桑松。"
+    ],
+    "二十九岁那年，他出版了小说《巴黎圣母院》。": [
+      "二十九岁那年，",
+      "他出版了小说《巴黎圣母院》。"
+    ],
+    "又过了二十年，路易·拿破仑发动政变。": [
+      "又过了二十年，",
+      "路易·拿破仑发动政变。"
+    ],
+    "雨果参加抵抗，失败后离开了法国。": [
+      "雨果参加抵抗，失败后离开了法国。"
+    ],
+    "他在海峡中的根西岛住了许多年。": [
+      "他在海峡中的根西岛住了许多年。"
+    ],
+    "一八五六年，靠着诗集《静观集》的收入，他在岛上买下了一栋房子。": [
+      "一八五六年，靠着诗集《静观集》的收入，",
+      "他在岛上买下了一栋房子。"
+    ],
+    "流亡期间，他写完了一部早在巴黎就动笔的小说。": [
+      "流亡期间，",
+      "他写完了一部早在巴黎就动笔的小说。"
+    ],
+    "一八六二年，这部小说出版了。书名叫《悲惨世界》。": [
+      "一八六二年，这部小说出版了。",
+      "书名叫《悲惨世界》。"
+    ],
+    "也是在这一年，雨果在家里摆开了餐桌。": [
+      "也是在这一年，",
+      "雨果在家里摆开了餐桌。"
+    ],
+    "请来吃饭的，是岛上穷人家的孩子。": [
+      "请来吃饭的，是岛上穷人家的孩子。"
+    ],
+    "一八七零年，雨果回到巴黎。": [
+      "一八七零年，雨果回到巴黎。"
+    ],
+    "晚年，他写下了几行很短的遗嘱。": [
+      "晚年，他写下了几行很短的遗嘱。"
+    ],
+    "其中有两件事，都跟穷人有关。": [
+      "其中有两件事，都跟穷人有关。"
+    ],
+    "他要把五万法郎留给穷人。": [
+      "他要把五万法郎留给穷人。"
+    ],
+    "等自己去世了，送他去墓地的，也得是穷人用的那种灵车。": [
+      "等自己去世了，送他去墓地的，",
+      "也得是穷人用的那种灵车。"
+    ],
+    "一八八五年五月二十二日，雨果在巴黎家中去世，享年八十三岁。": [
+      "一八八五年五月二十二日，",
+      "雨果在巴黎家中去世，享年八十三岁。"
+    ],
+    "右边这张遗容照，出自摄影师纳达尔之手。": [
+      "右边这张遗容照，",
+      "出自摄影师纳达尔之手。"
+    ],
+    "遗体经过防腐处理，在家中停放了一个多星期。": [
+      "遗体经过防腐处理，",
+      "在家中停放了一个多星期。"
+    ],
+    "五月三十一日清晨，灵柩从家中启程，送往凯旋门。": [
+      "五月三十一日清晨，",
+      "灵柩从家中启程，送往凯旋门。"
+    ],
+    "这天，一颗装饰用的星星，从雨果的棺木上掉了下来。": [
+      "这天，一颗装饰用的星星，",
+      "从雨果的棺木上掉了下来。"
+    ],
+    "雨果的孙女把它收进信封，还在上面写明了它的来历。": [
+      "雨果的孙女把它收进信封，",
+      "还在上面写明了它的来历。"
+    ],
+    "今天，这颗星收藏在巴黎雨果之家。": [
+      "今天，这颗星收藏在巴黎雨果之家。"
+    ],
+    "那一夜，凯旋门披上了黑纱。": [
+      "那一夜，凯旋门披上了黑纱。"
+    ],
+    "灵柩停在拱门下，人们在这里为雨果守了一整夜。": [
+      "灵柩停在拱门下，",
+      "人们在这里为雨果守了一整夜。"
+    ],
+    "六月一日，法国为他举行国葬。": [
+      "六月一日，法国为他举行国葬。"
+    ],
+    "凯旋门下，接走雨果的，果然是一辆穷人用的灵车。": [
+      "凯旋门下，接走雨果的，",
+      "果然是一辆穷人用的灵车。"
+    ],
+    "车队沿着香榭丽舍大街前行，把灵柩送到了巴黎先贤祠。": [
+      "车队沿着香榭丽舍大街前行，",
+      "把灵柩送到了巴黎先贤祠。"
+    ],
+    "今天，雨果长眠在先贤祠的地下墓室。": [
+      "今天，雨果长眠在先贤祠的地下墓室。"
+    ],
+    "后来，这间墓室里，又先后安葬了两位小说家。": [
+      "后来，这间墓室里，",
+      "又先后安葬了两位小说家。"
+    ],
+    "一位是写《萌芽》的左拉，另一位是写《三个火枪手》的大仲马。": [
+      "一位是写《萌芽》的左拉，",
+      "另一位是写《三个火枪手》的大仲马。"
+    ]
+  },
+  "plain_subtitles": {
+    "一八五六年，靠着诗集《静观集》的收入，": "1856年，靠着诗集《静观集》的收入",
+    "一八六二年，这部小说出版了。": "1862年，这部小说出版了",
+    "一八七零年，雨果回到巴黎。": "1870年，雨果回到巴黎",
+    "一八八五年五月二十二日，": "1885年五月二十二日"
+  },
+  "sources": [
+    {
+      "title": "巴黎雨果之家｜生平",
+      "url": "https://www.maisonsvictorhugo.paris.fr/paris/musee/pour-mieux-connaitre-victor-hugo/des-questions-sur-la-vie-de-victor-hugo"
+    },
+    {
+      "title": "法国参议院｜遗嘱",
+      "url": "https://www.senat.fr/cra/s20181212/s20181212_2.html"
+    },
+    {
+      "title": "凡尔赛宫｜身后安排",
+      "url": "https://en.chateauversailles.fr/sites/default/files/presse/documents/ressource-pedagogique_dossier-le_roi_est_mort.pdf#page=7"
+    },
+    {
+      "title": "巴黎先贤祠｜国葬",
+      "url": "https://www.paris-pantheon.fr/var/cmn_inter/storage/original/application/a8dc078f6bce60fa9867ae49ef72562b.pdf#page=17"
+    },
+    {
+      "title": "巴黎凯旋门｜守灵与送葬",
+      "url": "https://www.paris-arc-de-triomphe.fr/decouvrir/victor-hugo-et-l-arc-de-triomphe"
+    },
+    {
+      "title": "巴黎雨果之家｜棺上的星",
+      "url": "https://www.maisonsvictorhugo.paris.fr/paris/collections/hugobjets-et-objets-de-memoire/etoile-du-cercueil-de-victor-hugo"
+    },
+    {
+      "title": "巴黎人报｜先贤祠墓室",
+      "url": "https://www.leparisien.fr/politique/pantheon-decouvrez-les-secrets-de-la-crypte-ou-sont-enterres-les-grands-noms-de-la-republique-08-10-2025-O7R27HYJXJH6RD7JVCYBQ46WU4.php"
+    },
+    {
+      "title": "法国参议院｜雨果年表",
+      "url": "https://www.senat.fr/connaitre-le-senat/lhistoire-du-senat/dossiers-dhistoire/bicentenaire-de-la-naissance-de-victor-hugo-1802-2002.html"
+    }
+  ]
+}

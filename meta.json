@@ -1,0 +1,131 @@
+{
+  "ai_generated": true,
+  "audio_check": {
+    "caption_count": 49,
+    "decoded_seconds": 131.23925,
+    "errors": [],
+    "longest_silence": 0.72,
+    "lra_lu": 1.3,
+    "lufs": -16.1,
+    "narration": {
+      "alignment": {
+        "checked": 49,
+        "failed": [],
+        "max_offset_ms": 0.12,
+        "min_similarity": 0.933,
+        "review": []
+      },
+      "coverage": {
+        "checked": 49,
+        "min_active_ratio": 0.603,
+        "min_screen": 11,
+        "missing": [],
+        "sparse": [],
+        "threshold_dbfs": -39.1
+      },
+      "longest_silence": 0.72,
+      "seconds": 131.239375,
+      "silence_start": 130.5,
+      "silent": false
+    },
+    "ok": true,
+    "seconds": 131.233333,
+    "silence_start": 130.5,
+    "silent": false,
+    "true_peak_dbtp": -3.3,
+    "warnings": []
+  },
+  "bvid": "BV1Mf2DzZEpy",
+  "caption_count": 49,
+  "cover": "cover.jpg",
+  "day": 2,
+  "narration_voice": "zh-CN-XiaoxiaoNeural",
+  "photos": [
+    {
+      "author": "Étienne Carjat",
+      "crop": [
+        390,
+        115,
+        1720,
+        1590
+      ],
+      "date": "1876",
+      "file": "pre.jpg",
+      "kind": "生前",
+      "license": "公有领域",
+      "place": "巴黎",
+      "sha256": "55646180d4282906594ecb5a0bb5c726070a41f8976afd66bb10b77d06f67675",
+      "source": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg"
+    },
+    {
+      "author": "Nadar",
+      "crop": [
+        307,
+        220,
+        1294,
+        1210
+      ],
+      "date": "1885",
+      "file": "post.png",
+      "kind": "遗容",
+      "license": "公有领域",
+      "place": "巴黎",
+      "sha256": "b9b3c528088e001ff68719e473521c51a2baf6040fc4e43957741130fe6db4d3",
+      "source": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_deathbed_portrait_by_Nadar,_1885.png"
+    }
+  ],
+  "screen_check": {
+    "frames_checked": 147,
+    "ok": true,
+    "screens": 49
+  },
+  "series": "一日一遗体",
+  "sha256": "f80a50ea0ee827963c33d103b8709a6e02322fd24a43b9c3c958368143b6ff05",
+  "sources": [
+    {
+      "title": "巴黎雨果之家｜生平",
+      "url": "https://www.maisonsvictorhugo.paris.fr/paris/musee/pour-mieux-connaitre-victor-hugo/des-questions-sur-la-vie-de-victor-hugo"
+    },
+    {
+      "title": "法国参议院｜遗嘱",
+      "url": "https://www.senat.fr/cra/s20181212/s20181212_2.html"
+    },
+    {
+      "title": "凡尔赛宫｜身后安排",
+      "url": "https://en.chateauversailles.fr/sites/default/files/presse/documents/ressource-pedagogique_dossier-le_roi_est_mort.pdf#page=7"
+    },
+    {
+      "title": "巴黎先贤祠｜国葬",
+      "url": "https://www.paris-pantheon.fr/var/cmn_inter/storage/original/application/a8dc078f6bce60fa9867ae49ef72562b.pdf#page=17"
+    },
+    {
+      "title": "巴黎凯旋门｜守灵与送葬",
+      "url": "https://www.paris-arc-de-triomphe.fr/decouvrir/victor-hugo-et-l-arc-de-triomphe"
+    },
+    {
+      "title": "巴黎雨果之家｜棺上的星",
+      "url": "https://www.maisonsvictorhugo.paris.fr/paris/collections/hugobjets-et-objets-de-memoire/etoile-du-cercueil-de-victor-hugo"
+    },
+    {
+      "title": "巴黎人报｜先贤祠墓室",
+      "url": "https://www.leparisien.fr/politique/pantheon-decouvrez-les-secrets-de-la-crypte-ou-sont-enterres-les-grands-noms-de-la-republique-08-10-2025-O7R27HYJXJH6RD7JVCYBQ46WU4.php"
+    },
+    {
+      "title": "法国参议院｜雨果年表",
+      "url": "https://www.senat.fr/connaitre-le-senat/lhistoire-du-senat/dossiers-dhistoire/bicentenaire-de-la-naissance-de-victor-hugo-1802-2002.html"
+    }
+  ],
+  "status": "uploaded",
+  "tags": [
+    "雨果",
+    "法国文学",
+    "悲惨世界",
+    "人物传记",
+    "人文历史",
+    "历史影像",
+    "历史人物"
+  ],
+  "title": "2.一日一遗体：雨果｜穷人的灵车，巴黎的国葬",
+  "topic": "雨果",
+  "video": "video.mp4"
+}
