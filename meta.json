@@ -1,0 +1,127 @@
+{
+  "ai_generated": true,
+  "audio_check": {
+    "caption_count": 53,
+    "decoded_seconds": 150.674375,
+    "errors": [],
+    "longest_silence": 0.72,
+    "lra_lu": 1.6,
+    "lufs": -16.1,
+    "narration": {
+      "alignment": {
+        "checked": 53,
+        "failed": [],
+        "max_offset_ms": 0.12,
+        "min_similarity": 0.937,
+        "review": []
+      },
+      "coverage": {
+        "checked": 53,
+        "min_active_ratio": 0.49,
+        "min_screen": 24,
+        "missing": [],
+        "sparse": [],
+        "threshold_dbfs": -39.3
+      },
+      "longest_silence": 0.74,
+      "seconds": 150.66375,
+      "silence_start": 149.92,
+      "silent": false
+    },
+    "ok": true,
+    "seconds": 150.666667,
+    "silence_start": 149.94,
+    "silent": false,
+    "true_peak_dbtp": -2.4,
+    "warnings": []
+  },
+  "bvid": "BV1MZ2DzbEQU",
+  "caption_count": 53,
+  "cover": "cover.jpg",
+  "day": 6,
+  "narration_voice": "zh-CN-XiaoxiaoNeural",
+  "photos": [
+    {
+      "author": "Émile Reutlinger",
+      "crop": [
+        90,
+        159,
+        1285,
+        1490
+      ],
+      "date": "1888",
+      "file": "pre.jpg",
+      "kind": "生前",
+      "license": "公有领域",
+      "place": "巴黎",
+      "sha256": "eb1d614433e24bcfcebf89edda47f2786351ab888bebe2250ecde418272c7aba",
+      "source": "https://commons.wikimedia.org/wiki/File:Tchaikovsky_by_Reutlinger_(cropped).jpg"
+    },
+    {
+      "author": "Nikolay Gundvizer",
+      "crop": [
+        45,
+        78,
+        516,
+        636
+      ],
+      "date": "1893.11.06",
+      "file": "post.gif",
+      "kind": "遗容",
+      "license": "公有领域",
+      "place": "圣彼得堡",
+      "sha256": "b0ea751d549012a511d3cc34bfabd1b8313bb6696b2e29ac96ad274f19be59ba",
+      "source": "https://commons.wikimedia.org/wiki/File:Tchaikovsky_on_his_deathbed,_1893.gif"
+    }
+  ],
+  "screen_check": {
+    "frames_checked": 159,
+    "ok": true,
+    "screens": 53
+  },
+  "series": "一日一遗体",
+  "sha256": "918cab2bbb7ca4b6b3cbe645017141b300a3e74385ab5410101c131d5b00ab6b",
+  "sources": [
+    {
+      "title": "柴可夫斯基研究｜第六交响曲",
+      "url": "https://en.tchaikovsky-research.net/pages/Path%C3%A9tique"
+    },
+    {
+      "title": "柴可夫斯基研究｜生平年表",
+      "url": "https://en.tchaikovsky-research.net/pages/Chronology"
+    },
+    {
+      "title": "俄罗斯文化门户｜遗容面模",
+      "url": "https://ar.culture.ru/ru/subject/posmertnaya-maska-petra-ilicha-chaykovskogo"
+    },
+    {
+      "title": "俄罗斯国家艺术研究院｜临终记录",
+      "url": "https://sias.ru/upload/iblock/e40/klin_booklet_2018_v4.pdf#page=17"
+    },
+    {
+      "title": "俄罗斯国家音乐博物馆｜葬礼入场券",
+      "url": "https://music-museum.ru/about/news/den-pamyati-p.-i.-chajkovskogo.html"
+    },
+    {
+      "title": "圣彼得堡城市雕塑博物馆｜墓地与雕塑",
+      "url": "https://media.gmgs.ru/pjotr-ilich-chajkovskij-1840-1893-k-180-letiju-so-dnja-rozhdenija/"
+    },
+    {
+      "title": "柴可夫斯基故居博物馆｜生平",
+      "url": "https://tchaikovsky.house/chaykovskiy/biography/"
+    }
+  ],
+  "status": "uploaded",
+  "tags": [
+    "柴可夫斯基",
+    "音乐家",
+    "俄国历史",
+    "人物传记",
+    "人文历史",
+    "历史影像",
+    "历史人物"
+  ],
+  "title": "6.一日一遗体：柴可夫斯基｜首演九天后，圣彼得堡的告别",
+  "topic": "柴可夫斯基",
+  "video": "video.mp4"
+}
